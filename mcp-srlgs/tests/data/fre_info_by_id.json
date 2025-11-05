@@ -1,0 +1,1265 @@
+[
+  {
+    "-269251918341498183": {
+      "srlgs": [
+        "19922945",
+        "18874374",
+        "23068694",
+        "23068679",
+        "17825796",
+        "17825794",
+        "19922948"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-5-2-65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-5-2",
+      "srlg_info": [
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "18874374",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "23068679",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        }
+      ]
+    }
+  },
+  {
+    "4997747782075232970": {
+      "srlgs": [
+        "18874377",
+        "23068699",
+        "19922947",
+        "23068688",
+        "19922950",
+        "17825795",
+        "17825793"
+      ],
+      "name": "65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-5-2-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-5-2",
+      "srlg_info": [
+        {
+          "id": "18874377",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "23068699",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        },
+        {
+          "id": "23068688",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        }
+      ]
+    }
+  },
+  {
+    "-6261319449045206197": {
+      "srlgs": [
+        "19922947",
+        "23068688",
+        "23068694",
+        "17825794",
+        "18874375",
+        "17825793",
+        "19922948"
+      ],
+      "name": "65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-5-3-65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-5-3",
+      "srlg_info": [
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        },
+        {
+          "id": "23068688",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "18874375",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_2"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        }
+      ]
+    }
+  },
+  {
+    "-8045245454676615133": {
+      "srlgs": [
+        "23068699",
+        "18874378",
+        "19922945",
+        "16777217",
+        "19922950",
+        "23068679",
+        "17825796",
+        "17825795"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-5-3-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-5-3",
+      "srlg_info": [
+        {
+          "id": "23068699",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "16777217",
+          "riskType": "ROADM Degree",
+          "name": "Conduit16777217"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        },
+        {
+          "id": "23068679",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        }
+      ]
+    }
+  },
+  {
+    "-2107165495294075075": {
+      "srlgs": [
+        "19922947",
+        "19922945",
+        "23068688",
+        "16777217",
+        "23068679",
+        "17825796",
+        "18874370",
+        "17825793"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-5-4-65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-5-4",
+      "srlg_info": [
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        },
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "23068688",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "16777217",
+          "riskType": "ROADM Degree",
+          "name": "Conduit16777217"
+        },
+        {
+          "id": "23068679",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "18874370",
+          "riskType": "ROADM Degree",
+          "name": "65T-Waltham::EQPT_1_1"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        }
+      ]
+    }
+  },
+  {
+    "1430188985699501143": {
+      "srlgs": [
+        "23068699",
+        "19922950",
+        "23068694",
+        "18874380",
+        "17825794",
+        "17825795",
+        "19922948"
+      ],
+      "name": "65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-5-4-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-5-4",
+      "srlg_info": [
+        {
+          "id": "23068699",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        }
+      ]
+    }
+  },
+  {
+    "-8616554210701133684": {
+      "srlgs": [
+        "17825794",
+        "23068695",
+        "23068683"
+      ],
+      "name": "PTS-5::FRE_1_EQPTGRP_7_IP_ip-7-1-65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-6-2",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068695",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_6"
+        },
+        {
+          "id": "23068683",
+          "riskType": "Line Card",
+          "name": "PTS-5::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "2075032962227461342": {
+      "srlgs": [
+        "23068700",
+        "23068703",
+        "17825795"
+      ],
+      "name": "65T-Weston::FRE_1_EQPTGRP_41_IP_ip-6-2-PTS-4::FRE_1_EQPTGRP_7_IP_ip-7-1",
+      "srlg_info": [
+        {
+          "id": "23068700",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_6"
+        },
+        {
+          "id": "23068703",
+          "riskType": "Line Card",
+          "name": "PTS-4::EQPT_1_7"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        }
+      ]
+    }
+  },
+  {
+    "6946422592343077231": {
+      "srlgs": [
+        "23068687",
+        "23068682",
+        "17825793"
+      ],
+      "name": "PTS-2::FRE_1_EQPTGRP_7_IP_vsC_7_1-65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-6-2",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_6"
+        },
+        {
+          "id": "23068682",
+          "riskType": "Line Card",
+          "name": "PTS-2::EQPT_1_7"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        }
+      ]
+    }
+  },
+  {
+    "3253295421530675467": {
+      "srlgs": [
+        "23068681",
+        "23068678",
+        "17825796"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-6-2-PTS-1::FRE_1_EQPTGRP_7_IP_vsCtrl-7-1",
+      "srlg_info": [
+        {
+          "id": "23068681",
+          "riskType": "Line Card",
+          "name": "PTS-1::EQPT_1_7"
+        },
+        {
+          "id": "23068678",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_6"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "1079786535468422220": {
+      "srlgs": [
+        "17825794",
+        "23068695",
+        "23068684"
+      ],
+      "name": "PTS-6::FRE_1_EQPTGRP_7_IP_ip-7-1-65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-6-3",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068695",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_6"
+        },
+        {
+          "id": "23068684",
+          "riskType": "Line Card",
+          "name": "PTS-6::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "4217758210275926131": {
+      "srlgs": [
+        "23068687",
+        "17825793",
+        "23068674"
+      ],
+      "name": "CO2::FRE_1_EQPTGRP_41_IP_ip-6-7-65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-6-7",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_6"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068674",
+          "riskType": "Line Card",
+          "name": "CO2::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "8354744032326514970": {
+      "srlgs": [
+        "23068678",
+        "17825796",
+        "23068691"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-6-7-CO1::FRE_1_EQPTGRP_41_IP_ip-6-7",
+      "srlg_info": [
+        {
+          "id": "23068678",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_6"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "23068691",
+          "riskType": "Line Card",
+          "name": "CO1::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "7583619394802416649": {
+      "srlgs": [
+        "23068687",
+        "17825793",
+        "23068693"
+      ],
+      "name": "65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-6-9-1-PTS-3::FRE_1_EQPTGRP_7_IP_ip-7-2",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_6"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068693",
+          "riskType": "Line Card",
+          "name": "PTS-3::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "-943250419189956863": {
+      "srlgs": [
+        "23068700",
+        "17825795",
+        "23068693"
+      ],
+      "name": "PTS-3::FRE_1_EQPTGRP_7_IP_ip-7-3-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-6-9-1",
+      "srlg_info": [
+        {
+          "id": "23068700",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_6"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068693",
+          "riskType": "Line Card",
+          "name": "PTS-3::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "5131547653864717920": {
+      "srlgs": [
+        "17825794",
+        "23068695"
+      ],
+      "name": "3926-2::FRE_IP_ipC31_1_6-65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-6-9-1",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068695",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "-530178468707237532": {
+      "srlgs": [
+        "17825794",
+        "23068697",
+        "23068686"
+      ],
+      "name": "PTS-5::FRE_1_EQPTGRP_7_IP_ip-8-1-65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-7-2",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068697",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_7"
+        },
+        {
+          "id": "23068686",
+          "riskType": "Line Card",
+          "name": "PTS-5::EQPT_1_8"
+        }
+      ]
+    }
+  },
+  {
+    "6751896240497375104": {
+      "srlgs": [
+        "23068704",
+        "23068702",
+        "17825795"
+      ],
+      "name": "65T-Weston::FRE_1_EQPTGRP_41_IP_ip-7-2-PTS-4::FRE_1_EQPTGRP_7_IP_ip-8-1",
+      "srlg_info": [
+        {
+          "id": "23068704",
+          "riskType": "Line Card",
+          "name": "PTS-4::EQPT_1_8"
+        },
+        {
+          "id": "23068702",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        }
+      ]
+    }
+  },
+  {
+    "1229413911995857960": {
+      "srlgs": [
+        "17825793",
+        "23068685",
+        "23068675"
+      ],
+      "name": "PTS-2::FRE_1_EQPTGRP_7_IP_vsC_8_1-65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-7-2",
+      "srlg_info": [
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068685",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_7"
+        },
+        {
+          "id": "23068675",
+          "riskType": "Line Card",
+          "name": "PTS-2::EQPT_1_8"
+        }
+      ]
+    }
+  },
+  {
+    "7612944269649467416": {
+      "srlgs": [
+        "23068677",
+        "23068676",
+        "17825796"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-7-2-PTS-1::FRE_1_EQPTGRP_7_IP_vsCtrl-8-1",
+      "srlg_info": [
+        {
+          "id": "23068677",
+          "riskType": "Line Card",
+          "name": "PTS-1::EQPT_1_8"
+        },
+        {
+          "id": "23068676",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_7"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "8732499128758441974": {
+      "srlgs": [
+        "23068702",
+        "23068690",
+        "17825795"
+      ],
+      "name": "PTS-6::FRE_1_EQPTGRP_7_IP_ip-8-1-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-7-3",
+      "srlg_info": [
+        {
+          "id": "23068702",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "23068690",
+          "riskType": "Line Card",
+          "name": "PTS-6::EQPT_1_8"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        }
+      ]
+    }
+  },
+  {
+    "-4596813100380677802": {
+      "srlgs": [
+        "23068676",
+        "17825796",
+        "23068692"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-7-7-CO1::FRE_1_EQPTGRP_41_IP_ip-7-7",
+      "srlg_info": [
+        {
+          "id": "23068676",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_7"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "23068692",
+          "riskType": "Line Card",
+          "name": "CO1::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "8064308910761659371": {
+      "srlgs": [
+        "23068680",
+        "17825793",
+        "23068685"
+      ],
+      "name": "CO2::FRE_1_EQPTGRP_41_IP_ip-7-7-65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-7-7",
+      "srlg_info": [
+        {
+          "id": "23068680",
+          "riskType": "Line Card",
+          "name": "CO2::EQPT_1_7"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068685",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "3909863068239239380": {
+      "srlgs": [
+        "23068702",
+        "23068696",
+        "17825795"
+      ],
+      "name": "PTS-3::FRE_1_EQPTGRP_7_IP_ip-8-2-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-7-9-1",
+      "srlg_info": [
+        {
+          "id": "23068702",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "23068696",
+          "riskType": "Line Card",
+          "name": "PTS-3::EQPT_1_8"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        }
+      ]
+    }
+  },
+  {
+    "-4900065528502545647": {
+      "srlgs": [
+        "18874378",
+        "23068698",
+        "19922946",
+        "16777217",
+        "18874380",
+        "17825796",
+        "17825794",
+        "17825795",
+        "23068673",
+        "19922951"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-8-2-65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-8-2",
+      "srlg_info": [
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "16777217",
+          "riskType": "ROADM Degree",
+          "name": "Conduit16777217"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068673",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "4279390383525048711": {
+      "srlgs": [
+        "23068689",
+        "23068701",
+        "18874380",
+        "17825794",
+        "19922949",
+        "18874375",
+        "17825795",
+        "17825793",
+        "19922952"
+      ],
+      "name": "65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-8-2-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-8-2",
+      "srlg_info": [
+        {
+          "id": "23068689",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "23068701",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        },
+        {
+          "id": "18874375",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_2"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "-3230232863440978629": {
+      "srlgs": [
+        "18874378",
+        "23068698",
+        "23068701",
+        "16777217",
+        "18874374",
+        "17825796",
+        "17825794",
+        "17825795",
+        "19922951",
+        "19922952"
+      ],
+      "name": "65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-8-3-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-8-3",
+      "srlg_info": [
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "23068701",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "16777217",
+          "riskType": "ROADM Degree",
+          "name": "Conduit16777217"
+        },
+        {
+          "id": "18874374",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "8000213999794562509": {
+      "srlgs": [
+        "18874377",
+        "23068689",
+        "18874378",
+        "16777217",
+        "19922946",
+        "17825796",
+        "19922949",
+        "17825795",
+        "23068673",
+        "17825793"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-8-3-65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-8-3",
+      "srlg_info": [
+        {
+          "id": "18874377",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "23068689",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "16777217",
+          "riskType": "ROADM Degree",
+          "name": "Conduit16777217"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068673",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        }
+      ]
+    }
+  },
+  {
+    "1977217361386190690": {
+      "srlgs": [
+        "18874377",
+        "23068689",
+        "23068698",
+        "18874380",
+        "17825794",
+        "19922949",
+        "17825795",
+        "17825793",
+        "19922951"
+      ],
+      "name": "65T-Waltham::FRE_1_EQPTGRP_41_IP_ip-8-4-65T-Cambridge::FRE_1_EQPTGRP_41_IP_ip-8-4",
+      "srlg_info": [
+        {
+          "id": "18874377",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "23068689",
+          "riskType": "Line Card",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Card",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "56608151531601156": {
+      "srlgs": [
+        "18874377",
+        "23068701",
+        "19922946",
+        "16777217",
+        "17825796",
+        "17825795",
+        "18874370",
+        "23068673",
+        "17825793",
+        "19922952"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-8-4-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-8-4",
+      "srlg_info": [
+        {
+          "id": "18874377",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "23068701",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "16777217",
+          "riskType": "ROADM Degree",
+          "name": "Conduit16777217"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "18874370",
+          "riskType": "ROADM Degree",
+          "name": "65T-Waltham::EQPT_1_1"
+        },
+        {
+          "id": "23068673",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "447598651886834018": {
+      "srlgs": [
+        "23068701",
+        "19922946",
+        "18874374",
+        "18874380",
+        "17825796",
+        "17825794",
+        "17825795",
+        "23068673",
+        "19922952"
+      ],
+      "name": "65T-Boston::FRE_1_EQPTGRP_41_IP_ip-8-5-65T-Weston::FRE_1_EQPTGRP_41_IP_ip-8-5",
+      "srlg_info": [
+        {
+          "id": "23068701",
+          "riskType": "Line Card",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "18874374",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068673",
+          "riskType": "Line Card",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        }
+      ]
+    }
+  }
+]

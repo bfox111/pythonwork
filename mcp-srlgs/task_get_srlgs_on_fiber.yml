@@ -1,0 +1,31 @@
+# This task gets the SRLGs assigned to a fiber.
+#
+# This can be used for information or to be appended to when adding an additional srlg to the fiber.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+  - name: 'get SRLGs on fiber'
+    uri:
+      url: '{{ server }}/nsi/api/v2/search/fres/{{ fiber }}?fields=data.attributes.srlg'
+      method: GET
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code:
+        - 202
+        - 200
+    register: result
+  - name: show results
+    debug:
+      var: result
+      verbosity: 1
+  - name: Set srlg_list
+    set_fact:
+      cacheable: false
+      srlg_list: "{{ result.json['data'] | parse_srlg_list_on_fiber }}"
+  - name: debug
+    debug:
+      var: srlg_list
+      verbosity: 1

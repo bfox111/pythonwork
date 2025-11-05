@@ -1,0 +1,154 @@
+*****************************
+ERROR: application required value instance not found, or resource in use (16): /bfd:bfd/bfd-ip-mh:ip-mh/bfd-ip-mh:session-groups/bfd-ip-mh:session-group[bfd-ip-mh:interface='peD'][bfd-ip-mh:dest-addr='4.4.4.4']/bfd-ip-mh:interface
+*****************************
+<?xml version="1.0" ?>
+<nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:a3c19013-24de-40da-919c-e504da1ee56b">
+	<nc:edit-config>
+		<nc:target>
+			<nc:running/>
+		</nc:target>
+		<nc:error-option> stop-on-error </nc:error-option>
+		<nc:default-operation> merge </nc:default-operation>
+		<config>
+			<bfd xmlns="http://ciena.com/ns/yang/ciena-bfd">
+				<profiles>
+					<ip-bfd-profile>
+						<name> bfd-prof-10ms </name>
+						<local-multiplier> 5 </local-multiplier>
+						<desired-min-tx-interval> 10000 </desired-min-tx-interval>
+						<required-min-rx-interval> 10000 </required-min-rx-interval>
+					</ip-bfd-profile>
+					<ip-bfd-profile>
+						<name> bfd-prof-100ms </name>
+						<local-multiplier> 5 </local-multiplier>
+						<desired-min-tx-interval> 100000 </desired-min-tx-interval>
+						<required-min-rx-interval> 100000 </required-min-rx-interval>
+					</ip-bfd-profile>
+				</profiles>
+				<ip-mh xmlns="http://ciena.com/ns/yang/ciena-bfd-ip-mh">
+					<session-groups>
+						<session-group>
+							<interface> peD </interface>
+							<dest-addr> 4.4.4.4 </dest-addr>
+							<source-addr> 3.3.3.3 </source-addr>
+							<accelerate> true </accelerate>
+							<statistics-collection> on </statistics-collection>
+						</session-group>
+					</session-groups>
+				</ip-mh>
+				<ip-sh xmlns="http://ciena.com/ns/yang/ciena-bfd-ip-sh">
+					<sessions>
+						<session>
+							<interface> peE </interface>
+							<dest-addr> 192.168.10.4 </dest-addr>
+							<source-addr> 192.168.10.5 </source-addr>
+							<accelerate> true </accelerate>
+							<statistics-collection> on </statistics-collection>
+							<admin-down> false </admin-down>
+						</session>
+						<session>
+							<interface> peB </interface>
+							<dest-addr> 192.168.10.13 </dest-addr>
+							<source-addr> 192.168.10.12 </source-addr>
+							<accelerate> true </accelerate>
+							<statistics-collection> on </statistics-collection>
+							<admin-down> false </admin-down>
+						</session>
+					</sessions>
+				</ip-sh>
+			</bfd>
+			<isis xmlns="http://ciena.com/ns/yang/ciena-isis">
+				<instance>
+					<tag> isis1 </tag>
+					<net> 49.0001.0000.0000.0003.00 </net>
+					<level-type> level-1 </level-type>
+					<fast-reroute>
+						<level>
+							<level-type> level-1 </level-type>
+							<lfa>
+								<per-prefix-enable> true </per-prefix-enable>
+								<ti-lfa>
+									<per-prefix-enable> true </per-prefix-enable>
+								</ti-lfa>
+							</lfa>
+						</level>
+					</fast-reroute>
+					<interfaces>
+						<interface>
+							<name> lb0 </name>
+							<interface-type> point-to-point </interface-type>
+							<level-type> level-1 </level-type>
+						</interface>
+						<interface>
+							<name> peE </name>
+							<interface-type> point-to-point </interface-type>
+							<level-type> level-1 </level-type>
+							<hello-padding> false </hello-padding>
+							<bfd>
+								<enable> true </enable>
+							</bfd>
+						</interface>
+						<interface>
+							<name> peB </name>
+							<interface-type> point-to-point </interface-type>
+							<level-type> level-1 </level-type>
+							<hello-padding> false </hello-padding>
+							<bfd>
+								<enable> true </enable>
+							</bfd>
+						</interface>
+					</interfaces>
+					<mpls-te>
+						<router-id> 3.3.3.3 </router-id>
+						<level-type> level-1 </level-type>
+					</mpls-te>
+					<segment-routing>
+						<enabled> true </enabled>
+						<srgb>
+							<lower-bound> 16000 </lower-bound>
+							<upper-bound> 17000 </upper-bound>
+						</srgb>
+						<bindings>
+							<advertise> true </advertise>
+						</bindings>
+					</segment-routing>
+				</instance>
+			</isis>
+			<mpls xmlns="http://ciena.com/ns/yang/ciena-mpls">
+				<interfaces>
+					<interface>
+						<name> lb0 </name>
+						<label-switching> true </label-switching>
+					</interface>
+					<interface>
+						<name> peE </name>
+						<label-switching> true </label-switching>
+					</interface>
+					<interface>
+						<name> peB </name>
+						<label-switching> true </label-switching>
+					</interface>
+				</interfaces>
+				<label-management>
+					<label-blocks>
+						<label-block>
+							<index> 0 </index>
+							<protocol>
+								<name> srgb </name>
+								<start-label> 16000 </start-label>
+								<end-label> 17000 </end-label>
+							</protocol>
+						</label-block>
+					</label-blocks>
+				</label-management>
+			</mpls>
+			<segment-routing xmlns="http://ciena.com/ns/yang/ciena-sr">
+				<connected-prefix-sid-map>
+					<prefix> 3.3.3.3/32 </prefix>
+					<interface> lb0 </interface>
+					<start-sid> 3 </start-sid>
+				</connected-prefix-sid-map>
+			</segment-routing>
+		</config>
+	</nc:edit-config>
+</nc:rpc>

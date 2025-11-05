@@ -1,0 +1,38 @@
+---
+
+# This playbook creates a local cache of node_to_id and id_to_node information.  
+# It is written to the data directory for use by other code.
+#
+# It should be run periodically as the network is dynamic.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    next_link: "{{ server }}/nsi/api/networkConstructs"
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: Get All Node IDs
+    block:
+    - name: Set nodeId fact
+      set_fact:
+        cacheable: false
+        tmp: "{{ result.json.token | get_all_nodes(server) }}"
+  - name: Save node_to_id and id_to_node
+    block:
+    - name: Set nodeId fact
+      set_fact:
+        cacheable: true
+        node_to_id: "{{ tmp['node_to_id'] }}"
+        id_to_node: "{{ tmp['id_to_node'] }}"
+
+  - debug:
+      var: node_to_id
+      verbosity: 1
+  - debug:
+      var: id_to_node
+      verbosity: 1

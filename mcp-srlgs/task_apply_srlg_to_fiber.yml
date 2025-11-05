@@ -1,0 +1,26 @@
+# This task is a super-task.  It calls other sub-tasks.  It exists so I can 
+# run the same code on all fibers in a for loop from Ansible.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+# - name: get new SRLG if slrg was not passed in
+- import_tasks: task_get_new_srlg.yml
+  when: srlg == 0
+
+# - name: If we are not overwriting the SRLG, get the existing SRLGs on the fiber and append new srlg
+- import_tasks: task_get_srlgs_on_fiber.yml
+  when: overwrite == 0
+- debug:
+    var: srlg_list
+    verbosity: 1
+
+- name: 'Add new SRLG to existing SRLG list'
+  set_fact:
+    srlg_list: "{{ srlg_list + [srlg] }}"
+  when: overwrite == 0
+- debug:
+    var: srlg_list
+    verbosity: 3
+
+# - name: 'Write SRLGs to fiber'
+- import_tasks: task_overwrite_srlg_to_fiber.yml

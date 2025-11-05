@@ -1,0 +1,26 @@
+---
+
+# This playbook creates a local cache of IP interface SRLG information.  
+# It is written to the data directory for use by other code.  The two 
+# files written are tpe_info_by_name.json and tpe_info_by_id.json
+#
+# It should be run periodically as the network is dynamic.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    next_link: "{{ server }}/nsi/api/networkConstructs"
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: Get All IP Interface TPE IDs
+    block:
+    - name: Set TPEs fact
+      set_fact:
+        cacheable: false
+        tmp: "{{ result.json.token | get_all_tpes(server) }}"  # not parsing, just running.

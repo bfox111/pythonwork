@@ -1,0 +1,25 @@
+---
+
+# This playbook releases an externally allocated conduit srlgs and returns it to the pool.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+#
+#           Usage: ansible-playbook release_conduit_srlg.yml -e srlg=<>"
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    srlg: 0
+  tasks:
+  - include_tasks: task_get_token.yml
+
+  - name: fail the play if srlg not passed in
+    fail:
+      msg: "Usage: release_conduit_srlg.yml -e srlg=<>"
+    when: srlg == 0
+  - debug:
+      var: srlg
+      verbosity: 3
+
+  - import_tasks: task_release_conduit_srlg.yml

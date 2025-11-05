@@ -1,0 +1,11 @@
+---
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    node: "65T-Boston"
+    node_id_info: "{{ lookup('file', 'data/node_to_id.json') | from_json }}"
+  tasks:
+    - debug:
+        var: node_id_info['{{ node }}']
+

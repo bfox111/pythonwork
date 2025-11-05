@@ -1,0 +1,38 @@
+---
+# This is a super playbook.  It calls other playbooks to setup SRLGs for the network.
+#  
+# Make sure the variables are correct for the network:
+#       srlg_int_format:  layout of 32 bit SRLG number:  defined in setup_srlg_format.yml
+#       srlg_risk_types:  riskTypes values:              defined in setup_srlg_risk_types.yml
+#       srlg_rt_pecs:     PEC codes per risk type:       defined in setup_srlg_pecs.yml
+#       srlg_regions:     SRLG Regions:                  defined in setup_srlg_regions.yml
+# 
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+    - debug:
+        msg: 'Initial setup of SRLG state'
+
+- name: 'Define SRLG Format - srlg_int_format in setup_srlg_format.yml'
+  import_playbook: setup_srlg_format.yml
+
+- name: 'Define SRLG Risk Types - srlg_risk_types in setup_srlg_risk_types.yml'
+  import_playbook: setup_srlg_risk_types.yml
+
+- name: 'Define SRLG Risk Types PECs - srlg_rt_pecs in setup_srlg_pecs.yml'
+  import_playbook: setup_srlg_pecs.yml
+
+- name: 'Define SRLG Regions - srlg_regions in setup_srlg_regions.yml'
+  import_playbook: setup_srlg_regions.yml
+
+- name: 'Set Region on nodes'
+  import_playbook: setup_region_on_nodes.yml
+
+# This should only be run once
+
+# - name: 'Setup Conduit External Pool'
+#   import_playbook: setup_create_conduit_srlg_pool.yml

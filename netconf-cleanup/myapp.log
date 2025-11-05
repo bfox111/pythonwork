@@ -1,0 +1,248 @@
+INFO:barb:Started netconf_to_device
+INFO:barb:IP address is 10.92.44.204 
+INFO:barb:user is diag 
+INFO:barb:password is ciena123 
+INFO:barb:This is the RPC calls being sent
+INFO:barb:
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<test-option>test-then-set</test-option>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</edit-config>
+</rpc>
+
+
+INFO:ncclient.transport.ssh:Connected (version 2.0, client OpenSSH_8.9)
+INFO:ncclient.transport.ssh:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:ncclient.transport.ssh:Authentication (publickey) failed.
+INFO:ncclient.transport.ssh:Authentication (password) successful!
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session 0x7f3a85593280] Sending:
+b'<?xml version="1.0" encoding="UTF-8"?><nc:hello xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0"><nc:capabilities><nc:capability>urn:ietf:params:netconf:base:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:base:1.1</nc:capability><nc:capability>urn:ietf:params:netconf:capability:writable-running:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:candidate:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:confirmed-commit:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:rollback-on-error:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:startup:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:url:1.0?scheme=http,ftp,file,https,sftp</nc:capability><nc:capability>urn:ietf:params:netconf:capability:validate:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:xpath:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:notification:1.0</nc:capability><nc:capability>urn:liberouter:params:netconf:capability:power-control:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:interleave:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:with-defaults:1.0</nc:capability></nc:capabilities></nc:hello>]]>]]>'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session 0x7f3a85593280] Received message from host
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 264] initialized: session-id=264 | server_capabilities=<dict_keyiterator object at 0x7f3a853f7090>
+INFO:barb:It returned from the connect
+INFO:barb:
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<test-option>test-then-set</test-option>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</edit-config>
+</rpc>
+
+
+INFO:ncclient.operations.rpc:[host 10.92.44.204 session-id 264] Requesting 'CloseSession'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 264] Sending:
+b'\n#184\n<?xml version="1.0" encoding="UTF-8"?><nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:bf554884-9381-4c56-a6e2-b24de7207ded"><nc:close-session/></nc:rpc>\n##\n'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 264] Received message from host
+INFO:barb:Started netconf_to_device
+INFO:barb:IP address is 10.92.44.204 
+INFO:barb:user is diag 
+INFO:barb:password is ciena123 
+INFO:barb:This is the RPC calls being sent
+INFO:barb:
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<test-option>test-then-set</test-option>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</edit-config>
+</rpc>
+
+
+INFO:ncclient.transport.ssh:Connected (version 2.0, client OpenSSH_8.9)
+INFO:ncclient.transport.ssh:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:ncclient.transport.ssh:Authentication (publickey) failed.
+INFO:ncclient.transport.ssh:Authentication (password) successful!
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session 0x7f4bd4574040] Sending:
+b'<?xml version="1.0" encoding="UTF-8"?><nc:hello xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0"><nc:capabilities><nc:capability>urn:ietf:params:netconf:base:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:base:1.1</nc:capability><nc:capability>urn:ietf:params:netconf:capability:writable-running:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:candidate:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:confirmed-commit:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:rollback-on-error:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:startup:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:url:1.0?scheme=http,ftp,file,https,sftp</nc:capability><nc:capability>urn:ietf:params:netconf:capability:validate:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:xpath:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:notification:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:interleave:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:with-defaults:1.0</nc:capability></nc:capabilities></nc:hello>]]>]]>'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session 0x7f4bd4574040] Received message from host
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 265] initialized: session-id=265 | server_capabilities=<dict_keyiterator object at 0x7f4bc4cbe310>
+INFO:barb:It returned from the connect
+INFO:barb:
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<test-option>test-then-set</test-option>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</edit-config>
+</rpc>
+
+
+INFO:ncclient.operations.rpc:[host 10.92.44.204 session-id 265] Requesting 'CloseSession'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 265] Sending:
+b'\n#184\n<?xml version="1.0" encoding="UTF-8"?><nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:91d7b3f8-6df5-44c8-b0bf-c3192d312bcd"><nc:close-session/></nc:rpc>\n##\n'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 265] Received message from host
+INFO:barb:Started netconf_to_device
+INFO:barb:IP address is 10.92.44.204 
+INFO:barb:user is diag 
+INFO:barb:password is ciena123 
+INFO:barb:This is the RPC calls being sent
+INFO:barb:
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<test-option>test-then-set</test-option>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</edit-config>
+</rpc>
+
+
+INFO:barb:Started netconf_to_device
+INFO:barb:IP address is 10.92.44.204 
+INFO:barb:user is diag 
+INFO:barb:password is ciena123 
+INFO:barb:This is the RPC calls being sent
+INFO:barb:
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<test-option>test-then-set</test-option>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</edit-config>
+</rpc>
+
+
+INFO:barb:Started netconf_to_device
+INFO:barb:IP address is 10.92.44.204 
+INFO:barb:user is diag 
+INFO:barb:password is ciena123 
+INFO:barb:This is the RPC calls being sent
+INFO:barb:
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<test-option>test-then-set</test-option>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</edit-config>
+</rpc>
+
+
+INFO:ncclient.transport.ssh:Connected (version 2.0, client OpenSSH_8.9)
+INFO:ncclient.transport.ssh:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:ncclient.transport.ssh:Authentication (publickey) failed.
+INFO:ncclient.transport.ssh:Authentication (password) successful!
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session 0x7fb33808e040] Sending:
+b'<?xml version="1.0" encoding="UTF-8"?><nc:hello xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0"><nc:capabilities><nc:capability>urn:ietf:params:netconf:base:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:base:1.1</nc:capability><nc:capability>urn:ietf:params:netconf:capability:writable-running:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:candidate:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:confirmed-commit:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:rollback-on-error:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:startup:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:url:1.0?scheme=http,ftp,file,https,sftp</nc:capability><nc:capability>urn:ietf:params:netconf:capability:validate:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:xpath:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:notification:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:interleave:1.0</nc:capability><nc:capability>urn:ietf:params:netconf:capability:with-defaults:1.0</nc:capability></nc:capabilities></nc:hello>]]>]]>'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session 0x7fb33808e040] Received message from host
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 266] initialized: session-id=266 | server_capabilities=<dict_keyiterator object at 0x7fb3305fd400>
+INFO:barb:It returned from the connect
+INFO:barb:
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<test-option>test-then-set</test-option>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</edit-config>
+</rpc>
+
+
+INFO:ncclient.operations.rpc:[host 10.92.44.204 session-id 266] Requesting 'CloseSession'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 266] Sending:
+b'\n#184\n<?xml version="1.0" encoding="UTF-8"?><nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:9ee5a496-73a1-4cc1-9730-8feee7e40d90"><nc:close-session/></nc:rpc>\n##\n'
+INFO:ncclient.transport.ssh:[host 10.92.44.204 session-id 266] Received message from host

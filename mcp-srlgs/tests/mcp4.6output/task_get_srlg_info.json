@@ -1,0 +1,52 @@
+{
+    "data": {
+        "assignmentDetails": {
+            "manual": {
+                "assignedResources": [
+                    {
+                        "resourceType": "fres",
+                        "resourceIds": [
+                            "-4134680337595784627",
+                            "6547541799339513295",
+                            "-4429078174125413972",
+                            "372537836996743803"
+                        ]
+                    }
+                ]
+            },
+            "propagated": {
+                "assignedResources": [
+                    {
+                        "resourceType": "fres",
+                        "resourceIds": [
+                            "-4454335132063924211",
+                            "-1989624606985522140",
+                            "8315163947616831291",
+                            "8000213999794562509",
+                            "-4900065528502545647",
+                            "-994439660506453452",
+                            "56608151531601156",
+                            "-2107165495294075075",
+                            "-5070153533825067875",
+                            "-8045245454676615133",
+                            "3811754317832150738",
+                            "-3230232863440978629"
+                        ]
+                    },
+                    {
+                        "resourceType": "tpes",
+                        "resourceIds": [
+                            "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-5-3",
+                            "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-5-4",
+                            "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-8-3",
+                            "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-5-4",
+                            "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-8-3",
+                            "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-8-3",
+                            "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-5-3"
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}

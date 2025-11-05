@@ -1,0 +1,90 @@
+---
+
+# This playbook defines the SRLG regions and their values.
+#
+# It is idempotent so you know when the format has been changed.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    srlg_regions:
+      - name: "NorthEastRegion"
+        value : "1"
+      - name: "SouthEastRegion"
+        value : "2"
+      - name: "NorthWestRegion"
+        value : "3"
+      - name: "SouthWestRegion"
+        value : "4"
+
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: 'Get SRLG Regions'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/srlgFormatMappings?type=subNetwork'
+      method: GET
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+    register: result
+
+  - name: Get SRLG Current Regions
+    set_fact:
+      cacheable: true
+      srlg_regions_now: "{{ result.json | json_query('data[*]') | srlg_regions_parser }}"
+
+  - name: 'Do current SRLG Regions differ from Intent'
+    set_fact:
+      cacheable: false
+      region_change_list: "{{ srlg_regions |  srlg_regions_diff(srlg_regions_now) }}"
+  - name: Get body for delete message
+    set_fact:
+      cacheable: false
+      delete_body: "{{ region_change_list['delete'] }}"
+      create_body: "{{ region_change_list['create'] }}"
+  - name: print delete body
+    debug:
+      msg: "delete body is {{ delete_body }}"
+      verbosity: 1
+  - name: print create body
+    debug:
+      msg: "create body is {{ create_body }}"
+      verbosity: 1
+
+  - name: 'Delete SRLG region Types'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/srlgFormatMappings'
+      method: DELETE
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      body:
+        {"data": "{{ delete_body }}"}
+      body_format: json
+      status_code: 202, 200
+    register: result
+    when: delete_body != []
+    changed_when: result.status == 202 or result.status == 200
+
+  - name: 'Create SRLG Regions'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/srlgFormatMappings'
+      method: POST
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      body:
+        data: "{{ create_body }}"
+      body_format: json
+      status_code: 201
+    register: result
+    when: create_body != []
+    changed_when: result.status == 201
+

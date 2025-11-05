@@ -1,0 +1,19 @@
+---
+
+# This playbook retrieves a new conduit SRLG from the external pool.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    label: conduit
+    region: NorthEastRegion
+  tasks:
+  - include_tasks: task_get_token.yml
+  - include_tasks: task_get_new_srlg.yml
+
+  - name: print new SRLG value
+    debug:
+      msg: Conduit SRLG = {{ conduit_srlg }}

@@ -1,0 +1,308 @@
+{
+  "18874372": {
+    "riskValue": 4,
+    "riskType": "ROADM Degree",
+    "region": 1,
+    "name": "65T-Cambridge::EQPT_1_1"
+  },
+  "19922951": {
+    "riskValue": 7,
+    "riskType": "Add/Drop Bank",
+    "region": 1,
+    "name": "65T-Cambridge::EQPT_1_3"
+  },
+  "17825794": {
+    "riskValue": 2,
+    "riskType": "Photonic Node",
+    "region": 1,
+    "name": "65T-Cambridge"
+  },
+  "23068682": {
+    "riskValue": 10,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Boston::EQPT_1_5"
+  },
+  "17825793": {
+    "riskValue": 1,
+    "riskType": "Photonic Node",
+    "region": 1,
+    "name": "65T-Boston"
+  },
+  "23068702": {
+    "riskValue": 30,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Cambridge::EQPT_1_5"
+  },
+  "19922945": {
+    "riskValue": 1,
+    "riskType": "Add/Drop Bank",
+    "region": 1,
+    "name": "65T-Boston::EQPT_1_4"
+  },
+  "23068701": {
+    "riskValue": 29,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_5"
+  },
+  "17825795": {
+    "riskValue": 3,
+    "riskType": "Photonic Node",
+    "region": 1,
+    "name": "65T-Waltham"
+  },
+  "19922948": {
+    "riskValue": 4,
+    "riskType": "Add/Drop Bank",
+    "region": 1,
+    "name": "65T-Waltham::EQPT_1_4"
+  },
+  "23068687": {
+    "riskValue": 15,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Waltham::EQPT_1_5"
+  },
+  "17825796": {
+    "riskValue": 4,
+    "riskType": "Photonic Node",
+    "region": 1,
+    "name": "65T-Weston"
+  },
+  "19922949": {
+    "riskValue": 5,
+    "riskType": "Add/Drop Bank",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_3"
+  },
+  "18874380": {
+    "riskValue": 12,
+    "riskType": "ROADM Degree",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_12"
+  },
+  "18874376": {
+    "riskValue": 8,
+    "riskType": "ROADM Degree",
+    "region": 1,
+    "name": "65T-Cambridge::EQPT_1_2"
+  },
+  "16777217": {
+    "riskValue": 1,
+    "riskType": "ROADM Degree",
+    "region": 1,
+    "name": "Conduit16777217"
+  },
+  "18874379": {
+    "riskValue": 11,
+    "riskType": "ROADM Degree",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_2"
+  },
+  "18874373": {
+    "riskValue": 5,
+    "riskType": "ROADM Degree",
+    "region": 1,
+    "name": "65T-Waltham::EQPT_1_1"
+  },
+  "18874378": {
+    "riskValue": 10,
+    "riskType": "ROADM Degree",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_1"
+  },
+  "23068696": {
+    "riskValue": 24,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Cambridge::EQPT_1_6"
+  },
+  "23068688": {
+    "riskValue": 16,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-5::EQPT_1_7"
+  },
+  "23068703": {
+    "riskValue": 31,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-4::EQPT_1_7"
+  },
+  "23068698": {
+    "riskValue": 26,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_6"
+  },
+  "23068683": {
+    "riskValue": 11,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Waltham::EQPT_1_6"
+  },
+  "23068675": {
+    "riskValue": 3,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-2::EQPT_1_7"
+  },
+  "23068679": {
+    "riskValue": 7,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Boston::EQPT_1_6"
+  },
+  "23068673": {
+    "riskValue": 1,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-1::EQPT_1_7"
+  },
+  "23068686": {
+    "riskValue": 14,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-6::EQPT_1_7"
+  },
+  "23068676": {
+    "riskValue": 4,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "CO2::EQPT_1_6"
+  },
+  "23068690": {
+    "riskValue": 18,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "CO1::EQPT_1_6"
+  },
+  "23068693": {
+    "riskValue": 21,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-3::EQPT_1_7"
+  },
+  "23068694": {
+    "riskValue": 22,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Cambridge::EQPT_1_7"
+  },
+  "23068692": {
+    "riskValue": 20,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-5::EQPT_1_8"
+  },
+  "23068695": {
+    "riskValue": 23,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_7"
+  },
+  "23068704": {
+    "riskValue": 32,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-4::EQPT_1_8"
+  },
+  "23068684": {
+    "riskValue": 12,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Waltham::EQPT_1_7"
+  },
+  "23068678": {
+    "riskValue": 6,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-2::EQPT_1_8"
+  },
+  "23068677": {
+    "riskValue": 5,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-1::EQPT_1_8"
+  },
+  "23068680": {
+    "riskValue": 8,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Boston::EQPT_1_7"
+  },
+  "23068689": {
+    "riskValue": 17,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-6::EQPT_1_8"
+  },
+  "23068691": {
+    "riskValue": 19,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "CO1::EQPT_1_7"
+  },
+  "23068674": {
+    "riskValue": 2,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "CO2::EQPT_1_7"
+  },
+  "23068699": {
+    "riskValue": 27,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "PTS-3::EQPT_1_8"
+  },
+  "23068700": {
+    "riskValue": 28,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Cambridge::EQPT_1_8"
+  },
+  "19922950": {
+    "riskValue": 6,
+    "riskType": "Add/Drop Bank",
+    "region": 1,
+    "name": "65T-Cambridge::EQPT_1_9"
+  },
+  "19922946": {
+    "riskValue": 2,
+    "riskType": "Add/Drop Bank",
+    "region": 1,
+    "name": "65T-Boston::EQPT_1_9"
+  },
+  "23068681": {
+    "riskValue": 9,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Boston::EQPT_1_8"
+  },
+  "23068685": {
+    "riskValue": 13,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Waltham::EQPT_1_8"
+  },
+  "19922947": {
+    "riskValue": 3,
+    "riskType": "Add/Drop Bank",
+    "region": 1,
+    "name": "65T-Waltham::EQPT_1_9"
+  },
+  "23068697": {
+    "riskValue": 25,
+    "riskType": "Line Card",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_8"
+  },
+  "19922952": {
+    "riskValue": 8,
+    "riskType": "Add/Drop Bank",
+    "region": 1,
+    "name": "65T-Weston::EQPT_1_9"
+  }
+}

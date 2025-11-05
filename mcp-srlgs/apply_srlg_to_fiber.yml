@@ -1,0 +1,70 @@
+---
+# This playbook applies an SRLG to a fiber pair.  Parameters can be 
+# passed in with the -e argument.  If an SRLG is not specified, this 
+# playbook will retrieve an SRLG from the external conduit pool.
+# If an srlg is retrieved, a label and region should be specified.
+# Defaults are defined here and the Region parameter will have to be
+# updated based on your network's Regions.
+#
+# Parameters:
+#     nodeA:  TID or node name of one end of the fiber
+#     rlaA:   The port on which the fiber is connected 
+#     nodeZ:  TID or node name of the other end of the fiber
+#     rlaZ:   The port on which the fiber is connected 
+# 
+#     srlg:   SRLG to be applied to this fiber pair, if unspecified, a new SRLG will be retrieved
+#
+#     label:  Label assigned to new SRLG if it is retrieved
+#     region: Region assigned to new SRLG if it is retrieved
+#
+# Sample Usage:
+#
+#   apply_srlg_to_fiber.yml -e "nodeA=65T-Cambridge rlaA=1-2 nodeZ=65T-Waltham rlaZ=1-2 label=rte2"
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    nodeA: "aend"
+    rlaA: "0"
+    nodeZ: "zend"
+    rlaZ: "0"
+    srlg: 0                     # if SRLG is passed in, use it.  Otherwise, get an SRLG.
+    region: NorthEastRegion     #default region - come up with better solution -baf
+    label: "conduit"
+    overwrite: 0
+  tasks:
+
+  - name: fail the play if nodeA, rlaA, nodeZ, or rlaZ is not passed in
+    fail:
+      msg:
+        - "Usage: apply_srlg_to_fiber.yml -e nodeA=<> rlaA=<> nodeZ=<> rlaZ=<>"
+        - "Please run cache_all_fibers.yml prior to applying all SRLGs"
+    when: rlaA == "0" or rlaZ == "0" or nodeA == "aend" or nodeZ == "zend"
+
+  - name: make default label when label not passed in
+    set_fact:
+      label: "{{ nodeA }}{{ rlaA }}::{{ nodeZ }}{{ rlaZ }}"
+      when: label == "conduit"
+
+  - include_tasks: task_get_token.yml
+
+  - name: set list of fibers
+    set_fact:
+      cacheable: true
+      fiber_list : "{{ result | get_fiber_from_tids(nodeA, rlaA, nodeZ, rlaZ) }}"
+  - debug:
+      var: fiber_list
+      verbosity: 1
+
+  # for each fiber get new SRLG if necessary and apply to fiber
+  - include_tasks: task_apply_srlg_to_fiber.yml
+    vars:
+      fiber: "{{ item }}"
+    with_items: "{{ fiber_list }}"
+
+  - debug:
+      var: srlg
+

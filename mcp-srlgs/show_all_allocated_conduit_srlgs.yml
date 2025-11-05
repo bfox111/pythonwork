@@ -1,0 +1,35 @@
+---
+
+# This playbook gets all externally allocated conduit srlgs.
+#
+#  this needs to be fixed to support next link for responses that span multiple packets. -baf
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+  - include_tasks: task_get_token.yml
+
+  - name: 'retrieve all allocated conduit SRLGs from external pool'
+    uri:
+      url: '{{ server }}/ifd/api/v2/srlg/externalSRLGs?isStructured=true&limit=200'
+      method: GET
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code:
+        - 201
+        - 200
+      return_content: yes
+    register: result
+
+  - name: print results
+    set_fact:
+      cacheable: false
+      srlg_list: "{{ result.json | json_query('data[*]') | parse_external_srlgs }}"
+  - debug:
+      msg: "Allocated SRLGs: {{ srlg_list }}"

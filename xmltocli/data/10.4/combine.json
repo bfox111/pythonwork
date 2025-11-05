@@ -1,0 +1,62 @@
+{
+    "fps" :  { "vlan-stack" : ["push-tpid",
+			       "push-pcp",
+			       "push-vid"]
+	     },
+    "mpls" :  { "protocol" : ["start-label",
+			      "end-label"]
+	     },
+    "maintenance-domain" :  { "maintenance-domain" : ["name-type",
+						      "md-level",
+						      "mhf-creation",
+							  "id-permission"],
+							  "maintenance-association-end-point" : ["interface",
+																	 "direction",
+																	 "administrative-state",
+																	 "ccm-ltm-priority",
+																	 "continuity-check"]
+	     },
+    "routing-policy" :  { "sequence" : ["ip-prefix",
+		                        "action"]
+			},
+    "interface-qos-binding" :
+            { "interface-qos-binding" : ["logical-port",
+					 "queue-group-instance"]
+	     },
+    "snmp" :  { "community" : [ "text-name",
+				"security-name"],
+		"notify" : [ "tag",
+			     "type"],
+		"access" : [ "context-match",
+			     "notify-view"]
+	      },
+    "egress-qos" :
+            { "egress-qos" : ["cos-queue-map",
+			      "scheduler-profile",
+			      "queue-group-profile",
+			      "scheduler",
+			      "queue-group"],
+              "scheduler" : ["instance-id",
+			      "parent-port",
+			      "scheduler-profile"],
+              "queue-group" : ["instance-id",
+			      "parent-scheduler",
+			      "queue-group-profile"],
+              "queue" : ["cir",
+			 "cir-percent",
+			 "cbs",
+			 "eir",
+			 "eir-percent",
+			 "ebs"],
+              "scheduler-profile" : [
+				     "scheduling-algorithm",
+				     "cir",
+				     "cir-percent",
+				     "cbs",
+				     "eir",
+				     "eir-percent",
+				     "ebs",
+				     "cir-policy",
+				     "eir-policy"]
+	     }
+}

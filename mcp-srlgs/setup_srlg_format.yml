@@ -1,0 +1,125 @@
+---
+# This playbook sets up the SRLG format in MCP.
+# srlg_int_format shows the intended format.  It is a 32 bit number.
+#
+# It is idempotent so you know when the format has been changed.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    srlg_int_format:
+      - name: "subNetwork"
+        startPos : 4
+        length : 5
+      - name: "riskType"
+        startPos : 9
+        length : 4
+      - name: "riskValue"
+        startPos : 13
+        length : 20
+  tasks:
+  - import_tasks: task_get_token.yml
+
+
+  - name: 'Get SRLG Format'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat'
+      method: GET
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+    register: result
+
+  - name: Get SRLG Format
+    block:
+    - name: Set srlg_format fact
+      set_fact:
+        cacheable: false
+        srlg_format_now: "{{ result.json | json_query('data.attributes.structure[*]') | srlg_format_parser }}"
+  - name: print current srlg format value
+    debug:
+      msg: "{{ srlg_format_now }}"
+      verbosity: 1
+
+  - name: 'Does SRLG Format differ from Intent'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat'
+      method: GET
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+    register: result
+  - name: Diff SRLG Formats
+    block:
+    - name: Set srlg_format fact
+      set_fact:
+        cacheable: false
+        needed_srlg_format_changes: "{{ srlg_int_format |  srlg_struct_diff(srlg_format_now) }}"
+  - name: print srlg format value
+    debug:
+      msg: "{{ needed_srlg_format_changes }}"
+
+  - name: 'Update SRLG Format with Intent'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat'
+      method: PATCH
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      body:
+        {
+        "operations": [{
+          "op": "replace",
+          "forceUpdate": true,
+            "attributes": {
+              "isEnabled": true,
+              "type": "structured",
+              "isAutoAssignmentOn": true,
+              "isPropagationOn": true,
+              "displayFormat": "decimal",
+              "length": "32",
+              "structure": [{
+                  "name": "{{ srlg_int_format[0]['name'] }}",
+                  "displayName": "Region",
+                  "startPos": "{{ srlg_int_format[0]['startPos'] }}",
+                  "length": "{{ srlg_int_format[0]['length'] }}",
+                  "displayFormat": "enum",
+                  "isPoolIdentifier": true
+                },
+                {
+                  "name": "{{ srlg_int_format[1]['name'] }}",
+                  "displayName": "riskType",
+                  "startPos": "{{ srlg_int_format[1]['startPos'] }}",
+                  "length": "{{ srlg_int_format[1]['length'] }}",
+                  "displayFormat": "enum",
+                  "isPoolIdentifier": true
+                },
+                {
+                  "name": "{{ srlg_int_format[2]['name'] }}",
+                  "displayName": "riskValue",
+                  "startPos": "{{ srlg_int_format[2]['startPos'] }}",
+                  "length": "{{ srlg_int_format[2]['length'] }}",
+                  "displayFormat": "decimal"
+                }
+              ]
+            }
+
+        }]
+      }
+      body_format: json
+      status_code: 202
+    register: result
+    when: needed_srlg_format_changes == true
+    changed_when: needed_srlg_format_changes == true
+
+  - name: after set SRLG Format
+    debug:
+      msg: results are "{{ result.json }}"
+      verbosity: 1
+    when: needed_srlg_format_changes == true

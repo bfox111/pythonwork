@@ -1,0 +1,85 @@
+---
+
+# This playbook defines the PEC codes that comprise SRLG Risk Types.
+# If a new part number is added, this should be updated.
+#
+# It is idempotent so you know when the format has been changed.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    srlg_rt_pecs:
+      - riskType: "ROADM Degree"
+        values : ["NTK722AA"]
+      - riskType: "Add/Drop Bank"
+        values : ["NTK723AA", "NTK720CA"]
+      - riskType: "Line Module"
+        values : ["NTK762EA", "NTK762MA", "NTK614AA"]
+
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: 'Get SRLG Risk Type PEC Values'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/assignableEntityConfigurations?entityType=equipments'
+      method: GET
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+    register: result
+
+  - name: Parse SRLG Risk Type PECs
+    block:
+    - name: Set srlg_risk_type_pec_values fact
+      set_fact:
+        cacheable: true
+        srlg_pecs_now: "{{ result.json | json_query('data[0].attributes.filters[*]') | srlg_pecs_parser }}"
+    - name: print results
+      debug:
+        msg: srlg_pecs_now is "{{ srlg_pecs_now }}"
+        verbosity: 1
+
+  - name: 'Do SRLG Risk Type PECs differ from Intent'
+    block:
+    - name: Call slrg_pecs_now parser
+      set_fact:
+        cacheable: false
+        pecs_change_list: "{{ srlg_rt_pecs | srlg_pecs_diff(srlg_pecs_now) }}"
+    - name: Get body for delete message
+      set_fact:
+        cacheable: false
+        patch_body: "{{ pecs_change_list['filters'] }}"
+  - name: print srlg format value
+    debug:
+      msg: "{{ patch_body }}"
+
+  - name: 'Patch SRLG Risk Type PECs'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/assignableEntityConfigurations/assignableEntityConfiguration::equipments'
+      method: PATCH
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      body:
+        {
+          "operations": [
+            {
+              "op": "replace",
+              "attributes": {
+                        "entityType": "equipments",
+                        "filters":  "{{ patch_body }}"
+                    }
+            }
+          ]
+        }
+      body_format: json
+      status_code: 202, 200
+    register: result
+    when: patch_body != []
+    changed_when: result.status == 202 or result.status == 200
+

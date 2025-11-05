@@ -1,0 +1,42 @@
+---
+# This playbook clears all auto-defined SRLGs on the equipment.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: 'clear auto assigned SRLGs on equipment'
+    uri:
+      url: '{{ server }}/ifd/api/v2/srlg'
+      method: POST
+      body:
+        {
+          data: {
+                "op": "clear_auto_assign",
+                "attributes" : {
+                  "resourceType" : "equipment"
+                }
+              }
+        }
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code: 202
+    register: result
+
+  - name: get job_id
+    set_fact:
+      cacheable: false
+      job_id: "{{ result.json['id'] }}"
+
+  - debug:
+      var: job_id
+      verbosity: 3
+
+  - import_tasks: task_await_job_completion.yml

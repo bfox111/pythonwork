@@ -1,0 +1,2518 @@
+[
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-5-2": {
+      "srlgs": [
+        "19922945",
+        "19922950",
+        "23068694",
+        "23068676",
+        "17825794",
+        "17825793",
+        "18874376"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-5-2",
+      "srlg_info": [
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "23068676",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "18874376",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-5-3": {
+      "srlgs": [
+        "23068699",
+        "19922950",
+        "18874380",
+        "23068676",
+        "17825796",
+        "19922949",
+        "17825793"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-5-3",
+      "srlg_info": [
+        {
+          "id": "23068699",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "23068676",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-5-4": {
+      "srlgs": [
+        "23068689",
+        "18874374",
+        "19922950",
+        "23068676",
+        "17825795",
+        "17825793",
+        "19922951"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-5-4",
+      "srlg_info": [
+        {
+          "id": "23068689",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "18874374",
+          "riskType": "ROADM Degree",
+          "name": "65T-Waltham::EQPT_1_1"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "23068676",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-6-2": {
+      "srlgs": [
+        "23068677",
+        "23068678",
+        "17825793"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-6-2",
+      "srlg_info": [
+        {
+          "id": "23068677",
+          "riskType": "Line Module",
+          "name": "PTS-1::EQPT_1_7"
+        },
+        {
+          "id": "23068678",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_6"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-6-7": {
+      "srlgs": [
+        "23068690",
+        "23068678",
+        "17825793"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-6-7",
+      "srlg_info": [
+        {
+          "id": "23068690",
+          "riskType": "Line Module",
+          "name": "CO1::EQPT_1_6"
+        },
+        {
+          "id": "23068678",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_6"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-7-2": {
+      "srlgs": [
+        "23068679",
+        "17825793",
+        "23068675"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-7-2",
+      "srlg_info": [
+        {
+          "id": "23068679",
+          "riskType": "Line Module",
+          "name": "PTS-1::EQPT_1_8"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "23068675",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-7-7": {
+      "srlgs": [
+        "17825793",
+        "23068685",
+        "23068675"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-7-7",
+      "srlg_info": [
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "23068685",
+          "riskType": "Line Module",
+          "name": "CO1::EQPT_1_7"
+        },
+        {
+          "id": "23068675",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-8-2": {
+      "srlgs": [
+        "23068682",
+        "23068702",
+        "19922947",
+        "18874378",
+        "19922946",
+        "18874380",
+        "17825796",
+        "17825794",
+        "17825793"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-8-2",
+      "srlg_info": [
+        {
+          "id": "23068682",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "23068702",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-8-3": {
+      "srlgs": [
+        "23068687",
+        "23068682",
+        "19922946",
+        "18874380",
+        "17825796",
+        "18874379",
+        "17825795",
+        "17825793",
+        "19922948"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-8-3",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "23068682",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "18874379",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-8-4": {
+      "srlgs": [
+        "23068682",
+        "23068698",
+        "19922946",
+        "18874374",
+        "17825796",
+        "18874379",
+        "17825795",
+        "17825793",
+        "19922952"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-8-4",
+      "srlg_info": [
+        {
+          "id": "23068682",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "18874374",
+          "riskType": "ROADM Degree",
+          "name": "65T-Waltham::EQPT_1_1"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "18874379",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "0005992b-b598-3d0a-afef-1f895472fb43::TPE_1_FTP_IPDATA_ipi-8-5": {
+      "srlgs": [
+        "23068682",
+        "18874378",
+        "23068698",
+        "19922946",
+        "17825796",
+        "17825794",
+        "17825793",
+        "19922952",
+        "18874376"
+      ],
+      "name": "65T-Boston",
+      "interface": "ipi-8-5",
+      "srlg_info": [
+        {
+          "id": "23068682",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        },
+        {
+          "id": "18874376",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        }
+      ]
+    }
+  },
+  {
+    "05f33875-6c37-35e0-be58-3df923cd6a65::TPE_1_FTP_IPDATA_ipi-6-7": {
+      "srlgs": [
+        "23068681",
+        "17825795",
+        "23068683"
+      ],
+      "name": "CO2",
+      "interface": "ipi-6-7",
+      "srlg_info": [
+        {
+          "id": "23068681",
+          "riskType": "Line Module",
+          "name": "CO2::EQPT_1_6"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068683",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "05f33875-6c37-35e0-be58-3df923cd6a65::TPE_1_FTP_IPDATA_ipi-7-7": {
+      "srlgs": [
+        "17825795",
+        "23068673",
+        "23068692"
+      ],
+      "name": "CO2",
+      "interface": "ipi-7-7",
+      "srlg_info": [
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068673",
+          "riskType": "Line Module",
+          "name": "CO2::EQPT_1_7"
+        },
+        {
+          "id": "23068692",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "22d9ebcf-6e35-3900-acf4-6ba9a3d94fa5::TPE_1_FTP_IPDATA_ipC_7_1": {
+      "srlgs": [
+        "17825795",
+        "23068683",
+        "23068674"
+      ],
+      "name": "PTS-2",
+      "interface": "ipC_7_1",
+      "srlg_info": [
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068683",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_6"
+        },
+        {
+          "id": "23068674",
+          "riskType": "Line Module",
+          "name": "PTS-2::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "22d9ebcf-6e35-3900-acf4-6ba9a3d94fa5::TPE_1_FTP_IPDATA_ipC_8_1": {
+      "srlgs": [
+        "23068680",
+        "17825795",
+        "23068692"
+      ],
+      "name": "PTS-2",
+      "interface": "ipC_8_1",
+      "srlg_info": [
+        {
+          "id": "23068680",
+          "riskType": "Line Module",
+          "name": "PTS-2::EQPT_1_8"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068692",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "357f00a7-b11e-38a9-bdb5-4c337cc138f0::TPE_1_FTP_IPDATA_ipC-7-1": {
+      "srlgs": [
+        "23068677",
+        "23068678",
+        "17825793"
+      ],
+      "name": "PTS-1",
+      "interface": "ipC-7-1",
+      "srlg_info": [
+        {
+          "id": "23068677",
+          "riskType": "Line Module",
+          "name": "PTS-1::EQPT_1_7"
+        },
+        {
+          "id": "23068678",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_6"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "357f00a7-b11e-38a9-bdb5-4c337cc138f0::TPE_1_FTP_IPDATA_ipC-8-1": {
+      "srlgs": [
+        "23068679",
+        "17825793",
+        "23068675"
+      ],
+      "name": "PTS-1",
+      "interface": "ipC-8-1",
+      "srlg_info": [
+        {
+          "id": "23068679",
+          "riskType": "Line Module",
+          "name": "PTS-1::EQPT_1_8"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "23068675",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "43373618-3dde-3cb2-911a-ee9976c02f92::TPE_FTP_IPDATA_ipC31_1_6": {
+      "srlgs": [
+        "17825794",
+        "23068696"
+      ],
+      "name": "3926-2",
+      "interface": "ipC31_1_6",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068696",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-5-2": {
+      "srlgs": [
+        "23068699",
+        "23068689",
+        "17825796",
+        "18874379",
+        "19922949",
+        "17825795",
+        "19922951"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-5-2",
+      "srlg_info": [
+        {
+          "id": "23068699",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "23068689",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "18874379",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-5-3": {
+      "srlgs": [
+        "18874377",
+        "23068689",
+        "19922945",
+        "23068694",
+        "17825794",
+        "17825795",
+        "19922951"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-5-3",
+      "srlg_info": [
+        {
+          "id": "18874377",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_2"
+        },
+        {
+          "id": "23068689",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-5-4": {
+      "srlgs": [
+        "23068689",
+        "18874374",
+        "19922950",
+        "23068676",
+        "17825795",
+        "17825793",
+        "19922951"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-5-4",
+      "srlg_info": [
+        {
+          "id": "23068689",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "18874374",
+          "riskType": "ROADM Degree",
+          "name": "65T-Waltham::EQPT_1_1"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "23068676",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-6-2": {
+      "srlgs": [
+        "17825795",
+        "23068683",
+        "23068674"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-6-2",
+      "srlg_info": [
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068683",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_6"
+        },
+        {
+          "id": "23068674",
+          "riskType": "Line Module",
+          "name": "PTS-2::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-6-7": {
+      "srlgs": [
+        "23068681",
+        "17825795",
+        "23068683"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-6-7",
+      "srlg_info": [
+        {
+          "id": "23068681",
+          "riskType": "Line Module",
+          "name": "CO2::EQPT_1_6"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068683",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-6-9-1": {
+      "srlgs": [
+        "23068695",
+        "17825795",
+        "23068683"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-6-9-1",
+      "srlg_info": [
+        {
+          "id": "23068695",
+          "riskType": "Line Module",
+          "name": "PTS-3::EQPT_1_7"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068683",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-7-2": {
+      "srlgs": [
+        "23068680",
+        "17825795",
+        "23068692"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-7-2",
+      "srlg_info": [
+        {
+          "id": "23068680",
+          "riskType": "Line Module",
+          "name": "PTS-2::EQPT_1_8"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068692",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-7-7": {
+      "srlgs": [
+        "17825795",
+        "23068673",
+        "23068692"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-7-7",
+      "srlg_info": [
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068673",
+          "riskType": "Line Module",
+          "name": "CO2::EQPT_1_7"
+        },
+        {
+          "id": "23068692",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-8-2": {
+      "srlgs": [
+        "23068687",
+        "18874377",
+        "18874378",
+        "23068698",
+        "17825796",
+        "17825794",
+        "17825795",
+        "19922952",
+        "19922948"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-8-2",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "18874377",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_2"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-8-3": {
+      "srlgs": [
+        "23068687",
+        "23068682",
+        "19922946",
+        "18874380",
+        "17825796",
+        "18874379",
+        "17825795",
+        "17825793",
+        "19922948"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-8-3",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "23068682",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "18874379",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_1_FTP_IPDATA_ipi-8-4": {
+      "srlgs": [
+        "23068687",
+        "23068702",
+        "19922947",
+        "18874378",
+        "17825796",
+        "17825794",
+        "18874379",
+        "17825795",
+        "19922948"
+      ],
+      "name": "65T-Waltham",
+      "interface": "ipi-8-4",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "23068702",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "18874379",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "82847413-06e0-3aef-9ea2-70cb6623b858::TPE_1_FTP_IPDATA_ipi-7-1": {
+      "srlgs": [
+        "17825794",
+        "23068684",
+        "23068696"
+      ],
+      "name": "PTS-6",
+      "interface": "ipi-7-1",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068684",
+          "riskType": "Line Module",
+          "name": "PTS-6::EQPT_1_7"
+        },
+        {
+          "id": "23068696",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "82847413-06e0-3aef-9ea2-70cb6623b858::TPE_1_FTP_IPDATA_ipi-8-1": {
+      "srlgs": [
+        "23068700",
+        "17825796",
+        "23068686"
+      ],
+      "name": "PTS-6",
+      "interface": "ipi-8-1",
+      "srlg_info": [
+        {
+          "id": "23068700",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068686",
+          "riskType": "Line Module",
+          "name": "PTS-6::EQPT_1_8"
+        }
+      ]
+    }
+  },
+  {
+    "8a280fbc-33e7-335e-9bca-46a72787a235::TPE_1_FTP_IPDATA_ipi-7-1": {
+      "srlgs": [
+        "17825794",
+        "23068696",
+        "23068691"
+      ],
+      "name": "PTS-5",
+      "interface": "ipi-7-1",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068696",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_6"
+        },
+        {
+          "id": "23068691",
+          "riskType": "Line Module",
+          "name": "PTS-5::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "8a280fbc-33e7-335e-9bca-46a72787a235::TPE_1_FTP_IPDATA_ipi-8-1": {
+      "srlgs": [
+        "23068688",
+        "23068701",
+        "17825794"
+      ],
+      "name": "PTS-5",
+      "interface": "ipi-8-1",
+      "srlg_info": [
+        {
+          "id": "23068688",
+          "riskType": "Line Module",
+          "name": "PTS-5::EQPT_1_8"
+        },
+        {
+          "id": "23068701",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_7"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        }
+      ]
+    }
+  },
+  {
+    "9c2c22f1-a11a-3080-9467-dcab027045af::TPE_1_FTP_IPDATA_ipi-6-7": {
+      "srlgs": [
+        "23068690",
+        "23068678",
+        "17825793"
+      ],
+      "name": "CO1",
+      "interface": "ipi-6-7",
+      "srlg_info": [
+        {
+          "id": "23068690",
+          "riskType": "Line Module",
+          "name": "CO1::EQPT_1_6"
+        },
+        {
+          "id": "23068678",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_6"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "9c2c22f1-a11a-3080-9467-dcab027045af::TPE_1_FTP_IPDATA_ipi-7-7": {
+      "srlgs": [
+        "17825793",
+        "23068685",
+        "23068675"
+      ],
+      "name": "CO1",
+      "interface": "ipi-7-7",
+      "srlg_info": [
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "23068685",
+          "riskType": "Line Module",
+          "name": "CO1::EQPT_1_7"
+        },
+        {
+          "id": "23068675",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "bcb1378f-ee5a-32f6-9b24-a66d98da368c::TPE_1_FTP_IPDATA_ipi-7-2": {
+      "srlgs": [
+        "23068695",
+        "17825795",
+        "23068683"
+      ],
+      "name": "PTS-3",
+      "interface": "ipi-7-2",
+      "srlg_info": [
+        {
+          "id": "23068695",
+          "riskType": "Line Module",
+          "name": "PTS-3::EQPT_1_7"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "23068683",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "bcb1378f-ee5a-32f6-9b24-a66d98da368c::TPE_1_FTP_IPDATA_ipi-7-3": {
+      "srlgs": [
+        "17825796",
+        "23068695",
+        "23068697"
+      ],
+      "name": "PTS-3",
+      "interface": "ipi-7-3",
+      "srlg_info": [
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068695",
+          "riskType": "Line Module",
+          "name": "PTS-3::EQPT_1_7"
+        },
+        {
+          "id": "23068697",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "bcb1378f-ee5a-32f6-9b24-a66d98da368c::TPE_1_FTP_IPDATA_ipi-8-2": {
+      "srlgs": [
+        "23068700",
+        "17825796",
+        "23068693"
+      ],
+      "name": "PTS-3",
+      "interface": "ipi-8-2",
+      "srlg_info": [
+        {
+          "id": "23068700",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068693",
+          "riskType": "Line Module",
+          "name": "PTS-3::EQPT_1_8"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-5-2": {
+      "srlgs": [
+        "19922945",
+        "19922950",
+        "23068694",
+        "23068676",
+        "17825794",
+        "17825793",
+        "18874376"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-5-2",
+      "srlg_info": [
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "23068676",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "18874376",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-5-3": {
+      "srlgs": [
+        "18874377",
+        "23068689",
+        "19922945",
+        "23068694",
+        "17825794",
+        "17825795",
+        "19922951"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-5-3",
+      "srlg_info": [
+        {
+          "id": "18874377",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_2"
+        },
+        {
+          "id": "23068689",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-5-4": {
+      "srlgs": [
+        "23068699",
+        "18874378",
+        "19922945",
+        "23068694",
+        "17825796",
+        "17825794",
+        "19922949"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-5-4",
+      "srlg_info": [
+        {
+          "id": "23068699",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-6-2": {
+      "srlgs": [
+        "17825794",
+        "23068696",
+        "23068691"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-6-2",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068696",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_6"
+        },
+        {
+          "id": "23068691",
+          "riskType": "Line Module",
+          "name": "PTS-5::EQPT_1_7"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-6-3": {
+      "srlgs": [
+        "17825794",
+        "23068684",
+        "23068696"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-6-3",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068684",
+          "riskType": "Line Module",
+          "name": "PTS-6::EQPT_1_7"
+        },
+        {
+          "id": "23068696",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-6-9-1": {
+      "srlgs": [
+        "17825794",
+        "23068696"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-6-9-1",
+      "srlg_info": [
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "23068696",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-7-2": {
+      "srlgs": [
+        "23068688",
+        "23068701",
+        "17825794"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-7-2",
+      "srlg_info": [
+        {
+          "id": "23068688",
+          "riskType": "Line Module",
+          "name": "PTS-5::EQPT_1_8"
+        },
+        {
+          "id": "23068701",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_7"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-8-2": {
+      "srlgs": [
+        "23068682",
+        "23068702",
+        "19922947",
+        "18874378",
+        "19922946",
+        "18874380",
+        "17825796",
+        "17825794",
+        "17825793"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-8-2",
+      "srlg_info": [
+        {
+          "id": "23068682",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "23068702",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-8-3": {
+      "srlgs": [
+        "23068702",
+        "19922947",
+        "23068698",
+        "18874380",
+        "17825796",
+        "17825794",
+        "17825793",
+        "19922952",
+        "18874376"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-8-3",
+      "srlg_info": [
+        {
+          "id": "23068702",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        },
+        {
+          "id": "18874376",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        }
+      ]
+    }
+  },
+  {
+    "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_1_FTP_IPDATA_ipi-8-4": {
+      "srlgs": [
+        "23068687",
+        "23068702",
+        "19922947",
+        "18874378",
+        "17825796",
+        "17825794",
+        "18874379",
+        "17825795",
+        "19922948"
+      ],
+      "name": "65T-Cambridge",
+      "interface": "ipi-8-4",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "23068702",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "18874379",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-5-2": {
+      "srlgs": [
+        "23068699",
+        "23068689",
+        "17825796",
+        "18874379",
+        "19922949",
+        "17825795",
+        "19922951"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-5-2",
+      "srlg_info": [
+        {
+          "id": "23068699",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "23068689",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "18874379",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922951",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_4"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-5-3": {
+      "srlgs": [
+        "23068699",
+        "19922950",
+        "18874380",
+        "23068676",
+        "17825796",
+        "19922949",
+        "17825793"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-5-3",
+      "srlg_info": [
+        {
+          "id": "23068699",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "19922950",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_4"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "23068676",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-5-4": {
+      "srlgs": [
+        "23068699",
+        "18874378",
+        "19922945",
+        "23068694",
+        "17825796",
+        "17825794",
+        "19922949"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-5-4",
+      "srlg_info": [
+        {
+          "id": "23068699",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_5"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "19922945",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_3"
+        },
+        {
+          "id": "23068694",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_5"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "19922949",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_3"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-6-2": {
+      "srlgs": [
+        "23068704",
+        "17825796",
+        "23068697"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-6-2",
+      "srlg_info": [
+        {
+          "id": "23068704",
+          "riskType": "Line Module",
+          "name": "PTS-4::EQPT_1_7"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068697",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-6-9-1": {
+      "srlgs": [
+        "17825796",
+        "23068695",
+        "23068697"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-6-9-1",
+      "srlg_info": [
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068695",
+          "riskType": "Line Module",
+          "name": "PTS-3::EQPT_1_7"
+        },
+        {
+          "id": "23068697",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-7-2": {
+      "srlgs": [
+        "23068700",
+        "23068703",
+        "17825796"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-7-2",
+      "srlg_info": [
+        {
+          "id": "23068700",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "23068703",
+          "riskType": "Line Module",
+          "name": "PTS-4::EQPT_1_8"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-7-3": {
+      "srlgs": [
+        "23068700",
+        "17825796",
+        "23068686"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-7-3",
+      "srlg_info": [
+        {
+          "id": "23068700",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068686",
+          "riskType": "Line Module",
+          "name": "PTS-6::EQPT_1_8"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-7-9-1": {
+      "srlgs": [
+        "23068700",
+        "17825796",
+        "23068693"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-7-9-1",
+      "srlg_info": [
+        {
+          "id": "23068700",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068693",
+          "riskType": "Line Module",
+          "name": "PTS-3::EQPT_1_8"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-8-2": {
+      "srlgs": [
+        "23068687",
+        "18874377",
+        "18874378",
+        "23068698",
+        "17825796",
+        "17825794",
+        "17825795",
+        "19922952",
+        "19922948"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-8-2",
+      "srlg_info": [
+        {
+          "id": "23068687",
+          "riskType": "Line Module",
+          "name": "65T-Waltham::EQPT_1_8"
+        },
+        {
+          "id": "18874377",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_2"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        },
+        {
+          "id": "19922948",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Waltham::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-8-3": {
+      "srlgs": [
+        "23068702",
+        "19922947",
+        "23068698",
+        "18874380",
+        "17825796",
+        "17825794",
+        "17825793",
+        "19922952",
+        "18874376"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-8-3",
+      "srlg_info": [
+        {
+          "id": "23068702",
+          "riskType": "Line Module",
+          "name": "65T-Cambridge::EQPT_1_8"
+        },
+        {
+          "id": "19922947",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Cambridge::EQPT_1_9"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "18874380",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_2"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        },
+        {
+          "id": "18874376",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-8-4": {
+      "srlgs": [
+        "23068682",
+        "23068698",
+        "19922946",
+        "18874374",
+        "17825796",
+        "18874379",
+        "17825795",
+        "17825793",
+        "19922952"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-8-4",
+      "srlg_info": [
+        {
+          "id": "23068682",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "18874374",
+          "riskType": "ROADM Degree",
+          "name": "65T-Waltham::EQPT_1_1"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "18874379",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_12"
+        },
+        {
+          "id": "17825795",
+          "riskType": "Photonic Node",
+          "name": "65T-Waltham"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        }
+      ]
+    }
+  },
+  {
+    "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_1_FTP_IPDATA_ipi-8-5": {
+      "srlgs": [
+        "23068682",
+        "18874378",
+        "23068698",
+        "19922946",
+        "17825796",
+        "17825794",
+        "17825793",
+        "19922952",
+        "18874376"
+      ],
+      "name": "65T-Weston",
+      "interface": "ipi-8-5",
+      "srlg_info": [
+        {
+          "id": "23068682",
+          "riskType": "Line Module",
+          "name": "65T-Boston::EQPT_1_8"
+        },
+        {
+          "id": "18874378",
+          "riskType": "ROADM Degree",
+          "name": "65T-Weston::EQPT_1_1"
+        },
+        {
+          "id": "23068698",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_8"
+        },
+        {
+          "id": "19922946",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Boston::EQPT_1_9"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "17825794",
+          "riskType": "Photonic Node",
+          "name": "65T-Cambridge"
+        },
+        {
+          "id": "17825793",
+          "riskType": "Photonic Node",
+          "name": "65T-Boston"
+        },
+        {
+          "id": "19922952",
+          "riskType": "Add/Drop Bank",
+          "name": "65T-Weston::EQPT_1_9"
+        },
+        {
+          "id": "18874376",
+          "riskType": "ROADM Degree",
+          "name": "65T-Cambridge::EQPT_1_1"
+        }
+      ]
+    }
+  },
+  {
+    "fcd01f84-1914-36c0-84ea-7fcb1d5804d9::TPE_1_FTP_IPDATA_ipi-7-1": {
+      "srlgs": [
+        "23068704",
+        "17825796",
+        "23068697"
+      ],
+      "name": "PTS-4",
+      "interface": "ipi-7-1",
+      "srlg_info": [
+        {
+          "id": "23068704",
+          "riskType": "Line Module",
+          "name": "PTS-4::EQPT_1_7"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        },
+        {
+          "id": "23068697",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_6"
+        }
+      ]
+    }
+  },
+  {
+    "fcd01f84-1914-36c0-84ea-7fcb1d5804d9::TPE_1_FTP_IPDATA_ipi-8-1": {
+      "srlgs": [
+        "23068700",
+        "23068703",
+        "17825796"
+      ],
+      "name": "PTS-4",
+      "interface": "ipi-8-1",
+      "srlg_info": [
+        {
+          "id": "23068700",
+          "riskType": "Line Module",
+          "name": "65T-Weston::EQPT_1_7"
+        },
+        {
+          "id": "23068703",
+          "riskType": "Line Module",
+          "name": "PTS-4::EQPT_1_8"
+        },
+        {
+          "id": "17825796",
+          "riskType": "Photonic Node",
+          "name": "65T-Weston"
+        }
+      ]
+    }
+  }
+]

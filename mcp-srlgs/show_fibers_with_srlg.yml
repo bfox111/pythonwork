@@ -1,0 +1,32 @@
+---
+
+# This playbook creates gets information about a particular srlg.  
+#
+# Usage:  Usage: show_fibers_with_srlg.yml -e srlg=<>
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    srlg : 0
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: fail the play if the previous command did not succeed
+    fail:
+      msg: "Usage: show_fibers_with_srlg.yml -e srlg=<>"
+    when: srlg == 0
+
+  - import_tasks: task_get_srlg_info.yml
+
+  - name: print SRLG information
+    debug:
+      msg: "{{ srlg_info[srlg].fiber }}"
+
+
+
+
+

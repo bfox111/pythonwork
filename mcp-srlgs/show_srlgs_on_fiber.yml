@@ -1,0 +1,51 @@
+---
+
+# This playbook shows the SRLGs on a fiber.  
+#
+# Usage:  Usage: show_srlgs_on_fiber.yml -e nodeA=<> rlaA=<> nodeZ=<> rlaZ=<>
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    nodeA: "aend"
+    rlaA: "0"
+    nodeZ: "zend"
+    rlaZ: "0"
+    srlg: 0                     # if SRLG is passed in, use it.  Otherwise, get an SRLG.
+    region: NorthEastRegion     #default region - come up with better solution -baf
+    label: "conduit"
+    overwrite: 0
+  tasks:
+
+  - name: fail the play if nodeA, nodeZ, rlaA, or rlaZ is not passed in
+    fail:
+      msg:
+        - "Usage: show_srlgs_on_fiber.yml -e nodeA=<> rlaA=<> nodeZ=<> rlaZ=<>"
+    when: rlaA == "0" or rlaZ == "0" or nodeA == "aend" or nodeZ == "zend"
+
+  - name: make default label when label not passed in
+    set_fact:
+      label: "{{ nodeA }}{{ rlaA }}::{{ nodeZ }}{{ rlaZ }}"
+      when: label == "conduit"
+
+  - include_tasks: task_get_token.yml
+
+  - name: set list of fibers
+    set_fact:
+      cacheable: true
+      fiber_list : "{{ result | get_fiber_from_tids(nodeA, rlaA, nodeZ, rlaZ) }}"
+  - debug:
+      var: fiber_list
+      verbosity: 1
+
+  # for each fiber get new SRLG if necessary and apply to fiber
+  - include_tasks: task_get_srlgs_on_fiber.yml
+    vars:
+      fiber: "{{ item }}"
+    with_items: "{{ fiber_list }}"
+  - debug:
+      var: srlg_list
+

@@ -1,0 +1,51 @@
+---
+# This is a super playbook.  It calls other playbooks to remove all SRLGs
+# from the network. 
+#
+# 
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+    - debug:
+        msg: 'When this completes, let nodes synchronize, then run show_planned_vs_discovered_srlgs.yml'
+
+- name: 'Clear all shareable SRLGs'
+  import_playbook: clear_shareable_srlgs.yml
+
+- name: 'Audit and write Facility Bypass Profiles to remove shareables'
+  import_playbook: audit_and_write_fb_profiles.yml
+
+- name: 'Clear node SRLGs'
+  import_playbook: clear_auto_assign_nodes.yml
+
+- name: 'Clear equipment SRLGs'
+  import_playbook: clear_auto_assign_equipment.yml
+
+- name: 'Determine new shareables for each IP interface'
+  import_playbook: auto_derive_shareable_srlgs.yml
+
+- name: 'Check my mismatches here - planned should be empty, discovered should have values'
+  import_playbook: show_planned_vs_discovered_srlgs.yml -v
+
+# - debug:
+#     msg: 'Releasing all conduit SRLGs will release SRLGs from Fiber'
+
+- name: 'Return All Manual SRLGs to External Conduit Pool'
+  import_playbook: release_all_allocated_conduit_srlgs.yml
+
+- name: 'Determine new applicable SRLGs for each IP interface'
+  import_playbook: auto_derive_ip_intf_srlgs.yml
+
+- name: 'Write to network'
+  import_playbook: write_to_network.yml
+
+
+# - debug:
+#     msg: 'Nodes need to synchronize before we can check the state of the network with MCP'
+# - debug:
+#     msg: 'When nodes are synchronized, run show_planned_vs_discovered_srlgs.yml. No SRLGs should be shown'
+

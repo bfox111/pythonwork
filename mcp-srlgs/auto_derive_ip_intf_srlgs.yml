@@ -1,0 +1,44 @@
+---
+# This playbook determines which SRLGs should be on each IP interface.  While SRLGs are 
+# applied to nodes and equipment within MCP, they are applied to IP interfaces on the routers 
+# themselves.  This playbook determines which SRLGs should be on each IP interface but does 
+# not push that to the network.  That is done in write_to_network.yml  
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: 'propagate SRLGs to IP interfaces'
+    uri:
+      url: '{{ server }}/ifd/api/v2/srlg'
+      method: POST
+      body:
+        {
+          data: {
+                "op": "propagate",
+                "attributes" : {
+                }
+              }
+        }
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code: 202
+    register: result
+
+  - name: get job_id
+    set_fact:
+      cacheable: false
+      job_id: "{{ result.json['id'] }}"
+
+  - debug:
+      var: job_id
+      verbosity: 3
+
+  - import_tasks: task_await_job_completion.yml

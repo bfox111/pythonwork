@@ -1,0 +1,36 @@
+---
+
+# This task gets the product IDs that may be required by different playbooks.
+#
+#  Returns: bp_keyed_products
+#
+#  Sample usage:
+#
+# ServiceIntentEndPoint = {{ bp_keyed_products['ifd.v6.resourceTypes.ServiceIntentEndPoint']
+#
+# Author: Jeff Groom <jgroom@ciena.com>
+
+- name: '*** get products ***'
+  uri:
+    url: '{{ server }}/bpocore/market/api/v1/products?includeInactive=true'
+    method: GET
+    validate_certs: no
+    headers:
+      Content-Type: application/json
+      Authorization: "Bearer {{ token }}"
+  register: result
+
+- name: Set bp_keyed_products fact
+  block:
+  - name: Set bp_keyed_products fact
+    set_fact:
+      cacheable: false
+      tmp: "{{ result.json['items'] }}"
+  - name: Set bp_keyed_products fact
+    set_fact:
+      cacheable: false
+      bp_keyed_products: "{{ tmp | items2dict(key_name='resourceTypeId', value_name='id') }}"
+  - name: print bp_keyed_products
+    debug:
+      msg: "bp_keyed_products: {{ bp_keyed_products }}"
+      verbosity: 3

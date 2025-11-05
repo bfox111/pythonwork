@@ -1,0 +1,6048 @@
+*****************************
+ERROR: protocol access denied (11): (null)
+*****************************
+<?xml version="1.0" ?>
+<nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:f8830388-b21a-4703-8d1f-2b2d84da0931">
+	<nc:edit-config>
+		<nc:target>
+			<nc:running/>
+		</nc:target>
+		<nc:default-operation>merge</nc:default-operation>
+		<nc:config xmlns:ncx="http://netconfcentral.org/ns/yuma-ncx">
+			<dhcp-client xmlns="http://www.ciena.com/ns/yang/ciena-dhcp">
+				<client xmlns="http://www.ciena.com/ns/yang/ciena-dhcp-multi">
+					<interface-name>mgmtbr0</interface-name>
+					<admin-enable>false</admin-enable>
+				</client>
+			</dhcp-client>
+			<interfaces xmlns="http://openconfig.net/yang/interfaces">
+				<interface>
+					<name>mgmtbr0</name>
+					<ipv4 xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ip">
+						<addresses>
+							<address>
+								<ip>10.92.44.205</ip>
+								<config>
+									<ip>10.92.44.205</ip>
+									<prefix-length>24</prefix-length>
+								</config>
+							</address>
+						</addresses>
+					</ipv4>
+				</interface>
+				<interface>
+					<name>5</name>
+					<config>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1Gb</port-speed>
+					</config>
+				</interface>
+				<interface>
+					<name>6</name>
+					<config>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1Gb</port-speed>
+					</config>
+				</interface>
+			</interfaces>
+			<rib xmlns="http://ciena.com/ns/yang/ciena/ciena-rib">
+				<vrf>
+					<name>default</name>
+					<ipv4>
+						<destination-prefix>0.0.0.0/0</destination-prefix>
+						<next-hop>
+							<address>10.92.44.1</address>
+						</next-hop>
+					</ipv4>
+				</vrf>
+			</rib>
+			<system xmlns="http://openconfig.net/yang/system">
+				<config>
+					<hostname>5171-2P</hostname>
+					<contact xmlns="http://www.ciena.com/ns/yang/ciena-system">list.nate@ciena.com</contact>
+					<motd-banner>#################################################Successfully logged into 5171-2PTo reset the device to base config: `system reset factory-defaults`note: after the device receives a DHCP address during reset it will be configured with static IP and hostnameTo watch the boot process via console: `telnet 10.92.44.5 6006`DO NOT CHANGE THE PASSWORD OF THE DIAG USERDO NOT CHANGE THE INSTALLED SOFTWARE WITHOUT PRIOR APPROVAL FROM THE NATE TEAM (list.nate@ciena.com)#################################################</motd-banner>
+				</config>
+				<ntp xmlns="http://www.ciena.com/ns/yang/ciena-ntp">
+					<admin-state>enabled</admin-state>
+					<mode>polling</mode>
+					<polling-interval-min>16</polling-interval-min>
+					<polling-interval-max>16</polling-interval-max>
+					<associations>
+						<remote-ntp-server>
+							<server-entry>
+								<address>10.92.44.130</address>
+								<admin-state>enabled</admin-state>
+							</server-entry>
+						</remote-ntp-server>
+					</associations>
+				</ntp>
+			</system>
+			<license-management-config xmlns="urn:ciena:params:xml:ns:yang:ciena:ciena-licensing">
+				<license-server-config>
+					<hostname>10.75.1.37</hostname>
+				</license-server-config>
+			</license-management-config>
+		</nc:config>
+	</nc:edit-config>
+</nc:rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="2">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<server xmlns="http://yumaworks.com/ns/yumaworks-server">
+				<log-level>debug4</log-level>
+			</server>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<components xmlns="http://openconfig.net/yang/platform">
+				<component>
+					<name>5171</name>
+					<config>
+						<name>5171</name>
+					</config>
+					<properties>
+						<property>
+							<name>base-mac</name>
+							<config>
+								<name>base-mac</name>
+							</config>
+						</property>
+						<property>
+							<name>mac-range</name>
+							<config>
+								<name>mac-range</name>
+							</config>
+						</property>
+						<property>
+							<name>status-led</name>
+							<config>
+								<name>status-led</name>
+							</config>
+						</property>
+						<property>
+							<name>alarm-led</name>
+							<config>
+								<name>alarm-led</name>
+							</config>
+						</property>
+						<property>
+							<name>psa-led</name>
+							<config>
+								<name>psa-led</name>
+							</config>
+						</property>
+						<property>
+							<name>psb-led</name>
+							<config>
+								<name>psb-led</name>
+							</config>
+						</property>
+					</properties>
+					<subcomponents>
+						<subcomponent>
+							<name>dying-gasp</name>
+							<config>
+								<name>dying-gasp</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan-board</name>
+							<config>
+								<name>fan-board</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>psu-board</name>
+							<config>
+								<name>psu-board</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>cpu1-temperature</name>
+							<config>
+								<name>cpu1-temperature</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>cpu2-temperature</name>
+							<config>
+								<name>cpu2-temperature</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>front-temperature</name>
+							<config>
+								<name>front-temperature</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>switch-temperature</name>
+							<config>
+								<name>switch-temperature</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>slot1</name>
+							<config>
+								<name>slot1</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>slot2</name>
+							<config>
+								<name>slot2</name>
+							</config>
+						</subcomponent>
+					</subcomponents>
+				</component>
+				<component>
+					<name>dying-gasp</name>
+					<config>
+						<name>dying-gasp</name>
+					</config>
+				</component>
+				<component>
+					<name>fan-board</name>
+					<config>
+						<name>fan-board</name>
+					</config>
+					<subcomponents>
+						<subcomponent>
+							<name>fan1</name>
+							<config>
+								<name>fan1</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan2</name>
+							<config>
+								<name>fan2</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan3</name>
+							<config>
+								<name>fan3</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan4</name>
+							<config>
+								<name>fan4</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan5</name>
+							<config>
+								<name>fan5</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan6</name>
+							<config>
+								<name>fan6</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan7</name>
+							<config>
+								<name>fan7</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan8</name>
+							<config>
+								<name>fan8</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan9</name>
+							<config>
+								<name>fan9</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan10</name>
+							<config>
+								<name>fan10</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan11</name>
+							<config>
+								<name>fan11</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>fan12</name>
+							<config>
+								<name>fan12</name>
+							</config>
+						</subcomponent>
+					</subcomponents>
+				</component>
+				<component>
+					<name>fan1</name>
+					<config>
+						<name>fan1</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan2</name>
+					<config>
+						<name>fan2</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan3</name>
+					<config>
+						<name>fan3</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan4</name>
+					<config>
+						<name>fan4</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan5</name>
+					<config>
+						<name>fan5</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan6</name>
+					<config>
+						<name>fan6</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan7</name>
+					<config>
+						<name>fan7</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan8</name>
+					<config>
+						<name>fan8</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan9</name>
+					<config>
+						<name>fan9</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan10</name>
+					<config>
+						<name>fan10</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan11</name>
+					<config>
+						<name>fan11</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>fan12</name>
+					<config>
+						<name>fan12</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>current-speed</name>
+							<config>
+								<name>current-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>avg-speed</name>
+							<config>
+								<name>avg-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>max-speed</name>
+							<config>
+								<name>max-speed</name>
+							</config>
+						</property>
+						<property>
+							<name>min-speed</name>
+							<config>
+								<name>min-speed</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>psu-board</name>
+					<config>
+						<name>psu-board</name>
+					</config>
+					<properties>
+						<property>
+							<name>status</name>
+							<config>
+								<name>status</name>
+							</config>
+						</property>
+					</properties>
+					<subcomponents>
+						<subcomponent>
+							<name>psa</name>
+							<config>
+								<name>psa</name>
+							</config>
+						</subcomponent>
+						<subcomponent>
+							<name>psb</name>
+							<config>
+								<name>psb</name>
+							</config>
+						</subcomponent>
+					</subcomponents>
+				</component>
+				<component>
+					<name>psa</name>
+					<config>
+						<name>psa</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>psu-type</name>
+							<config>
+								<name>psu-type</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>psb</name>
+					<config>
+						<name>psb</name>
+					</config>
+					<properties>
+						<property>
+							<name>installed</name>
+							<config>
+								<name>installed</name>
+							</config>
+						</property>
+						<property>
+							<name>psu-type</name>
+							<config>
+								<name>psu-type</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>cpu1-temperature</name>
+					<config>
+						<name>cpu1-temperature</name>
+					</config>
+				</component>
+				<component>
+					<name>cpu2-temperature</name>
+					<config>
+						<name>cpu2-temperature</name>
+					</config>
+				</component>
+				<component>
+					<name>front-temperature</name>
+					<config>
+						<name>front-temperature</name>
+					</config>
+				</component>
+				<component>
+					<name>switch-temperature</name>
+					<config>
+						<name>switch-temperature</name>
+					</config>
+				</component>
+				<component>
+					<name>slot1</name>
+					<config>
+						<name>slot1</name>
+					</config>
+					<properties>
+						<property>
+							<name>fru-type</name>
+							<config>
+								<name>fru-type</name>
+								<value>none</value>
+							</config>
+						</property>
+						<property>
+							<name>admin-state</name>
+							<config>
+								<name>admin-state</name>
+								<value>enabled</value>
+							</config>
+						</property>
+						<property>
+							<name>module-state</name>
+							<config>
+								<name>module-state</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+				<component>
+					<name>slot2</name>
+					<config>
+						<name>slot2</name>
+					</config>
+					<properties>
+						<property>
+							<name>fru-type</name>
+							<config>
+								<name>fru-type</name>
+								<value>none</value>
+							</config>
+						</property>
+						<property>
+							<name>admin-state</name>
+							<config>
+								<name>admin-state</name>
+								<value>enabled</value>
+							</config>
+						</property>
+						<property>
+							<name>module-state</name>
+							<config>
+								<name>module-state</name>
+							</config>
+						</property>
+					</properties>
+				</component>
+			</components>
+			<logical-ports xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-logical-port">
+				<logical-port>
+					<name>1</name>
+					<description>1</description>
+					<binding>1</binding>
+				</logical-port>
+				<logical-port>
+					<name>2</name>
+					<description>2</description>
+					<binding>2</binding>
+				</logical-port>
+				<logical-port>
+					<name>3</name>
+					<description>3</description>
+					<binding>3</binding>
+				</logical-port>
+				<logical-port>
+					<name>4</name>
+					<description>4</description>
+					<binding>4</binding>
+				</logical-port>
+				<logical-port>
+					<name>5</name>
+					<description>5</description>
+					<binding>5</binding>
+				</logical-port>
+				<logical-port>
+					<name>6</name>
+					<description>6</description>
+					<binding>6</binding>
+				</logical-port>
+				<logical-port>
+					<name>7</name>
+					<description>7</description>
+					<binding>7</binding>
+				</logical-port>
+				<logical-port>
+					<name>8</name>
+					<description>8</description>
+					<binding>8</binding>
+				</logical-port>
+				<logical-port>
+					<name>9</name>
+					<description>9</description>
+					<binding>9</binding>
+				</logical-port>
+				<logical-port>
+					<name>10</name>
+					<description>10</description>
+					<binding>10</binding>
+				</logical-port>
+				<logical-port>
+					<name>11</name>
+					<description>11</description>
+					<binding>11</binding>
+				</logical-port>
+				<logical-port>
+					<name>12</name>
+					<description>12</description>
+					<binding>12</binding>
+				</logical-port>
+				<logical-port>
+					<name>13</name>
+					<description>13</description>
+					<binding>13</binding>
+				</logical-port>
+				<logical-port>
+					<name>14</name>
+					<description>14</description>
+					<binding>14</binding>
+				</logical-port>
+				<logical-port>
+					<name>15</name>
+					<description>15</description>
+					<binding>15</binding>
+				</logical-port>
+				<logical-port>
+					<name>16</name>
+					<description>16</description>
+					<binding>16</binding>
+				</logical-port>
+				<logical-port>
+					<name>17</name>
+					<description>17</description>
+					<binding>17</binding>
+				</logical-port>
+				<logical-port>
+					<name>18</name>
+					<description>18</description>
+					<binding>18</binding>
+				</logical-port>
+				<logical-port>
+					<name>19</name>
+					<description>19</description>
+					<binding>19</binding>
+				</logical-port>
+				<logical-port>
+					<name>20</name>
+					<description>20</description>
+					<binding>20</binding>
+				</logical-port>
+				<logical-port>
+					<name>21</name>
+					<description>21</description>
+					<binding>21</binding>
+				</logical-port>
+				<logical-port>
+					<name>22</name>
+					<description>22</description>
+					<binding>22</binding>
+				</logical-port>
+				<logical-port>
+					<name>23</name>
+					<description>23</description>
+					<binding>23</binding>
+				</logical-port>
+				<logical-port>
+					<name>24</name>
+					<description>24</description>
+					<binding>24</binding>
+				</logical-port>
+				<logical-port>
+					<name>25</name>
+					<description>25</description>
+					<binding>25</binding>
+				</logical-port>
+				<logical-port>
+					<name>26</name>
+					<description>26</description>
+					<binding>26</binding>
+				</logical-port>
+				<logical-port>
+					<name>27</name>
+					<description>27</description>
+					<binding>27</binding>
+				</logical-port>
+				<logical-port>
+					<name>28</name>
+					<description>28</description>
+					<binding>28</binding>
+				</logical-port>
+				<logical-port>
+					<name>29</name>
+					<description>29</description>
+					<binding>29</binding>
+				</logical-port>
+				<logical-port>
+					<name>30</name>
+					<description>30</description>
+					<binding>30</binding>
+				</logical-port>
+				<logical-port>
+					<name>31</name>
+					<description>31</description>
+					<binding>31</binding>
+				</logical-port>
+				<logical-port>
+					<name>32</name>
+					<description>32</description>
+					<binding>32</binding>
+				</logical-port>
+				<logical-port>
+					<name>33</name>
+					<description>33</description>
+					<binding>33</binding>
+				</logical-port>
+				<logical-port>
+					<name>34</name>
+					<description>34</description>
+					<binding>34</binding>
+				</logical-port>
+				<logical-port>
+					<name>35</name>
+					<description>35</description>
+					<binding>35</binding>
+				</logical-port>
+				<logical-port>
+					<name>36</name>
+					<description>36</description>
+					<binding>36</binding>
+				</logical-port>
+				<logical-port>
+					<name>37</name>
+					<description>37</description>
+					<binding>37</binding>
+				</logical-port>
+				<logical-port>
+					<name>38</name>
+					<description>38</description>
+					<binding>38</binding>
+				</logical-port>
+				<logical-port>
+					<name>39</name>
+					<description>39</description>
+					<binding>39</binding>
+				</logical-port>
+				<logical-port>
+					<name>40</name>
+					<description>40</description>
+					<binding>40</binding>
+				</logical-port>
+			</logical-ports>
+			<system xmlns="http://openconfig.net/yang/system">
+				<config>
+					<hostname>5171</hostname>
+					<description xmlns="http://www.ciena.com/ns/yang/ciena-system">5171</description>
+				</config>
+				<aaa>
+					<authentication>
+						<users>
+							<user>
+								<username>diag</username>
+								<config>
+									<username>diag</username>
+									<password-hashed>$6$Zr0Z073E$Fs.yQOxW.upx1k3YByjJMAtOsdB0plHAYxteu6RGm0VKRI4ds0JpBtwwdManoDyT7uTNu00Njv3kdGPeFNTRL1</password-hashed>
+									<role>SYSTEM_ROLE_DIAG</role>
+								</config>
+							</user>
+							<user>
+								<username>user</username>
+								<config>
+									<username>user</username>
+									<password-hashed>*</password-hashed>
+									<role>SYSTEM_ROLE_USER</role>
+								</config>
+							</user>
+						</users>
+					</authentication>
+				</aaa>
+				<ntp xmlns="http://www.ciena.com/ns/yang/ciena-ntp">
+					<admin-state>enabled</admin-state>
+					<mode>polling</mode>
+					<polling-interval-min>16</polling-interval-min>
+					<polling-interval-max>16</polling-interval-max>
+				</ntp>
+			</system>
+			<xcvrs xmlns="http://www.ciena.com/ns/yang/ciena-packet-xcvr">
+				<xcvr>
+					<xcvr-id>1</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>2</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>3</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>4</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>5</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>6</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>7</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>8</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>9</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>10</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>11</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>12</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>13</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>14</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>15</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>16</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>17</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>18</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>19</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>20</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>21</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>22</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>23</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>24</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>25</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>26</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>27</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>28</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>29</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>30</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>31</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>32</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>33</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>34</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>35</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>36</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>37</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>38</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>39</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>40</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+			</xcvrs>
+			<ptps xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp">
+				<ptp>
+					<ptp-id>1</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>1</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>2</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>2</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>3</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>3</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>4</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>4</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>5</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>5</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>6</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>6</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>7</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>7</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>8</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>8</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>9</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>9</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>10</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>10</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>11</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>11</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>12</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>12</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>13</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>13</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>14</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>14</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>15</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>15</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>16</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>16</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>17</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>17</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>18</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>18</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>19</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>19</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>20</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>20</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>21</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>21</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>22</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>22</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>23</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>23</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>24</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>24</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>25</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>25</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>26</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>26</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>27</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>27</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>28</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>28</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>29</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>29</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>30</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>30</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>31</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>31</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>32</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>32</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>33</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>33</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>34</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>34</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>35</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>35</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>36</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>36</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>37</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>37</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>38</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>38</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>39</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>39</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>40</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>40</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+			</ptps>
+			<interfaces xmlns="http://openconfig.net/yang/interfaces">
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">1</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">1</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">1</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">2</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">2</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">2</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">2</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">3</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">3</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">3</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">3</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">4</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">4</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">4</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">4</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">5</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">5</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">5</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">5</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">6</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">6</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">6</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">6</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">7</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">7</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">7</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">7</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">8</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">8</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">8</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">8</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">9</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">9</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">9</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">9</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">10</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">10</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">10</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">11</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">11</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">11</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">11</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">12</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">12</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">12</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">12</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">13</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">13</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">13</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">13</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">14</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">14</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">14</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">14</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">15</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">15</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">15</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">15</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">16</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">16</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">16</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">16</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">17</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">17</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">17</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">17</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">18</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">18</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">18</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">18</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">19</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">19</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">19</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">19</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">20</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">20</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">20</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">20</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">21</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">21</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">21</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">21</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">22</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">22</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">22</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">22</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">23</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">23</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">23</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">23</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">24</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">24</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">24</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">24</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">25</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">25</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">25</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">25</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">26</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">26</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">26</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">26</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">27</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">27</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">27</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">27</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">28</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">28</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">28</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">28</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">29</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">29</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">29</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">29</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">30</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">30</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">30</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">30</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">31</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">31</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">31</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">31</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">32</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">32</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">32</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">32</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">33</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">33</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">33</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">33</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">34</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">34</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">34</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">34</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">35</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">35</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">35</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">35</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">36</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">36</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">36</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">36</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">37</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">37</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">37</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">37</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">38</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">38</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">38</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">38</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">39</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">39</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">39</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">39</ptp-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">40</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">40</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">40</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">10Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">40</ptp-id>
+					</config>
+				</interface>
+			</interfaces>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:1d6f2388-ae5a-48f2-93eb-23e6ce9373e3">
+	<nc:edit-config>
+		<nc:target>
+			<nc:running/>
+		</nc:target>
+		<nc:default-operation>merge</nc:default-operation>
+		<nc:config xmlns:ncx="http://netconfcentral.org/ns/yuma-ncx">
+			<dhcp-client xmlns="http://www.ciena.com/ns/yang/ciena-dhcp">
+				<client xmlns="http://www.ciena.com/ns/yang/ciena-dhcp-multi">
+					<interface-name>mgmtbr0</interface-name>
+					<admin-enable>false</admin-enable>
+				</client>
+			</dhcp-client>
+			<interfaces xmlns="http://openconfig.net/yang/interfaces">
+				<interface>
+					<name>mgmtbr0</name>
+					<ipv4 xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ip">
+						<addresses>
+							<address>
+								<ip>10.92.44.205</ip>
+								<config>
+									<ip>10.92.44.205</ip>
+									<prefix-length>24</prefix-length>
+								</config>
+							</address>
+						</addresses>
+					</ipv4>
+				</interface>
+				<interface>
+					<name>5</name>
+					<config>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1Gb</port-speed>
+					</config>
+				</interface>
+				<interface>
+					<name>6</name>
+					<config>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1Gb</port-speed>
+					</config>
+				</interface>
+			</interfaces>
+			<rib xmlns="http://ciena.com/ns/yang/ciena/ciena-rib">
+				<vrf>
+					<name>default</name>
+					<ipv4>
+						<destination-prefix>0.0.0.0/0</destination-prefix>
+						<next-hop>
+							<address>10.92.44.1</address>
+						</next-hop>
+					</ipv4>
+				</vrf>
+			</rib>
+			<system xmlns="http://openconfig.net/yang/system">
+				<config>
+					<hostname>5171-2P</hostname>
+					<contact xmlns="http://www.ciena.com/ns/yang/ciena-system">list.nate@ciena.com</contact>
+					<motd-banner>#################################################Successfully logged into 5171-2PTo reset the device to base config: `system reset factory-defaults`note: after the device receives a DHCP address during reset it will be configured with static IP and hostnameTo watch the boot process via console: `telnet 10.92.44.5 6006`DO NOT CHANGE THE PASSWORD OF THE DIAG USERDO NOT CHANGE THE INSTALLED SOFTWARE WITHOUT PRIOR APPROVAL FROM THE NATE TEAM (list.nate@ciena.com)#################################################</motd-banner>
+				</config>
+				<ntp xmlns="http://www.ciena.com/ns/yang/ciena-ntp">
+					<admin-state>enabled</admin-state>
+					<mode>polling</mode>
+					<polling-interval-min>16</polling-interval-min>
+					<polling-interval-max>16</polling-interval-max>
+					<associations>
+						<remote-ntp-server>
+							<server-entry>
+								<address>10.92.44.130</address>
+								<admin-state>enabled</admin-state>
+							</server-entry>
+						</remote-ntp-server>
+					</associations>
+				</ntp>
+			</system>
+			<license-management-config xmlns="urn:ciena:params:xml:ns:yang:ciena:ciena-licensing">
+				<license-server-config>
+					<hostname>10.75.1.37</hostname>
+				</license-server-config>
+			</license-management-config>
+		</nc:config>
+	</nc:edit-config>
+</nc:rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<cfm-global-config xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-cfm">
+				<admin-state>disable</admin-state>
+			</cfm-global-config>
+			<default-md-levels xmlns="http://metroethernetforum.org/ns/yang/mef-cfm">
+				<md-level>0</md-level>
+				<mhf-creation>none</mhf-creation>
+				<default-id-permission>none</default-id-permission>
+			</default-md-levels>
+			<cos-to-frame-maps xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-cos-to-frame-map">
+				<cos-to-frame-map>
+					<name>default-c2f</name>
+					<map-entry>
+						<cos>0</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>0</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>1</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>1</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>2</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>2</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>3</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>3</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>4</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>4</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>5</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>5</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>6</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>6</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>7</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>7</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>8</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>8</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>9</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>9</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>10</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>10</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>11</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>11</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>12</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>12</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>13</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>13</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>14</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>14</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>15</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>15</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>16</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>16</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>17</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>17</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>18</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>18</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>19</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>19</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>20</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>20</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>21</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>21</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>22</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>22</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>23</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>23</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>24</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>24</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>25</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>25</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>26</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>26</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>27</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>27</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>28</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>28</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>29</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>29</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>30</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>30</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>31</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>31</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>32</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>32</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>33</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>33</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>34</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>34</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>35</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>35</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>36</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>36</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>37</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>37</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>38</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>38</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>39</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>39</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>40</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>40</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>41</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>41</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>42</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>42</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>43</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>43</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>44</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>44</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>45</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>45</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>46</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>46</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>47</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>47</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>48</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>48</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>49</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>49</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>50</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>50</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>51</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>51</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>52</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>52</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>53</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>53</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>54</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>54</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>55</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>55</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>56</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>56</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>57</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>57</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>58</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>58</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>59</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>59</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>60</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>60</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>61</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>61</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>62</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>62</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>63</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>63</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>0</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>0</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>1</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>1</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>2</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>2</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>3</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>3</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>4</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>4</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>5</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>5</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>6</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>6</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>7</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>0</mpls-tc>
+						<ip-dscp>7</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>8</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>8</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>9</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>9</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>10</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>10</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>11</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>11</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>12</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>12</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>13</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>13</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>14</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>14</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>15</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>1</mpls-tc>
+						<ip-dscp>15</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>16</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>16</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>17</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>17</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>18</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>18</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>19</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>19</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>20</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>20</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>21</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>21</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>22</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>22</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>23</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>2</mpls-tc>
+						<ip-dscp>23</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>24</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>24</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>25</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>25</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>26</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>26</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>27</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>27</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>28</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>28</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>29</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>29</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>30</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>30</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>31</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>3</mpls-tc>
+						<ip-dscp>31</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>32</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>32</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>33</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>33</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>34</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>34</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>35</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>35</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>36</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>36</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>37</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>37</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>38</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>38</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>39</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>4</mpls-tc>
+						<ip-dscp>39</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>40</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>40</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>41</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>41</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>42</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>42</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>43</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>43</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>44</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>44</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>45</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>45</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>46</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>46</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>47</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>5</mpls-tc>
+						<ip-dscp>47</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>48</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>48</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>49</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>49</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>50</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>50</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>51</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>51</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>52</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>52</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>53</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>53</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>54</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>54</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>55</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>6</mpls-tc>
+						<ip-dscp>55</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>56</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>56</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>57</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>57</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>58</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>58</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>59</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>59</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>60</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>60</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>61</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>61</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>62</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>62</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<cos>63</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+						<mpls-tc>7</mpls-tc>
+						<ip-dscp>63</ip-dscp>
+					</map-entry>
+				</cos-to-frame-map>
+			</cos-to-frame-maps>
+			<frame-to-cos-maps xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-frame-to-cos-map">
+				<frame-to-cos-map>
+					<name>default-f2c</name>
+					<map-entry>
+						<name>pcp0-dei0-cos0-green</name>
+						<cos>0</cos>
+						<color>green</color>
+						<pcp>0</pcp>
+						<dei>disabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp1-dei0-cos8-green</name>
+						<cos>8</cos>
+						<color>green</color>
+						<pcp>1</pcp>
+						<dei>disabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp2-dei0-cos16-green</name>
+						<cos>16</cos>
+						<color>green</color>
+						<pcp>2</pcp>
+						<dei>disabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp3-dei0-cos24-green</name>
+						<cos>24</cos>
+						<color>green</color>
+						<pcp>3</pcp>
+						<dei>disabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp4-dei0-cos32-green</name>
+						<cos>32</cos>
+						<color>green</color>
+						<pcp>4</pcp>
+						<dei>disabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp5-dei0-cos40-green</name>
+						<cos>40</cos>
+						<color>green</color>
+						<pcp>5</pcp>
+						<dei>disabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp6-dei0-cos48-green</name>
+						<cos>48</cos>
+						<color>green</color>
+						<pcp>6</pcp>
+						<dei>disabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp7-dei0-cos56-green</name>
+						<cos>56</cos>
+						<color>green</color>
+						<pcp>7</pcp>
+						<dei>disabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp0-dei1-cos0-yellow</name>
+						<cos>0</cos>
+						<color>yellow</color>
+						<pcp>0</pcp>
+						<dei>enabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp1-dei1-cos8-yellow</name>
+						<cos>8</cos>
+						<color>yellow</color>
+						<pcp>1</pcp>
+						<dei>enabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp2-dei1-cos16-yellow</name>
+						<cos>16</cos>
+						<color>yellow</color>
+						<pcp>2</pcp>
+						<dei>enabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp3-dei1-cos24-yellow</name>
+						<cos>24</cos>
+						<color>yellow</color>
+						<pcp>3</pcp>
+						<dei>enabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp4-dei1-cos32-yellow</name>
+						<cos>32</cos>
+						<color>yellow</color>
+						<pcp>4</pcp>
+						<dei>enabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp5-dei1-cos40-yellow</name>
+						<cos>40</cos>
+						<color>yellow</color>
+						<pcp>5</pcp>
+						<dei>enabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp6-dei1-cos48-yellow</name>
+						<cos>48</cos>
+						<color>yellow</color>
+						<pcp>6</pcp>
+						<dei>enabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>pcp7-dei1-cos56-yellow</name>
+						<cos>56</cos>
+						<color>yellow</color>
+						<pcp>7</pcp>
+						<dei>enabled</dei>
+					</map-entry>
+					<map-entry>
+						<name>mpls-tc0-cos0-green</name>
+						<cos>0</cos>
+						<color>green</color>
+						<mpls-tc>0</mpls-tc>
+					</map-entry>
+					<map-entry>
+						<name>mpls-tc1-cos8-green</name>
+						<cos>8</cos>
+						<color>green</color>
+						<mpls-tc>1</mpls-tc>
+					</map-entry>
+					<map-entry>
+						<name>mpls-tc2-cos16-green</name>
+						<cos>16</cos>
+						<color>green</color>
+						<mpls-tc>2</mpls-tc>
+					</map-entry>
+					<map-entry>
+						<name>mpls-tc3-cos24-green</name>
+						<cos>24</cos>
+						<color>green</color>
+						<mpls-tc>3</mpls-tc>
+					</map-entry>
+					<map-entry>
+						<name>mpls-tc4-cos32-green</name>
+						<cos>32</cos>
+						<color>green</color>
+						<mpls-tc>4</mpls-tc>
+					</map-entry>
+					<map-entry>
+						<name>mpls-tc5-cos40-green</name>
+						<cos>40</cos>
+						<color>green</color>
+						<mpls-tc>5</mpls-tc>
+					</map-entry>
+					<map-entry>
+						<name>mpls-tc6-cos48-green</name>
+						<cos>48</cos>
+						<color>green</color>
+						<mpls-tc>6</mpls-tc>
+					</map-entry>
+					<map-entry>
+						<name>mpls-tc7-cos56-green</name>
+						<cos>56</cos>
+						<color>green</color>
+						<mpls-tc>7</mpls-tc>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp0-cos0-green</name>
+						<cos>0</cos>
+						<color>green</color>
+						<ip-dscp>0</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp1-cos1-green</name>
+						<cos>1</cos>
+						<color>green</color>
+						<ip-dscp>1</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp2-cos2-green</name>
+						<cos>2</cos>
+						<color>green</color>
+						<ip-dscp>2</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp3-cos3-green</name>
+						<cos>3</cos>
+						<color>green</color>
+						<ip-dscp>3</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp4-cos4-green</name>
+						<cos>4</cos>
+						<color>green</color>
+						<ip-dscp>4</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp5-cos5-green</name>
+						<cos>5</cos>
+						<color>green</color>
+						<ip-dscp>5</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp6-cos6-green</name>
+						<cos>6</cos>
+						<color>green</color>
+						<ip-dscp>6</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp7-cos7-green</name>
+						<cos>7</cos>
+						<color>green</color>
+						<ip-dscp>7</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp8-cos8-green</name>
+						<cos>8</cos>
+						<color>green</color>
+						<ip-dscp>8</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp9-cos9-green</name>
+						<cos>9</cos>
+						<color>green</color>
+						<ip-dscp>9</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp10-cos10-green</name>
+						<cos>10</cos>
+						<color>green</color>
+						<ip-dscp>10</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp11-cos11-green</name>
+						<cos>11</cos>
+						<color>green</color>
+						<ip-dscp>11</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp12-cos12-green</name>
+						<cos>12</cos>
+						<color>green</color>
+						<ip-dscp>12</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp13-cos13-green</name>
+						<cos>13</cos>
+						<color>green</color>
+						<ip-dscp>13</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp14-cos14-green</name>
+						<cos>14</cos>
+						<color>green</color>
+						<ip-dscp>14</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp15-cos15-green</name>
+						<cos>15</cos>
+						<color>green</color>
+						<ip-dscp>15</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp16-cos16-green</name>
+						<cos>16</cos>
+						<color>green</color>
+						<ip-dscp>16</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp17-cos17-green</name>
+						<cos>17</cos>
+						<color>green</color>
+						<ip-dscp>17</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp18-cos18-green</name>
+						<cos>18</cos>
+						<color>green</color>
+						<ip-dscp>18</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp19-cos19-green</name>
+						<cos>19</cos>
+						<color>green</color>
+						<ip-dscp>19</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp20-cos20-green</name>
+						<cos>20</cos>
+						<color>green</color>
+						<ip-dscp>20</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp21-cos21-green</name>
+						<cos>21</cos>
+						<color>green</color>
+						<ip-dscp>21</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp22-cos22-green</name>
+						<cos>22</cos>
+						<color>green</color>
+						<ip-dscp>22</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp23-cos23-green</name>
+						<cos>23</cos>
+						<color>green</color>
+						<ip-dscp>23</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp24-cos24-green</name>
+						<cos>24</cos>
+						<color>green</color>
+						<ip-dscp>24</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp25-cos25-green</name>
+						<cos>25</cos>
+						<color>green</color>
+						<ip-dscp>25</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp26-cos26-green</name>
+						<cos>26</cos>
+						<color>green</color>
+						<ip-dscp>26</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp27-cos27-green</name>
+						<cos>27</cos>
+						<color>green</color>
+						<ip-dscp>27</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp28-cos28-green</name>
+						<cos>28</cos>
+						<color>green</color>
+						<ip-dscp>28</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp29-cos29-green</name>
+						<cos>29</cos>
+						<color>green</color>
+						<ip-dscp>29</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp30-cos30-green</name>
+						<cos>30</cos>
+						<color>green</color>
+						<ip-dscp>30</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp31-cos31-green</name>
+						<cos>31</cos>
+						<color>green</color>
+						<ip-dscp>31</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp32-cos32-green</name>
+						<cos>32</cos>
+						<color>green</color>
+						<ip-dscp>32</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp33-cos33-green</name>
+						<cos>33</cos>
+						<color>green</color>
+						<ip-dscp>33</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp34-cos34-green</name>
+						<cos>34</cos>
+						<color>green</color>
+						<ip-dscp>34</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp35-cos35-green</name>
+						<cos>35</cos>
+						<color>green</color>
+						<ip-dscp>35</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp36-cos36-green</name>
+						<cos>36</cos>
+						<color>green</color>
+						<ip-dscp>36</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp37-cos37-green</name>
+						<cos>37</cos>
+						<color>green</color>
+						<ip-dscp>37</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp38-cos38-green</name>
+						<cos>38</cos>
+						<color>green</color>
+						<ip-dscp>38</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp39-cos39-green</name>
+						<cos>39</cos>
+						<color>green</color>
+						<ip-dscp>39</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp40-cos40-green</name>
+						<cos>40</cos>
+						<color>green</color>
+						<ip-dscp>40</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp41-cos41-green</name>
+						<cos>41</cos>
+						<color>green</color>
+						<ip-dscp>41</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp42-cos42-green</name>
+						<cos>42</cos>
+						<color>green</color>
+						<ip-dscp>42</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp43-cos43-green</name>
+						<cos>43</cos>
+						<color>green</color>
+						<ip-dscp>43</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp44-cos44-green</name>
+						<cos>44</cos>
+						<color>green</color>
+						<ip-dscp>44</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp45-cos45-green</name>
+						<cos>45</cos>
+						<color>green</color>
+						<ip-dscp>45</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp46-cos46-green</name>
+						<cos>46</cos>
+						<color>green</color>
+						<ip-dscp>46</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp47-cos47-green</name>
+						<cos>47</cos>
+						<color>green</color>
+						<ip-dscp>47</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp48-cos48-green</name>
+						<cos>48</cos>
+						<color>green</color>
+						<ip-dscp>48</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp49-cos49-green</name>
+						<cos>49</cos>
+						<color>green</color>
+						<ip-dscp>49</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp50-cos50-green</name>
+						<cos>50</cos>
+						<color>green</color>
+						<ip-dscp>50</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp51-cos51-green</name>
+						<cos>51</cos>
+						<color>green</color>
+						<ip-dscp>51</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp52-cos52-green</name>
+						<cos>52</cos>
+						<color>green</color>
+						<ip-dscp>52</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp53-cos53-green</name>
+						<cos>53</cos>
+						<color>green</color>
+						<ip-dscp>53</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp54-cos54-green</name>
+						<cos>54</cos>
+						<color>green</color>
+						<ip-dscp>54</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp55-cos55-green</name>
+						<cos>55</cos>
+						<color>green</color>
+						<ip-dscp>55</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp56-cos56-green</name>
+						<cos>56</cos>
+						<color>green</color>
+						<ip-dscp>56</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp57-cos57-green</name>
+						<cos>57</cos>
+						<color>green</color>
+						<ip-dscp>57</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp58-cos58-green</name>
+						<cos>58</cos>
+						<color>green</color>
+						<ip-dscp>58</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp59-cos59-green</name>
+						<cos>59</cos>
+						<color>green</color>
+						<ip-dscp>59</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp60-cos60-green</name>
+						<cos>60</cos>
+						<color>green</color>
+						<ip-dscp>60</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp61-cos61-green</name>
+						<cos>61</cos>
+						<color>green</color>
+						<ip-dscp>61</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp62-cos62-green</name>
+						<cos>62</cos>
+						<color>green</color>
+						<ip-dscp>62</ip-dscp>
+					</map-entry>
+					<map-entry>
+						<name>ip-dscp63-cos63-green</name>
+						<cos>63</cos>
+						<color>green</color>
+						<ip-dscp>63</ip-dscp>
+					</map-entry>
+				</frame-to-cos-map>
+			</frame-to-cos-maps>
+			<egress-qos xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-egress-qos">
+				<cos-queue-map>
+					<name>default-ctq-8q</name>
+					<queue-count>8</queue-count>
+					<map-entry>
+						<cos>0</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>1</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>2</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>3</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>4</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>5</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>6</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>7</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>8</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>9</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>10</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>11</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>12</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>13</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>14</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>15</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>16</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>17</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>18</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>19</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>20</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>21</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>22</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>23</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>24</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>25</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>26</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>27</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>28</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>29</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>30</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>31</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>32</cos>
+						<queue>4</queue>
+					</map-entry>
+					<map-entry>
+						<cos>33</cos>
+						<queue>4</queue>
+					</map-entry>
+					<map-entry>
+						<cos>34</cos>
+						<queue>4</queue>
+					</map-entry>
+					<map-entry>
+						<cos>35</cos>
+						<queue>4</queue>
+					</map-entry>
+					<map-entry>
+						<cos>36</cos>
+						<queue>4</queue>
+					</map-entry>
+					<map-entry>
+						<cos>37</cos>
+						<queue>4</queue>
+					</map-entry>
+					<map-entry>
+						<cos>38</cos>
+						<queue>4</queue>
+					</map-entry>
+					<map-entry>
+						<cos>39</cos>
+						<queue>4</queue>
+					</map-entry>
+					<map-entry>
+						<cos>40</cos>
+						<queue>5</queue>
+					</map-entry>
+					<map-entry>
+						<cos>41</cos>
+						<queue>5</queue>
+					</map-entry>
+					<map-entry>
+						<cos>42</cos>
+						<queue>5</queue>
+					</map-entry>
+					<map-entry>
+						<cos>43</cos>
+						<queue>5</queue>
+					</map-entry>
+					<map-entry>
+						<cos>44</cos>
+						<queue>5</queue>
+					</map-entry>
+					<map-entry>
+						<cos>45</cos>
+						<queue>5</queue>
+					</map-entry>
+					<map-entry>
+						<cos>46</cos>
+						<queue>5</queue>
+					</map-entry>
+					<map-entry>
+						<cos>47</cos>
+						<queue>5</queue>
+					</map-entry>
+					<map-entry>
+						<cos>48</cos>
+						<queue>6</queue>
+					</map-entry>
+					<map-entry>
+						<cos>49</cos>
+						<queue>6</queue>
+					</map-entry>
+					<map-entry>
+						<cos>50</cos>
+						<queue>6</queue>
+					</map-entry>
+					<map-entry>
+						<cos>51</cos>
+						<queue>6</queue>
+					</map-entry>
+					<map-entry>
+						<cos>52</cos>
+						<queue>6</queue>
+					</map-entry>
+					<map-entry>
+						<cos>53</cos>
+						<queue>6</queue>
+					</map-entry>
+					<map-entry>
+						<cos>54</cos>
+						<queue>6</queue>
+					</map-entry>
+					<map-entry>
+						<cos>55</cos>
+						<queue>6</queue>
+					</map-entry>
+					<map-entry>
+						<cos>56</cos>
+						<queue>7</queue>
+					</map-entry>
+					<map-entry>
+						<cos>57</cos>
+						<queue>7</queue>
+					</map-entry>
+					<map-entry>
+						<cos>58</cos>
+						<queue>7</queue>
+					</map-entry>
+					<map-entry>
+						<cos>59</cos>
+						<queue>7</queue>
+					</map-entry>
+					<map-entry>
+						<cos>60</cos>
+						<queue>7</queue>
+					</map-entry>
+					<map-entry>
+						<cos>61</cos>
+						<queue>7</queue>
+					</map-entry>
+					<map-entry>
+						<cos>62</cos>
+						<queue>7</queue>
+					</map-entry>
+					<map-entry>
+						<cos>63</cos>
+						<queue>7</queue>
+					</map-entry>
+				</cos-queue-map>
+				<cos-queue-map>
+					<name>default-ctq-4q</name>
+					<queue-count>4</queue-count>
+					<map-entry>
+						<cos>0</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>1</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>2</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>3</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>4</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>5</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>6</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>7</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>8</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>9</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>10</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>11</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>12</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>13</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>14</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>15</cos>
+						<queue>0</queue>
+					</map-entry>
+					<map-entry>
+						<cos>16</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>17</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>18</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>19</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>20</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>21</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>22</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>23</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>24</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>25</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>26</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>27</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>28</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>29</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>30</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>31</cos>
+						<queue>1</queue>
+					</map-entry>
+					<map-entry>
+						<cos>32</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>33</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>34</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>35</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>36</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>37</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>38</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>39</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>40</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>41</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>42</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>43</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>44</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>45</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>46</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>47</cos>
+						<queue>2</queue>
+					</map-entry>
+					<map-entry>
+						<cos>48</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>49</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>50</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>51</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>52</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>53</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>54</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>55</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>56</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>57</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>58</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>59</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>60</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>61</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>62</cos>
+						<queue>3</queue>
+					</map-entry>
+					<map-entry>
+						<cos>63</cos>
+						<queue>3</queue>
+					</map-entry>
+				</cos-queue-map>
+			</egress-qos>
+			<pfg-profiles xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-pfg-profile">
+				<pfg-profile>
+					<name>default-pfg-profile</name>
+					<pfg-type>leaf-and-root</pfg-type>
+				</pfg-profile>
+			</pfg-profiles>
+			<mac-management xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-mac-management">
+				<mac-aging>enabled</mac-aging>
+				<mac-aging-timeout>300</mac-aging-timeout>
+			</mac-management>
+			<subsystems xmlns="http://www.ciena.com/ns/yang/ciena-subsystem-resource">
+				<subsystem>
+					<name>virtual-forwarding-plane</name>
+					<cpu-resource>
+						<socket>
+							<socket-id>0</socket-id>
+							<cpu>
+								<num-of-cores>1</num-of-cores>
+							</cpu>
+						</socket>
+					</cpu-resource>
+					<cpu-profile>
+						<profile>default-profile</profile>
+					</cpu-profile>
+				</subsystem>
+			</subsystems>
+			<logical-ports xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-logical-port"/>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>default-vid-127</name>
+					<filter-entry>
+						<filter-parameter xmlns:classifier="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">classifier:vtag-stack</filter-parameter>
+						<vtags>
+							<tag>1</tag>
+							<vlan-id>127</vlan-id>
+						</vtags>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+			<dhcp-client xmlns="http://www.ciena.com/ns/yang/ciena-dhcp">
+				<client xmlns="http://www.ciena.com/ns/yang/ciena-dhcp-multi">
+					<interface-name>remote</interface-name>
+					<admin-enable>true</admin-enable>
+					<requested-lease-time>3600</requested-lease-time>
+					<option-enable>
+						<subnet-mask>true</subnet-mask>
+						<time-offset>true</time-offset>
+						<router>true</router>
+						<domain-name-server>true</domain-name-server>
+						<log-server>true</log-server>
+						<host-name>true</host-name>
+						<domain-name>true</domain-name>
+						<ntp-servers>true</ntp-servers>
+						<lease-time>false</lease-time>
+						<tftp-server-name>true</tftp-server-name>
+						<bootfile-name>true</bootfile-name>
+						<vivsi>true</vivsi>
+					</option-enable>
+				</client>
+			</dhcp-client>
+			<interfaces xmlns="http://openconfig.net/yang/interfaces">
+				<interface>
+					<name>remote</name>
+					<config>
+						<name>remote</name>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ip</type>
+						<role xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">management</role>
+						<mtu>1500</mtu>
+						<admin-status xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">true</admin-status>
+						<description>in band remote management interface</description>
+						<underlay-binding xmlns="http://ciena.com/ns/yang/ciena-underlay-binding">
+							<config>
+								<fd>remote-fd</fd>
+							</config>
+						</underlay-binding>
+					</config>
+				</interface>
+			</interfaces>
+			<fps xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-fp">
+				<fp>
+					<name>remote-fp1</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>1</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp2</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>2</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp3</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>3</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp4</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>4</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp5</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>5</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp6</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>6</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp7</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>7</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp8</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>8</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp9</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>9</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp10</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>10</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp11</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>11</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp12</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>12</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp13</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>13</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp14</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>14</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp15</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>15</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp16</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>16</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp17</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>17</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp18</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>18</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp19</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>19</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp20</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>20</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp21</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>21</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp22</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>22</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp23</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>23</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp24</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>24</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp25</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>25</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp26</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>26</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp27</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>27</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp28</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>28</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp29</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>29</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp30</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>30</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp31</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>31</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp32</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>32</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp33</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>33</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp34</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>34</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp35</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>35</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp36</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>36</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp37</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>37</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp38</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>38</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp39</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>39</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp40</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>40</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+			</fps>
+			<fds xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-fd">
+				<fd>
+					<name>remote-fd</name>
+					<mode>vpls</mode>
+					<pfg-profile>default-pfg-profile</pfg-profile>
+					<initiate-l2-transform>
+						<vlan-stack>
+							<tag>1</tag>
+							<push-tpid>tpid-8100</push-tpid>
+							<push-pcp>map</push-pcp>
+							<push-vid>127</push-vid>
+						</vlan-stack>
+					</initiate-l2-transform>
+				</fd>
+			</fds>
+			<dhcpv6-client xmlns="http://www.ciena.com/ns/yang/ciena-dhcpv6-client">
+				<client xmlns="http://www.ciena.com/ns/yang/ciena-dhcpv6-client">
+					<interface-name>remote</interface-name>
+					<admin-enable>true</admin-enable>
+					<rapid-commit-state>true</rapid-commit-state>
+					<requested-preferred-lifetime>0</requested-preferred-lifetime>
+					<requested-valid-lifetime>0</requested-valid-lifetime>
+					<option-enable>
+						<dns-server-list>true</dns-server-list>
+						<domain-search-list>true</domain-search-list>
+						<posix-timezone>false</posix-timezone>
+						<tzdb-timezone>true</tzdb-timezone>
+						<ntp-server>true</ntp-server>
+						<boot-file-url>true</boot-file-url>
+					</option-enable>
+				</client>
+			</dhcpv6-client>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<pm xmlns="http://www.ciena.com/ns/yang/ciena-packet-pm">
+				<global-config>
+					<admin-state>enabled</admin-state>
+				</global-config>
+			</pm>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<components xmlns="http://openconfig.net/yang/platform">
+				<component>
+					<name>slot1</name>
+					<properties>
+						<property>
+							<name>fru-type</name>
+							<config>
+								<value>CFP2-QSFP28</value>
+							</config>
+						</property>
+					</properties>
+				</component>
+			</components>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<components xmlns="http://openconfig.net/yang/platform">
+				<component>
+					<name>slot2</name>
+					<properties>
+						<property>
+							<name>fru-type</name>
+							<config>
+								<value>CFP2-QSFP28</value>
+							</config>
+						</property>
+					</properties>
+				</component>
+			</components>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<sat xmlns="http://www.ciena.com/ns/yang/ciena-sat">
+				<emix-sequence>
+					<name>y1564</name>
+					<sequence>abceg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>y1564-v6</name>
+					<sequence>vbceg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>y1564-qinq-v4</name>
+					<sequence>wbceg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>y1564-qinq-v6</name>
+					<sequence>xbceg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>simple</name>
+					<sequence>aaaaaaauuuugg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>simple-v6</name>
+					<sequence>vvvvvvvuuuugg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>simple-qinq-v4</name>
+					<sequence>wwwwwwwuuuugg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>simple-qinq-v6</name>
+					<sequence>xxxxxxxuuuugg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>firewall</name>
+					<sequence>g</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>tcp</name>
+					<sequence>bbbbbbbuuuugg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>ipv6</name>
+					<sequence>vvvvvvduuuugg</sequence>
+				</emix-sequence>
+				<emix-sequence>
+					<name>ipv6-qinq</name>
+					<sequence>xxxxxxduuuugg</sequence>
+				</emix-sequence>
+			</sat>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<twamp xmlns="urn:ietf:params:xml:ns:yang:ietf-twamp">
+				<server/>
+			</twamp>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<twamp xmlns="urn:ietf:params:xml:ns:yang:ietf-twamp">
+				<session-reflector/>
+			</twamp>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<interfaces xmlns="http://openconfig.net/yang/interfaces">
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">1/1.1</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">1/1.1</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">1/1.1</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">100Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<otn-port-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1/1</otn-port-id>
+						<channel-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1</channel-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">1/2</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">1/2</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">1/2</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">100Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1/2</ptp-id>
+					</config>
+				</interface>
+			</interfaces>
+			<logical-ports xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-logical-port">
+				<logical-port>
+					<name>1/1.1</name>
+					<description>1/1.1</description>
+					<binding>1/1.1</binding>
+				</logical-port>
+				<logical-port>
+					<name>1/2</name>
+					<description>1/2</description>
+					<binding>1/2</binding>
+				</logical-port>
+			</logical-ports>
+			<otn-ports xmlns="http://www.ciena.com/ns/yang/ciena-packet-otn-port">
+				<ports>
+					<port-id>1/1</port-id>
+					<id>
+						<type>OTUCn</type>
+					</id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<loopback>disabled</loopback>
+						<otn>
+							<odu-termination>terminated</odu-termination>
+							<otu-sd-threshold>1E-9</otu-sd-threshold>
+							<odu-sd-threshold>1E-9</odu-sd-threshold>
+							<trace>
+								<section>
+									<mismatch-mode>operator-only</mismatch-mode>
+									<mismatch-fail-mode>none</mismatch-fail-mode>
+									<tx-sapi/>
+									<tx-dapi/>
+									<tx-oper/>
+									<tx-oper-mode>automatic</tx-oper-mode>
+									<exp-sapi/>
+									<exp-dapi/>
+									<exp-oper/>
+								</section>
+								<path>
+									<mismatch-mode>operator-only</mismatch-mode>
+									<mismatch-fail-mode>none</mismatch-fail-mode>
+									<tx-sapi/>
+									<tx-dapi/>
+									<tx-oper/>
+									<tx-oper-mode>automatic</tx-oper-mode>
+									<exp-sapi/>
+									<exp-dapi/>
+									<exp-oper/>
+								</path>
+							</trace>
+						</otn>
+					</properties>
+					<channels>
+						<channel-id>1</channel-id>
+						<id>
+							<label/>
+						</id>
+						<state>
+							<admin-state>enabled</admin-state>
+						</state>
+						<properties>
+							<odu-sd-threshold>1E-9</odu-sd-threshold>
+							<trace>
+								<mismatch-mode>operator-only</mismatch-mode>
+								<mismatch-fail-mode>none</mismatch-fail-mode>
+								<tx-sapi/>
+								<tx-dapi/>
+								<tx-oper/>
+								<tx-oper-mode>automatic</tx-oper-mode>
+								<exp-sapi/>
+								<exp-dapi/>
+								<exp-oper/>
+							</trace>
+							<odu-terminal-loopback>false</odu-terminal-loopback>
+							<odu-facility-loopback>false</odu-facility-loopback>
+						</properties>
+					</channels>
+				</ports>
+			</otn-ports>
+			<ptps xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp">
+				<ptp>
+					<ptp-id>1/1</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>1/1</parent-id>
+						<forward-error-correction>enabled</forward-error-correction>
+						<thresholds/>
+						<transmitter>
+							<state>enabled</state>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+							<power xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+						<line-system xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						<modem xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem">
+							<reach-limit>250</reach-limit>
+						</modem>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>1/2</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>1/2</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+			</ptps>
+			<xcvrs xmlns="http://www.ciena.com/ns/yang/ciena-packet-xcvr">
+				<xcvr>
+					<xcvr-id>1/1</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>28-100</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>1/2</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+			</xcvrs>
+			<pm xmlns="http://www.ciena.com/ns/yang/ciena-packet-pm">
+				<optical-power-instances>
+					<instance-name>1/1-OpticalPower</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</optical-power-instances>
+				<modem-performance-instances>
+					<instance-name>1/1-Modem</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</modem-performance-instances>
+				<otu-performance-instances>
+					<instance-name>1/1-OTU</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</otu-performance-instances>
+				<odu-performance-instances>
+					<instance-name>1/1-ODU</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</odu-performance-instances>
+				<odu-performance-instances>
+					<instance-name>1/1.1-ODU</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</odu-performance-instances>
+			</pm>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<fps xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-fp">
+				<fp>
+					<name>remote-fp1/1.1</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>1/1.1</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp1/2</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>1/2</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+			</fps>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<interfaces xmlns="http://openconfig.net/yang/interfaces">
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">2/1.1</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">2/1.1</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">2/1.1</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">100Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<otn-port-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">2/1</otn-port-id>
+						<channel-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1</channel-id>
+					</config>
+				</interface>
+				<interface xmlns="http://openconfig.net/yang/interfaces">
+					<name xmlns="http://openconfig.net/yang/interfaces">2/2</name>
+					<config xmlns="http://openconfig.net/yang/interfaces">
+						<name xmlns="http://openconfig.net/yang/interfaces">2/2</name>
+						<description xmlns="http://openconfig.net/yang/interfaces">2/2</description>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">ettp</type>
+						<duplex xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">full</duplex>
+						<port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">100Gb</port-speed>
+						<flow-control xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">off</flow-control>
+						<auto-negotiation xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">false</auto-negotiation>
+						<ptp-id xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">2/2</ptp-id>
+					</config>
+				</interface>
+			</interfaces>
+			<logical-ports xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-logical-port">
+				<logical-port>
+					<name>2/1.1</name>
+					<description>2/1.1</description>
+					<binding>2/1.1</binding>
+				</logical-port>
+				<logical-port>
+					<name>2/2</name>
+					<description>2/2</description>
+					<binding>2/2</binding>
+				</logical-port>
+			</logical-ports>
+			<otn-ports xmlns="http://www.ciena.com/ns/yang/ciena-packet-otn-port">
+				<ports>
+					<port-id>2/1</port-id>
+					<id>
+						<type>OTUCn</type>
+					</id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<loopback>disabled</loopback>
+						<otn>
+							<odu-termination>terminated</odu-termination>
+							<otu-sd-threshold>1E-9</otu-sd-threshold>
+							<odu-sd-threshold>1E-9</odu-sd-threshold>
+							<trace>
+								<section>
+									<mismatch-mode>operator-only</mismatch-mode>
+									<mismatch-fail-mode>none</mismatch-fail-mode>
+									<tx-sapi/>
+									<tx-dapi/>
+									<tx-oper/>
+									<tx-oper-mode>automatic</tx-oper-mode>
+									<exp-sapi/>
+									<exp-dapi/>
+									<exp-oper/>
+								</section>
+								<path>
+									<mismatch-mode>operator-only</mismatch-mode>
+									<mismatch-fail-mode>none</mismatch-fail-mode>
+									<tx-sapi/>
+									<tx-dapi/>
+									<tx-oper/>
+									<tx-oper-mode>automatic</tx-oper-mode>
+									<exp-sapi/>
+									<exp-dapi/>
+									<exp-oper/>
+								</path>
+							</trace>
+						</otn>
+					</properties>
+					<channels>
+						<channel-id>1</channel-id>
+						<id>
+							<label/>
+						</id>
+						<state>
+							<admin-state>enabled</admin-state>
+						</state>
+						<properties>
+							<odu-sd-threshold>1E-9</odu-sd-threshold>
+							<trace>
+								<mismatch-mode>operator-only</mismatch-mode>
+								<mismatch-fail-mode>none</mismatch-fail-mode>
+								<tx-sapi/>
+								<tx-dapi/>
+								<tx-oper/>
+								<tx-oper-mode>automatic</tx-oper-mode>
+								<exp-sapi/>
+								<exp-dapi/>
+								<exp-oper/>
+							</trace>
+							<odu-terminal-loopback>false</odu-terminal-loopback>
+							<odu-facility-loopback>false</odu-facility-loopback>
+						</properties>
+					</channels>
+				</ports>
+			</otn-ports>
+			<ptps xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp">
+				<ptp>
+					<ptp-id>2/1</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>2/1</parent-id>
+						<forward-error-correction>enabled</forward-error-correction>
+						<thresholds/>
+						<transmitter>
+							<state>enabled</state>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+							<power xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+						<line-system xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						<modem xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem">
+							<reach-limit>250</reach-limit>
+						</modem>
+					</properties>
+				</ptp>
+				<ptp>
+					<ptp-id>2/2</ptp-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<parent-id>2/2</parent-id>
+						<transmitter>
+							<frequency xmlns="http://www.ciena.com/ns/yang/ciena-packet-ptp-modem"/>
+						</transmitter>
+					</properties>
+				</ptp>
+			</ptps>
+			<xcvrs xmlns="http://www.ciena.com/ns/yang/ciena-packet-xcvr">
+				<xcvr>
+					<xcvr-id>2/1</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>28-100</mode>
+					</properties>
+				</xcvr>
+				<xcvr>
+					<xcvr-id>2/2</xcvr-id>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+					<properties>
+						<mode>auto</mode>
+					</properties>
+				</xcvr>
+			</xcvrs>
+			<pm xmlns="http://www.ciena.com/ns/yang/ciena-packet-pm">
+				<optical-power-instances>
+					<instance-name>2/1-OpticalPower</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</optical-power-instances>
+				<modem-performance-instances>
+					<instance-name>2/1-Modem</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</modem-performance-instances>
+				<otu-performance-instances>
+					<instance-name>2/1-OTU</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</otu-performance-instances>
+				<odu-performance-instances>
+					<instance-name>2/1-ODU</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</odu-performance-instances>
+				<odu-performance-instances>
+					<instance-name>2/1.1-ODU</instance-name>
+					<state>
+						<admin-state>enabled</admin-state>
+					</state>
+				</odu-performance-instances>
+			</pm>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="101">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<config>
+			<system xmlns="http://openconfig.net/yang/system">
+				<config>
+					<description xmlns="http://www.ciena.com/ns/yang/ciena-system">Working Netconf</description>
+				</config>
+			</system>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="internal">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<config>
+			<fps xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-fp">
+				<fp>
+					<name>remote-fp2/1.1</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>2/1.1</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+				<fp>
+					<name>remote-fp2/2</name>
+					<fd-name>remote-fd</fd-name>
+					<logical-port>2/2</logical-port>
+					<pfg-group>leaf</pfg-group>
+					<classifier-list>default-vid-127</classifier-list>
+				</fp>
+			</fps>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="101">
+	<edit-config>
+		<target>
+			<running/>
+		</target>
+		<default-operation>merge</default-operation>
+		<config>
+			<system xmlns="http://openconfig.net/yang/system">
+				<config>
+					<description xmlns="http://www.ciena.com/ns/yang/ciena-system">Working Netconf</description>
+				</config>
+			</system>
+		</config>
+	</edit-config>
+</rpc>
+<?xml version="1.0" ?>
+<nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:46b16de1-3577-4b18-8c07-ec7cdb2cf740">
+	<nc:edit-config>
+		<nc:target>
+			<nc:running/>
+		</nc:target>
+		<nc:error-option>stop-on-error</nc:error-option>
+		<nc:default-operation>merge</nc:default-operation>
+		<config>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier">
+				<classifier>
+					<name>UNTAGGED</name>
+					<filter-entry>
+						<filter-parameter>vtag-stack</filter-parameter>
+						<untagged-exclude-priority-tagged>true</untagged-exclude-priority-tagged>
+					</filter-entry>
+				</classifier>
+			</classifiers>
+		</config>
+	</nc:edit-config>
+</nc:rpc>
+<?xml version="1.0" ?>
+<nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:2f6f06e3-7f6e-4168-8e31-b62fc13f0d7f">
+	<nc:edit-config>
+		<nc:target>
+			<nc:running/>
+		</nc:target>
+		<nc:error-option>stop-on-error</nc:error-option>
+		<nc:default-operation>merge</nc:default-operation>
+		<config>
+			<system xmlns="http://openconfig.net/yang/system">
+				<config>
+					<hostname>PE-C</hostname>
+				</config>
+			</system>
+			<classifiers xmlns="urn:ciena:params:xml:ns:yang:ciena-pn::ciena-mef-classifier"/>
+			<fds xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-fd">
+				<fd>
+					<name>FDuntag2</name>
+					<mode>vpls</mode>
+				</fd>
+			</fds>
+			<fps xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-fp">
+				<fp>
+					<name>FPuntag2</name>
+					<fd-name>FDuntag2</fd-name>
+					<logical-port>2</logical-port>
+					<stats-collection>on</stats-collection>
+					<classifier-list>UNTAGGED</classifier-list>
+					<classifier-list-precedence>7</classifier-list-precedence>
+				</fp>
+			</fps>
+			<interfaces xmlns="http://openconfig.net/yang/interfaces">
+				<interface>
+					<name>lb0</name>
+					<config>
+						<name>lb0</name>
+						<mtu>9136</mtu>
+						<admin-status xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">true</admin-status>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">loopback</type>
+					</config>
+					<ipv4 xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ip">
+						<addresses>
+							<address>
+								<ip>3.3.3.3</ip>
+								<config>
+									<ip>3.3.3.3</ip>
+									<prefix-length>32</prefix-length>
+								</config>
+							</address>
+						</addresses>
+					</ipv4>
+					<ipv6 xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ip">
+						<addresses>
+							<address>
+								<ip>fc00::1</ip>
+								<config>
+									<ip>fc00::1</ip>
+									<prefix-length>128</prefix-length>
+								</config>
+							</address>
+						</addresses>
+					</ipv6>
+				</interface>
+				<interface>
+					<name>peB</name>
+					<config>
+						<name>peB</name>
+						<mtu>9136</mtu>
+						<admin-status xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">true</admin-status>
+						<type xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">point-to-point</type>
+						<underlay-binding xmlns="http://ciena.com/ns/yang/ciena-underlay-binding">
+							<config>
+								<fd>FDuntag2</fd>
+							</config>
+						</underlay-binding>
+						<vrfname xmlns="http://ciena.com/ns/yang/ciena-openconfig-interfaces">default</vrfname>
+					</config>
+					<ipv4 xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ip">
+						<addresses>
+							<address>
+								<ip>192.168.10.12</ip>
+								<config>
+									<ip>192.168.10.12</ip>
+									<prefix-length>31</prefix-length>
+								</config>
+							</address>
+						</addresses>
+					</ipv4>
+				</interface>
+			</interfaces>
+		</config>
+	</nc:edit-config>
+</nc:rpc>
+<?xml version="1.0" ?>
+<nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:4e10ba60-ff6f-4449-aa60-764ed21a2637">
+	<nc:edit-config>
+		<nc:target>
+			<nc:running/>
+		</nc:target>
+		<nc:error-option>stop-on-error</nc:error-option>
+		<nc:default-operation>merge</nc:default-operation>
+		<config>
+			<bfd xmlns="http://ciena.com/ns/yang/ciena-bfd">
+				<profiles>
+					<ip-bfd-profile>
+						<name>bfd-prof-10ms</name>
+						<local-multiplier>5</local-multiplier>
+						<desired-min-tx-interval>10000</desired-min-tx-interval>
+						<required-min-rx-interval>10000</required-min-rx-interval>
+					</ip-bfd-profile>
+					<ip-bfd-profile>
+						<name>bfd-prof-100ms</name>
+						<local-multiplier>5</local-multiplier>
+						<desired-min-tx-interval>100000</desired-min-tx-interval>
+						<required-min-rx-interval>100000</required-min-rx-interval>
+					</ip-bfd-profile>
+				</profiles>
+				<ip-mh xmlns="http://ciena.com/ns/yang/ciena-bfd-ip-mh">
+					<session-groups>
+						<session-group>
+							<interface>peB</interface>
+							<dest-addr>2.2.2.2</dest-addr>
+							<source-addr>3.3.3.3</source-addr>
+							<accelerate>true</accelerate>
+							<statistics-collection>on</statistics-collection>
+						</session-group>
+					</session-groups>
+				</ip-mh>
+				<ip-sh xmlns="http://ciena.com/ns/yang/ciena-bfd-ip-sh">
+					<sessions>
+						<session>
+							<interface>peB</interface>
+							<dest-addr>192.168.10.13</dest-addr>
+							<source-addr>192.168.10.12</source-addr>
+							<accelerate>true</accelerate>
+							<statistics-collection>on</statistics-collection>
+							<admin-down>false</admin-down>
+						</session>
+					</sessions>
+				</ip-sh>
+			</bfd>
+			<isis xmlns="http://ciena.com/ns/yang/ciena-isis">
+				<instance>
+					<tag>isis1</tag>
+					<net>49.0001.0000.0000.0003.00</net>
+					<level-type>level-1</level-type>
+					<fast-reroute>
+						<level>
+							<level-type>level-1</level-type>
+							<lfa>
+								<per-prefix-enable>true</per-prefix-enable>
+								<ti-lfa>
+									<per-prefix-enable>true</per-prefix-enable>
+								</ti-lfa>
+							</lfa>
+						</level>
+					</fast-reroute>
+					<interfaces>
+						<interface>
+							<name>lb0</name>
+							<interface-type>point-to-point</interface-type>
+							<level-type>level-1</level-type>
+						</interface>
+						<interface>
+							<name>peB</name>
+							<interface-type>point-to-point</interface-type>
+							<level-type>level-1</level-type>
+							<hello-padding>false</hello-padding>
+							<bfd>
+								<enable>true</enable>
+							</bfd>
+						</interface>
+					</interfaces>
+					<mpls-te>
+						<router-id>3.3.3.3</router-id>
+						<level-type>level-1</level-type>
+					</mpls-te>
+					<segment-routing>
+						<enabled>true</enabled>
+						<srgb>
+							<lower-bound>16000</lower-bound>
+							<upper-bound>17000</upper-bound>
+						</srgb>
+						<bindings>
+							<advertise>true</advertise>
+						</bindings>
+					</segment-routing>
+				</instance>
+			</isis>
+			<mpls xmlns="http://ciena.com/ns/yang/ciena-mpls">
+				<interfaces>
+					<interface>
+						<name>lb0</name>
+						<label-switching>true</label-switching>
+					</interface>
+					<interface>
+						<name>peB</name>
+						<label-switching>true</label-switching>
+					</interface>
+				</interfaces>
+				<label-management>
+					<label-blocks>
+						<label-block>
+							<index>0</index>
+							<protocol>
+								<name>srgb</name>
+								<start-label>16000</start-label>
+								<end-label>17000</end-label>
+							</protocol>
+						</label-block>
+					</label-blocks>
+				</label-management>
+			</mpls>
+			<segment-routing xmlns="http://ciena.com/ns/yang/ciena-sr">
+				<connected-prefix-sid-map>
+					<prefix>3.3.3.3/32</prefix>
+					<interface>lb0</interface>
+					<start-sid>3</start-sid>
+				</connected-prefix-sid-map>
+			</segment-routing>
+		</config>
+	</nc:edit-config>
+</nc:rpc>
+<?xml version="1.0" ?>
+<nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:aa6a8dcd-fe40-4831-9cf8-fbe299536e33">
+	<nc:edit-config>
+		<nc:target>
+			<nc:running/>
+		</nc:target>
+		<nc:error-option>stop-on-error</nc:error-option>
+		<nc:default-operation>merge</nc:default-operation>
+		<config>
+			<bgp xmlns="http://ciena.com/ns/yang/ciena-bgp">
+				<instance>
+					<as>100</as>
+					<router-id>3.3.3.3</router-id>
+					<address-family>
+						<afi>ipv4</afi>
+						<safi>unicast</safi>
+						<network>
+							<address>3.3.3.3/32</address>
+						</network>
+						<allocate-label>
+							<all>true</all>
+						</allocate-label>
+					</address-family>
+					<address-family>
+						<afi>ipv4</afi>
+						<safi>labeled-unicast</safi>
+					</address-family>
+					<address-family>
+						<afi>vpnv4</afi>
+						<safi>unicast</safi>
+					</address-family>
+					<peer>
+						<address>192.168.10.13</address>
+						<remote-as>100</remote-as>
+						<bfd>
+							<enable>true</enable>
+							<multihop>true</multihop>
+						</bfd>
+						<address-family>
+							<afi>ipv4</afi>
+							<safi>unicast</safi>
+							<activate>true</activate>
+						</address-family>
+						<address-family>
+							<afi>ipv4</afi>
+							<safi>labeled-unicast</safi>
+							<activate>true</activate>
+						</address-family>
+						<address-family>
+							<afi>vpnv4</afi>
+							<safi>unicast</safi>
+							<activate>true</activate>
+						</address-family>
+					</peer>
+				</instance>
+			</bgp>
+		</config>
+	</nc:edit-config>
+</nc:rpc>

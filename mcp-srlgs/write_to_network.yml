@@ -1,0 +1,44 @@
+---
+
+# This playbook writes SRLG information to the network.  The SRLG information has been
+# setup in previous calls by:
+#    auto assigning SRLGs to nodes and equipment, 
+#    manually assigning SRLGs to fiber, 
+#    determining shareables, and
+#    propagating that information to the IP interfaces.
+#   
+# It writes SRLGs to the IP interfaces and shareable information to the nodes. 
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: 'write SRLGs to the network'
+    uri:
+      url: '{{ server }}/ifd/api/v2/srlg'
+      method: POST
+      body:
+        {
+          data: {
+                "op": "write_to_network",
+                "attributes" : {
+                }
+              }
+        }
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code: 202
+    register: result
+
+  - name: get job_id
+    set_fact:
+      cacheable: false
+      job_id: "{{ result.json['id'] }}"
+  - import_tasks: task_await_job_completion.yml

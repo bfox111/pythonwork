@@ -1,0 +1,1526 @@
+dhcp-client client mgmtbr0  admin-enable false
+dhcp-client client mgmtbr0  requested-lease-time 3600
+dhcp-client client mgmtbr0  option-enable subnet-mask true time-offset true router true domain-name-server true log-server true host-name true domain-name true ntp-servers true lease-time false tftp-server-name true bootfile-name true vivsi true 
+dhcpv6-client client mgmtbr0  admin-enable true
+dhcpv6-client client mgmtbr0  rapid-commit-state true
+dhcpv6-client client mgmtbr0  requested-preferred-lifetime 0
+dhcpv6-client client mgmtbr0  requested-valid-lifetime 0
+dhcpv6-client client mgmtbr0  option-enable dns-server-list true domain-search-list true posix-timezone false tzdb-timezone true ntp-server true boot-file-url true 
+system  config hostname Agg-2 motd-banner  contact list.nate@ciena.com description 8112 location Alpharetta 
+system aaa authentication users user diag  config username diag password-hashed $6$Zr0Z073E$Fs.yQOxW.upx1k3YByjJMAtOsdB0plHAYxteu6RGm0VKRI4ds0JpBtwwdManoDyT7uTNu00Njv3kdGPeFNTRL1 role SYSTEM_ROLE_DIAG 
+system aaa authentication users user user  config username user password-hashed $6$Zr0Z073E$Fs.yQOxW.upx1k3YByjJMAtOsdB0plHAYxteu6RGm0VKRI4ds0JpBtwwdManoDyT7uTNu00Njv3kdGPeFNTRL1 role SYSTEM_ROLE_USER 
+system ntp  admin-state enabled
+system ntp  mode polling
+system ntp  polling-interval-min 16
+system ntp  polling-interval-max 16
+system ntp associations remote-ntp-server  server-entry address 10.92.44.130 admin-state enabled 
+ license-management-config license-server-config 10.75.1.37 
+ agg-global global-admin-state enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp0-dei0-cos0-green  pcp 0
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp0-dei0-cos0-green  dei disabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp0-dei0-cos0-green  cos 0
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp0-dei0-cos0-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp1-dei0-cos8-green  pcp 1
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp1-dei0-cos8-green  dei disabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp1-dei0-cos8-green  cos 8
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp1-dei0-cos8-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp2-dei0-cos16-green  pcp 2
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp2-dei0-cos16-green  dei disabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp2-dei0-cos16-green  cos 16
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp2-dei0-cos16-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp3-dei0-cos24-green  pcp 3
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp3-dei0-cos24-green  dei disabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp3-dei0-cos24-green  cos 24
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp3-dei0-cos24-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp4-dei0-cos32-green  pcp 4
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp4-dei0-cos32-green  dei disabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp4-dei0-cos32-green  cos 32
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp4-dei0-cos32-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp5-dei0-cos40-green  pcp 5
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp5-dei0-cos40-green  dei disabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp5-dei0-cos40-green  cos 40
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp5-dei0-cos40-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp6-dei0-cos48-green  pcp 6
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp6-dei0-cos48-green  dei disabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp6-dei0-cos48-green  cos 48
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp6-dei0-cos48-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp7-dei0-cos56-green  pcp 7
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp7-dei0-cos56-green  dei disabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp7-dei0-cos56-green  cos 56
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp7-dei0-cos56-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp0-dei1-cos0-yellow  pcp 0
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp0-dei1-cos0-yellow  dei enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp0-dei1-cos0-yellow  cos 0
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp0-dei1-cos0-yellow  color yellow
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp1-dei1-cos8-yellow  pcp 1
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp1-dei1-cos8-yellow  dei enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp1-dei1-cos8-yellow  cos 8
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp1-dei1-cos8-yellow  color yellow
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp2-dei1-cos16-yellow  pcp 2
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp2-dei1-cos16-yellow  dei enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp2-dei1-cos16-yellow  cos 16
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp2-dei1-cos16-yellow  color yellow
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp3-dei1-cos24-yellow  pcp 3
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp3-dei1-cos24-yellow  dei enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp3-dei1-cos24-yellow  cos 24
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp3-dei1-cos24-yellow  color yellow
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp4-dei1-cos32-yellow  pcp 4
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp4-dei1-cos32-yellow  dei enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp4-dei1-cos32-yellow  cos 32
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp4-dei1-cos32-yellow  color yellow
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp5-dei1-cos40-yellow  pcp 5
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp5-dei1-cos40-yellow  dei enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp5-dei1-cos40-yellow  cos 40
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp5-dei1-cos40-yellow  color yellow
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp6-dei1-cos48-yellow  pcp 6
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp6-dei1-cos48-yellow  dei enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp6-dei1-cos48-yellow  cos 48
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp6-dei1-cos48-yellow  color yellow
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp7-dei1-cos56-yellow  pcp 7
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp7-dei1-cos56-yellow  dei enabled
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp7-dei1-cos56-yellow  cos 56
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry pcp7-dei1-cos56-yellow  color yellow
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc0-cos0-green  mpls-tc 0
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc0-cos0-green  cos 0
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc0-cos0-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc1-cos8-green  mpls-tc 1
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc1-cos8-green  cos 8
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc1-cos8-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc2-cos16-green  mpls-tc 2
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc2-cos16-green  cos 16
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc2-cos16-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc3-cos24-green  mpls-tc 3
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc3-cos24-green  cos 24
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc3-cos24-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc4-cos32-green  mpls-tc 4
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc4-cos32-green  cos 32
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc4-cos32-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc5-cos40-green  mpls-tc 5
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc5-cos40-green  cos 40
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc5-cos40-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc6-cos48-green  mpls-tc 6
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc6-cos48-green  cos 48
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc6-cos48-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc7-cos56-green  mpls-tc 7
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc7-cos56-green  cos 56
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry mpls-tc7-cos56-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp0-cos0-green  ip-dscp 0
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp0-cos0-green  cos 0
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp0-cos0-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp1-cos1-green  ip-dscp 1
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp1-cos1-green  cos 1
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp1-cos1-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp2-cos2-green  ip-dscp 2
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp2-cos2-green  cos 2
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp2-cos2-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp3-cos3-green  ip-dscp 3
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp3-cos3-green  cos 3
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp3-cos3-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp4-cos4-green  ip-dscp 4
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp4-cos4-green  cos 4
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp4-cos4-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp5-cos5-green  ip-dscp 5
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp5-cos5-green  cos 5
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp5-cos5-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp6-cos6-green  ip-dscp 6
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp6-cos6-green  cos 6
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp6-cos6-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp7-cos7-green  ip-dscp 7
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp7-cos7-green  cos 7
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp7-cos7-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp8-cos8-green  ip-dscp 8
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp8-cos8-green  cos 8
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp8-cos8-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp9-cos9-green  ip-dscp 9
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp9-cos9-green  cos 9
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp9-cos9-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp10-cos10-green  ip-dscp 10
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp10-cos10-green  cos 10
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp10-cos10-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp11-cos11-green  ip-dscp 11
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp11-cos11-green  cos 11
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp11-cos11-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp12-cos12-green  ip-dscp 12
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp12-cos12-green  cos 12
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp12-cos12-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp13-cos13-green  ip-dscp 13
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp13-cos13-green  cos 13
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp13-cos13-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp14-cos14-green  ip-dscp 14
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp14-cos14-green  cos 14
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp14-cos14-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp15-cos15-green  ip-dscp 15
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp15-cos15-green  cos 15
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp15-cos15-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp16-cos16-green  ip-dscp 16
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp16-cos16-green  cos 16
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp16-cos16-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp17-cos17-green  ip-dscp 17
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp17-cos17-green  cos 17
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp17-cos17-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp18-cos18-green  ip-dscp 18
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp18-cos18-green  cos 18
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp18-cos18-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp19-cos19-green  ip-dscp 19
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp19-cos19-green  cos 19
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp19-cos19-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp20-cos20-green  ip-dscp 20
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp20-cos20-green  cos 20
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp20-cos20-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp21-cos21-green  ip-dscp 21
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp21-cos21-green  cos 21
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp21-cos21-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp22-cos22-green  ip-dscp 22
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp22-cos22-green  cos 22
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp22-cos22-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp23-cos23-green  ip-dscp 23
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp23-cos23-green  cos 23
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp23-cos23-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp24-cos24-green  ip-dscp 24
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp24-cos24-green  cos 24
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp24-cos24-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp25-cos25-green  ip-dscp 25
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp25-cos25-green  cos 25
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp25-cos25-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp26-cos26-green  ip-dscp 26
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp26-cos26-green  cos 26
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp26-cos26-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp27-cos27-green  ip-dscp 27
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp27-cos27-green  cos 27
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp27-cos27-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp28-cos28-green  ip-dscp 28
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp28-cos28-green  cos 28
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp28-cos28-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp29-cos29-green  ip-dscp 29
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp29-cos29-green  cos 29
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp29-cos29-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp30-cos30-green  ip-dscp 30
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp30-cos30-green  cos 30
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp30-cos30-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp31-cos31-green  ip-dscp 31
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp31-cos31-green  cos 31
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp31-cos31-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp32-cos32-green  ip-dscp 32
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp32-cos32-green  cos 32
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp32-cos32-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp33-cos33-green  ip-dscp 33
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp33-cos33-green  cos 33
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp33-cos33-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp34-cos34-green  ip-dscp 34
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp34-cos34-green  cos 34
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp34-cos34-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp35-cos35-green  ip-dscp 35
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp35-cos35-green  cos 35
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp35-cos35-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp36-cos36-green  ip-dscp 36
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp36-cos36-green  cos 36
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp36-cos36-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp37-cos37-green  ip-dscp 37
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp37-cos37-green  cos 37
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp37-cos37-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp38-cos38-green  ip-dscp 38
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp38-cos38-green  cos 38
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp38-cos38-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp39-cos39-green  ip-dscp 39
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp39-cos39-green  cos 39
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp39-cos39-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp40-cos40-green  ip-dscp 40
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp40-cos40-green  cos 40
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp40-cos40-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp41-cos41-green  ip-dscp 41
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp41-cos41-green  cos 41
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp41-cos41-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp42-cos42-green  ip-dscp 42
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp42-cos42-green  cos 42
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp42-cos42-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp43-cos43-green  ip-dscp 43
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp43-cos43-green  cos 43
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp43-cos43-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp44-cos44-green  ip-dscp 44
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp44-cos44-green  cos 44
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp44-cos44-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp45-cos45-green  ip-dscp 45
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp45-cos45-green  cos 45
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp45-cos45-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp46-cos46-green  ip-dscp 46
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp46-cos46-green  cos 46
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp46-cos46-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp47-cos47-green  ip-dscp 47
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp47-cos47-green  cos 47
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp47-cos47-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp48-cos48-green  ip-dscp 48
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp48-cos48-green  cos 48
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp48-cos48-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp49-cos49-green  ip-dscp 49
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp49-cos49-green  cos 49
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp49-cos49-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp50-cos50-green  ip-dscp 50
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp50-cos50-green  cos 50
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp50-cos50-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp51-cos51-green  ip-dscp 51
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp51-cos51-green  cos 51
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp51-cos51-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp52-cos52-green  ip-dscp 52
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp52-cos52-green  cos 52
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp52-cos52-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp53-cos53-green  ip-dscp 53
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp53-cos53-green  cos 53
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp53-cos53-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp54-cos54-green  ip-dscp 54
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp54-cos54-green  cos 54
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp54-cos54-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp55-cos55-green  ip-dscp 55
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp55-cos55-green  cos 55
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp55-cos55-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp56-cos56-green  ip-dscp 56
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp56-cos56-green  cos 56
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp56-cos56-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp57-cos57-green  ip-dscp 57
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp57-cos57-green  cos 57
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp57-cos57-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp58-cos58-green  ip-dscp 58
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp58-cos58-green  cos 58
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp58-cos58-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp59-cos59-green  ip-dscp 59
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp59-cos59-green  cos 59
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp59-cos59-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp60-cos60-green  ip-dscp 60
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp60-cos60-green  cos 60
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp60-cos60-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp61-cos61-green  ip-dscp 61
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp61-cos61-green  cos 61
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp61-cos61-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp62-cos62-green  ip-dscp 62
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp62-cos62-green  cos 62
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp62-cos62-green  color green
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp63-cos63-green  ip-dscp 63
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp63-cos63-green  cos 63
+frame-to-cos-maps frame-to-cos-map default-f2c map-entry ip-dscp63-cos63-green  color green
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 0 green  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 0 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 0 green  ip-dscp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 0 green  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 1 green  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 1 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 1 green  ip-dscp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 1 green  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 2 green  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 2 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 2 green  ip-dscp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 2 green  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 3 green  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 3 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 3 green  ip-dscp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 3 green  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 4 green  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 4 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 4 green  ip-dscp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 4 green  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 5 green  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 5 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 5 green  ip-dscp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 5 green  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 6 green  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 6 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 6 green  ip-dscp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 6 green  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 7 green  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 7 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 7 green  ip-dscp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 7 green  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 8 green  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 8 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 8 green  ip-dscp 8
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 8 green  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 9 green  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 9 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 9 green  ip-dscp 9
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 9 green  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 10 green  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 10 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 10 green  ip-dscp 10
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 10 green  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 11 green  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 11 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 11 green  ip-dscp 11
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 11 green  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 12 green  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 12 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 12 green  ip-dscp 12
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 12 green  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 13 green  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 13 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 13 green  ip-dscp 13
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 13 green  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 14 green  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 14 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 14 green  ip-dscp 14
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 14 green  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 15 green  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 15 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 15 green  ip-dscp 15
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 15 green  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 16 green  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 16 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 16 green  ip-dscp 16
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 16 green  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 17 green  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 17 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 17 green  ip-dscp 17
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 17 green  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 18 green  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 18 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 18 green  ip-dscp 18
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 18 green  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 19 green  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 19 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 19 green  ip-dscp 19
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 19 green  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 20 green  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 20 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 20 green  ip-dscp 20
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 20 green  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 21 green  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 21 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 21 green  ip-dscp 21
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 21 green  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 22 green  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 22 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 22 green  ip-dscp 22
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 22 green  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 23 green  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 23 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 23 green  ip-dscp 23
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 23 green  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 24 green  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 24 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 24 green  ip-dscp 24
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 24 green  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 25 green  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 25 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 25 green  ip-dscp 25
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 25 green  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 26 green  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 26 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 26 green  ip-dscp 26
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 26 green  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 27 green  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 27 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 27 green  ip-dscp 27
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 27 green  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 28 green  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 28 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 28 green  ip-dscp 28
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 28 green  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 29 green  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 29 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 29 green  ip-dscp 29
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 29 green  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 30 green  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 30 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 30 green  ip-dscp 30
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 30 green  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 31 green  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 31 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 31 green  ip-dscp 31
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 31 green  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 32 green  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 32 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 32 green  ip-dscp 32
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 32 green  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 33 green  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 33 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 33 green  ip-dscp 33
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 33 green  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 34 green  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 34 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 34 green  ip-dscp 34
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 34 green  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 35 green  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 35 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 35 green  ip-dscp 35
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 35 green  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 36 green  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 36 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 36 green  ip-dscp 36
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 36 green  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 37 green  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 37 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 37 green  ip-dscp 37
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 37 green  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 38 green  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 38 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 38 green  ip-dscp 38
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 38 green  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 39 green  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 39 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 39 green  ip-dscp 39
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 39 green  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 40 green  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 40 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 40 green  ip-dscp 40
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 40 green  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 41 green  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 41 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 41 green  ip-dscp 41
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 41 green  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 42 green  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 42 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 42 green  ip-dscp 42
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 42 green  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 43 green  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 43 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 43 green  ip-dscp 43
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 43 green  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 44 green  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 44 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 44 green  ip-dscp 44
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 44 green  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 45 green  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 45 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 45 green  ip-dscp 45
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 45 green  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 46 green  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 46 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 46 green  ip-dscp 46
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 46 green  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 47 green  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 47 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 47 green  ip-dscp 47
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 47 green  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 48 green  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 48 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 48 green  ip-dscp 48
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 48 green  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 49 green  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 49 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 49 green  ip-dscp 49
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 49 green  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 50 green  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 50 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 50 green  ip-dscp 50
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 50 green  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 51 green  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 51 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 51 green  ip-dscp 51
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 51 green  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 52 green  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 52 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 52 green  ip-dscp 52
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 52 green  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 53 green  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 53 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 53 green  ip-dscp 53
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 53 green  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 54 green  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 54 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 54 green  ip-dscp 54
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 54 green  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 55 green  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 55 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 55 green  ip-dscp 55
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 55 green  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 56 green  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 56 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 56 green  ip-dscp 56
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 56 green  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 57 green  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 57 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 57 green  ip-dscp 57
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 57 green  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 58 green  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 58 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 58 green  ip-dscp 58
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 58 green  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 59 green  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 59 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 59 green  ip-dscp 59
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 59 green  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 60 green  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 60 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 60 green  ip-dscp 60
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 60 green  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 61 green  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 61 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 61 green  ip-dscp 61
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 61 green  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 62 green  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 62 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 62 green  ip-dscp 62
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 62 green  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 63 green  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 63 green  dei disabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 63 green  ip-dscp 63
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 63 green  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 0 yellow  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 0 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 0 yellow  ip-dscp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 0 yellow  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 1 yellow  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 1 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 1 yellow  ip-dscp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 1 yellow  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 2 yellow  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 2 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 2 yellow  ip-dscp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 2 yellow  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 3 yellow  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 3 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 3 yellow  ip-dscp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 3 yellow  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 4 yellow  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 4 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 4 yellow  ip-dscp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 4 yellow  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 5 yellow  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 5 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 5 yellow  ip-dscp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 5 yellow  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 6 yellow  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 6 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 6 yellow  ip-dscp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 6 yellow  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 7 yellow  pcp 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 7 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 7 yellow  ip-dscp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 7 yellow  mpls-tc 0
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 8 yellow  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 8 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 8 yellow  ip-dscp 8
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 8 yellow  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 9 yellow  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 9 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 9 yellow  ip-dscp 9
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 9 yellow  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 10 yellow  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 10 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 10 yellow  ip-dscp 10
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 10 yellow  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 11 yellow  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 11 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 11 yellow  ip-dscp 11
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 11 yellow  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 12 yellow  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 12 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 12 yellow  ip-dscp 12
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 12 yellow  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 13 yellow  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 13 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 13 yellow  ip-dscp 13
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 13 yellow  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 14 yellow  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 14 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 14 yellow  ip-dscp 14
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 14 yellow  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 15 yellow  pcp 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 15 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 15 yellow  ip-dscp 15
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 15 yellow  mpls-tc 1
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 16 yellow  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 16 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 16 yellow  ip-dscp 16
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 16 yellow  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 17 yellow  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 17 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 17 yellow  ip-dscp 17
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 17 yellow  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 18 yellow  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 18 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 18 yellow  ip-dscp 18
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 18 yellow  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 19 yellow  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 19 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 19 yellow  ip-dscp 19
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 19 yellow  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 20 yellow  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 20 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 20 yellow  ip-dscp 20
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 20 yellow  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 21 yellow  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 21 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 21 yellow  ip-dscp 21
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 21 yellow  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 22 yellow  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 22 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 22 yellow  ip-dscp 22
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 22 yellow  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 23 yellow  pcp 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 23 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 23 yellow  ip-dscp 23
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 23 yellow  mpls-tc 2
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 24 yellow  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 24 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 24 yellow  ip-dscp 24
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 24 yellow  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 25 yellow  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 25 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 25 yellow  ip-dscp 25
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 25 yellow  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 26 yellow  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 26 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 26 yellow  ip-dscp 26
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 26 yellow  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 27 yellow  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 27 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 27 yellow  ip-dscp 27
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 27 yellow  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 28 yellow  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 28 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 28 yellow  ip-dscp 28
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 28 yellow  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 29 yellow  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 29 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 29 yellow  ip-dscp 29
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 29 yellow  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 30 yellow  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 30 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 30 yellow  ip-dscp 30
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 30 yellow  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 31 yellow  pcp 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 31 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 31 yellow  ip-dscp 31
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 31 yellow  mpls-tc 3
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 32 yellow  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 32 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 32 yellow  ip-dscp 32
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 32 yellow  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 33 yellow  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 33 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 33 yellow  ip-dscp 33
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 33 yellow  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 34 yellow  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 34 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 34 yellow  ip-dscp 34
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 34 yellow  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 35 yellow  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 35 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 35 yellow  ip-dscp 35
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 35 yellow  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 36 yellow  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 36 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 36 yellow  ip-dscp 36
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 36 yellow  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 37 yellow  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 37 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 37 yellow  ip-dscp 37
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 37 yellow  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 38 yellow  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 38 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 38 yellow  ip-dscp 38
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 38 yellow  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 39 yellow  pcp 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 39 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 39 yellow  ip-dscp 39
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 39 yellow  mpls-tc 4
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 40 yellow  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 40 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 40 yellow  ip-dscp 40
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 40 yellow  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 41 yellow  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 41 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 41 yellow  ip-dscp 41
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 41 yellow  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 42 yellow  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 42 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 42 yellow  ip-dscp 42
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 42 yellow  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 43 yellow  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 43 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 43 yellow  ip-dscp 43
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 43 yellow  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 44 yellow  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 44 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 44 yellow  ip-dscp 44
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 44 yellow  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 45 yellow  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 45 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 45 yellow  ip-dscp 45
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 45 yellow  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 46 yellow  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 46 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 46 yellow  ip-dscp 46
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 46 yellow  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 47 yellow  pcp 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 47 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 47 yellow  ip-dscp 47
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 47 yellow  mpls-tc 5
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 48 yellow  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 48 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 48 yellow  ip-dscp 48
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 48 yellow  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 49 yellow  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 49 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 49 yellow  ip-dscp 49
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 49 yellow  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 50 yellow  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 50 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 50 yellow  ip-dscp 50
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 50 yellow  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 51 yellow  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 51 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 51 yellow  ip-dscp 51
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 51 yellow  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 52 yellow  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 52 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 52 yellow  ip-dscp 52
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 52 yellow  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 53 yellow  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 53 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 53 yellow  ip-dscp 53
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 53 yellow  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 54 yellow  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 54 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 54 yellow  ip-dscp 54
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 54 yellow  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 55 yellow  pcp 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 55 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 55 yellow  ip-dscp 55
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 55 yellow  mpls-tc 6
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 56 yellow  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 56 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 56 yellow  ip-dscp 56
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 56 yellow  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 57 yellow  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 57 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 57 yellow  ip-dscp 57
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 57 yellow  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 58 yellow  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 58 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 58 yellow  ip-dscp 58
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 58 yellow  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 59 yellow  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 59 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 59 yellow  ip-dscp 59
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 59 yellow  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 60 yellow  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 60 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 60 yellow  ip-dscp 60
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 60 yellow  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 61 yellow  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 61 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 61 yellow  ip-dscp 61
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 61 yellow  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 62 yellow  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 62 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 62 yellow  ip-dscp 62
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 62 yellow  mpls-tc 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 63 yellow  pcp 7
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 63 yellow  dei enabled
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 63 yellow  ip-dscp 63
+cos-to-frame-maps cos-to-frame-map default-c2f map-entry 63 yellow  mpls-tc 7
+classifiers classifier default-vid-127 filter-entry classifier:vtag-stack vtags 1  vlan-id 127
+classifiers classifier V-IPI-3-4001-PE2 filter-entry classifier:vtag-stack vtags 1  vlan-id 4001
+classifiers classifier V-IPI-37-4001-AGG1 filter-entry classifier:vtag-stack vtags 1  vlan-id 4001
+classifiers classifier V-IPI-38-4001-AGG1 filter-entry classifier:vtag-stack vtags 1  vlan-id 4001
+classifiers classifier V-IPI-4-160-IGW filter-entry classifier:vtag-stack vtags 1  vlan-id 160
+classifiers classifier V-IPI-LAG-158-UP2 filter-entry classifier:vtag-stack vtags 1  vlan-id 158
+classifiers classifier untagged-only filter-entry classifier:vtag-stack  untagged-exclude-priority-tagged false
+classifiers classifier vlans-only filter-entry classifier:vtag-stack  vtags 1 
+classifiers classifier 158-R2-UPLINK filter-entry classifier:vtag-stack vtags 1  vlan-id 158
+classifiers classifier 159-R1-UPLINK filter-entry classifier:vtag-stack vtags 1  vlan-id 159
+fds fd remote-fd  mode vpls
+fds fd remote-fd  pfg-profile default-pfg-profile
+fds fd remote-fd initiate-l2-transform vlan-stack 1  push-tpid tpid-8100
+fds fd remote-fd initiate-l2-transform vlan-stack 1  push-pcp map
+fds fd remote-fd initiate-l2-transform vlan-stack 1  push-vid 127
+fds fd FD-IPI-3-4001-PE2  mode vpls
+fds fd FD-IPI-3-4001-PE2  initiate-frame-to-cos-map-policy dscp
+fds fd FD-IPI-37-4001-AGG1  mode vpls
+fds fd FD-IPI-37-4001-AGG1  initiate-frame-to-cos-map-policy dscp
+fds fd FD-IPI-38-4001-AGG1  mode vpls
+fds fd FD-IPI-38-4001-AGG1  initiate-frame-to-cos-map-policy dscp
+fds fd FD-IPI-4-160-IGW  mode vpls
+fds fd FD-IPI-4-160-IGW  initiate-frame-to-cos-map-policy dscp
+fds fd FD-IPI-LAG-158-UP2  mode vpls
+fds fd FD-IPI-LAG-158-UP2  initiate-frame-to-cos-map-policy dscp
+fds fd FD-R2-UPLINK  mode vpls
+fds fd FD-R1-UPLINK  mode vpls
+fds fd FD-BENU-VRRP  mode vpls
+fps fp FP-IPI-3-4001-PE2  logical-port 3
+fps fp FP-IPI-3-4001-PE2  fd-name FD-IPI-3-4001-PE2
+fps fp FP-IPI-3-4001-PE2  classifier-list V-IPI-3-4001-PE2
+fps fp FP-IPI-3-4001-PE2 egress-l2-transform push vlan-stack 1 push-pcp map push-vid 4001 
+fps fp FP-IPI-3-4001-PE2  frame-to-cos-map default-f2c
+fps fp FP-IPI-3-4001-PE2  stats-collection on
+fps fp FP-IPI-37-4001-AGG1  logical-port 37
+fps fp FP-IPI-37-4001-AGG1  fd-name FD-IPI-37-4001-AGG1
+fps fp FP-IPI-37-4001-AGG1  classifier-list V-IPI-37-4001-AGG1
+fps fp FP-IPI-37-4001-AGG1 egress-l2-transform push vlan-stack 1 push-pcp map push-vid 4001 
+fps fp FP-IPI-37-4001-AGG1  frame-to-cos-map default-f2c
+fps fp FP-IPI-37-4001-AGG1  stats-collection on
+fps fp FP-IPI-38-4001-AGG1  logical-port 38
+fps fp FP-IPI-38-4001-AGG1  fd-name FD-IPI-38-4001-AGG1
+fps fp FP-IPI-38-4001-AGG1  classifier-list V-IPI-38-4001-AGG1
+fps fp FP-IPI-38-4001-AGG1 egress-l2-transform push vlan-stack 1 push-pcp map push-vid 4001 
+fps fp FP-IPI-38-4001-AGG1  frame-to-cos-map default-f2c
+fps fp FP-IPI-38-4001-AGG1  stats-collection on
+fps fp FP-IPI-4-160-IGW  logical-port 4
+fps fp FP-IPI-4-160-IGW  fd-name FD-IPI-4-160-IGW
+fps fp FP-IPI-4-160-IGW  classifier-list V-IPI-4-160-IGW
+fps fp FP-IPI-4-160-IGW egress-l2-transform push vlan-stack 1 push-pcp map push-vid 160 
+fps fp FP-IPI-4-160-IGW  frame-to-cos-map default-f2c
+fps fp FP-IPI-4-160-IGW ingress-l2-transform pop-160 vlan-stack 1  pop-type 
+fps fp FP-IPI-4-160-IGW  stats-collection on
+fps fp FP-IPI-LAG-158-UP2  logical-port bngLAG
+fps fp FP-IPI-LAG-158-UP2  fd-name FD-IPI-LAG-158-UP2
+fps fp FP-IPI-LAG-158-UP2  classifier-list V-IPI-LAG-158-UP2
+fps fp FP-IPI-LAG-158-UP2 egress-l2-transform push vlan-stack 1 push-pcp map push-vid 158 
+fps fp FP-IPI-LAG-158-UP2  frame-to-cos-map default-f2c
+fps fp FP-IPI-LAG-158-UP2  stats-collection on
+fps fp FP4-R2-UPLINK  logical-port 4
+fps fp FP4-R2-UPLINK  fd-name FD-R2-UPLINK
+fps fp FP4-R2-UPLINK  classifier-list 158-R2-UPLINK
+fps fp FP4-R2-UPLINK  frame-to-cos-map default-f2c
+fps fp FP4-R2-UPLINK  stats-collection on
+fps fp FP4-R1-UPLINK  logical-port 4
+fps fp FP4-R1-UPLINK  fd-name FD-R1-UPLINK
+fps fp FP4-R1-UPLINK  classifier-list 159-R1-UPLINK
+fps fp FP4-R1-UPLINK  frame-to-cos-map default-f2c
+fps fp FP4-R1-UPLINK  stats-collection on
+fps fp FPlag-BENU-VRRP  logical-port bngLAG
+fps fp FPlag-BENU-VRRP  fd-name FD-BENU-VRRP
+fps fp FPlag-BENU-VRRP  classifier-list untagged-only
+fps fp FPlag-BENU-VRRP egress-l2-transform pop-156 vlan-stack 1  pop-type 
+fps fp FPlag-BENU-VRRP  frame-to-cos-map default-f2c
+fps fp FPlag-BENU-VRRP ingress-l2-transform push-156 vlan-stack 1 push-vid 156 
+fps fp FPlag-BENU-VRRP  stats-collection on
+oc-if:interfaces interface mgmtbr0  config name mgmtbr0 type system mtu 1500 admin-status true role cn-if:management description "bridge interface for out of band management port/local management interface" 
+oc-if:interfaces interface mgmtbr0 ipv4 addresses address 10.92.44.65  config ip 10.92.44.65 prefix-length 24 
+oc-if:interfaces interface 1  config name 1 type ettp description 1 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 1 
+oc-if:interfaces interface 2  config name 2 type ettp description 2 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 2 
+oc-if:interfaces interface 3  config name 3 type ettp description 3 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 3 
+oc-if:interfaces interface 4  config name 4 type ettp description 4 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 4 
+oc-if:interfaces interface 5  config name 5 type ettp description 5 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 5 
+oc-if:interfaces interface 6  config name 6 type ettp description 6 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 6 
+oc-if:interfaces interface 7  config name 7 type ettp description 7 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 7 
+oc-if:interfaces interface 8  config name 8 type ettp description 8 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 8 
+oc-if:interfaces interface 9  config name 9 type ettp description 9 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 9 
+oc-if:interfaces interface 10  config name 10 type ettp description 10 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 10 
+oc-if:interfaces interface 11  config name 11 type ettp description 11 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 11 
+oc-if:interfaces interface 12  config name 12 type ettp description 12 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 12 
+oc-if:interfaces interface 13  config name 13 type ettp description 13 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 13 
+oc-if:interfaces interface 14  config name 14 type ettp description 14 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 14 
+oc-if:interfaces interface 15  config name 15 type ettp description 15 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 15 
+oc-if:interfaces interface 16  config name 16 type ettp description 16 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 16 
+oc-if:interfaces interface 17  config name 17 type ettp description 17 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 17 
+oc-if:interfaces interface 18  config name 18 type ettp description 18 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 18 
+oc-if:interfaces interface 19  config name 19 type ettp description 19 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 19 
+oc-if:interfaces interface 20  config name 20 type ettp description 20 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 20 
+oc-if:interfaces interface 21  config name 21 type ettp description 21 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 21 
+oc-if:interfaces interface 22  config name 22 type ettp description 22 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 22 
+oc-if:interfaces interface 23  config name 23 type ettp description 23 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 23 
+oc-if:interfaces interface 24  config name 24 type ettp description 24 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 24 
+oc-if:interfaces interface 25  config name 25 type ettp description 25 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 25 
+oc-if:interfaces interface 26  config name 26 type ettp description 26 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 26 
+oc-if:interfaces interface 27  config name 27 type ettp description 27 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 27 
+oc-if:interfaces interface 28  config name 28 type ettp description 28 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 28 
+oc-if:interfaces interface 29  config name 29 type ettp description 29 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 29 
+oc-if:interfaces interface 30  config name 30 type ettp description 30 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 30 
+oc-if:interfaces interface 31  config name 31 type ettp description 31 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 31 
+oc-if:interfaces interface 32  config name 32 type ettp description 32 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 32 
+oc-if:interfaces interface 33  config name 33 type ettp description 33 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 33 
+oc-if:interfaces interface 34  config name 34 type ettp description 34 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 34 
+oc-if:interfaces interface 35  config name 35 type ettp description 35 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 35 
+oc-if:interfaces interface 36  config name 36 type ettp description 36 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 10Gb ptp-id 36 
+oc-if:interfaces interface 37  config name 37 type ettp description 37 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 100Gb ptp-id 37 
+oc-if:interfaces interface 38  config name 38 type ettp description 38 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 100Gb ptp-id 38 
+oc-if:interfaces interface 39  config name 39 type ettp description 39 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 400Gb ptp-id 39 
+oc-if:interfaces interface 40  config name 40 type ettp description 40 auto-negotiation false duplex full flow-control off lldp-port-config notify true port-speed 400Gb ptp-id 40 
+oc-if:interfaces interface remote  config name remote type ip mtu 1500 admin-status true role cn-if:management underlay-binding config fd remote-fd description "in band remote management interface" 
+oc-if:interfaces interface bngLAG config  name bngLAG
+oc-if:interfaces interface bngLAG config  type lag
+oc-if:interfaces interface bngLAG config  agg member-ports member-port 1 member-ports member-port 2 agg-admin-mode ciena-ext-lag:agg-mode-lacp 
+oc-if:interfaces interface IPI-37-AGG1  config name IPI-37-AGG1 type point-to-point mtu 9216 underlay-binding config fd FD-IPI-37-4001-AGG1 
+oc-if:interfaces interface IPI-37-AGG1 ipv4 addresses address 200.200.1.1  config ip 200.200.1.1 prefix-length 31 
+oc-if:interfaces interface IPI-38-AGG1  config name IPI-38-AGG1 type point-to-point mtu 9216 underlay-binding config fd FD-IPI-38-4001-AGG1 
+oc-if:interfaces interface IPI-38-AGG1 ipv4 addresses address 200.200.1.5  config ip 200.200.1.5 prefix-length 31 
+oc-if:interfaces interface IPI-4-160-IGW  config name IPI-4-160-IGW vrfName bngUplinks type point-to-point mtu 9216 underlay-binding config fd FD-IPI-4-160-IGW 
+oc-if:interfaces interface IPI-4-160-IGW ipv4 addresses address 200.200.1.6  config ip 200.200.1.6 prefix-length 31 
+oc-if:interfaces interface IPI-LAG-158-UP2  config name IPI-LAG-158-UP2 vrfName bngUplinks type point-to-point mtu 9216 underlay-binding config fd FD-IPI-LAG-158-UP2 
+oc-if:interfaces interface IPI-LAG-158-UP2 ipv4 addresses address 120.20.0.3  config ip 120.20.0.3 prefix-length 24 
+oc-if:interfaces interface IPI-3-PE2  config name IPI-3-PE2 type point-to-point mtu 9216 underlay-binding config fd FD-IPI-3-4001-PE2 
+oc-if:interfaces interface IPI-3-PE2 ipv4 addresses address 200.200.2.2  config ip 200.200.2.2 prefix-length 31 
+oc-if:interfaces interface lb0  config name lb0 type loopback 
+oc-if:interfaces interface lb0 ipv4 addresses address 1.1.1.102  config ip 1.1.1.102 prefix-length 32 
+logical-ports logical-port 1  description 1
+logical-ports logical-port 2  description 2
+logical-ports logical-port 3  binding 3
+logical-ports logical-port 3  description 3
+logical-ports logical-port 4  binding 4
+logical-ports logical-port 4  description 4
+logical-ports logical-port 5  binding 5
+logical-ports logical-port 5  description 5
+logical-ports logical-port 6  binding 6
+logical-ports logical-port 6  description 6
+logical-ports logical-port 7  binding 7
+logical-ports logical-port 7  description 7
+logical-ports logical-port 8  binding 8
+logical-ports logical-port 8  description 8
+logical-ports logical-port 9  binding 9
+logical-ports logical-port 9  description 9
+logical-ports logical-port 10  binding 10
+logical-ports logical-port 10  description 10
+logical-ports logical-port 11  binding 11
+logical-ports logical-port 11  description 11
+logical-ports logical-port 12  binding 12
+logical-ports logical-port 12  description 12
+logical-ports logical-port 13  binding 13
+logical-ports logical-port 13  description 13
+logical-ports logical-port 14  binding 14
+logical-ports logical-port 14  description 14
+logical-ports logical-port 15  binding 15
+logical-ports logical-port 15  description 15
+logical-ports logical-port 16  binding 16
+logical-ports logical-port 16  description 16
+logical-ports logical-port 17  binding 17
+logical-ports logical-port 17  description 17
+logical-ports logical-port 18  binding 18
+logical-ports logical-port 18  description 18
+logical-ports logical-port 19  binding 19
+logical-ports logical-port 19  description 19
+logical-ports logical-port 20  binding 20
+logical-ports logical-port 20  description 20
+logical-ports logical-port 21  binding 21
+logical-ports logical-port 21  description 21
+logical-ports logical-port 22  binding 22
+logical-ports logical-port 22  description 22
+logical-ports logical-port 23  binding 23
+logical-ports logical-port 23  description 23
+logical-ports logical-port 24  binding 24
+logical-ports logical-port 24  description 24
+logical-ports logical-port 25  binding 25
+logical-ports logical-port 25  description 25
+logical-ports logical-port 26  binding 26
+logical-ports logical-port 26  description 26
+logical-ports logical-port 27  binding 27
+logical-ports logical-port 27  description 27
+logical-ports logical-port 28  binding 28
+logical-ports logical-port 28  description 28
+logical-ports logical-port 29  binding 29
+logical-ports logical-port 29  description 29
+logical-ports logical-port 30  binding 30
+logical-ports logical-port 30  description 30
+logical-ports logical-port 31  binding 31
+logical-ports logical-port 31  description 31
+logical-ports logical-port 32  binding 32
+logical-ports logical-port 32  description 32
+logical-ports logical-port 33  binding 33
+logical-ports logical-port 33  description 33
+logical-ports logical-port 34  binding 34
+logical-ports logical-port 34  description 34
+logical-ports logical-port 35  binding 35
+logical-ports logical-port 35  description 35
+logical-ports logical-port 36  binding 36
+logical-ports logical-port 36  description 36
+logical-ports logical-port 37  binding 37
+logical-ports logical-port 37  description 37
+logical-ports logical-port 38  binding 38
+logical-ports logical-port 38  description 38
+logical-ports logical-port 39  binding 39
+logical-ports logical-port 39  description 39
+logical-ports logical-port 40  binding 40
+logical-ports logical-port 40  description 40
+logical-ports  logical-port bngLAG 
+mpls interfaces interface IPI-3-PE2  label-switching true
+mpls interfaces interface IPI-37-AGG1  label-switching true
+mpls interfaces interface IPI-38-AGG1  label-switching true
+bgp instance 65001 address-family ipv4 unicast  allocate-label all true
+bgp instance 65001 address-family ipv4 labeled-unicast  segment-routing enable
+bgp instance 65001  address-family vpnv4 unicast 
+bgp instance 65001 vrf bngUplinks  route-distinguisher 0:100:1
+bgp instance 65001 vrf bngUplinks route-target 0:100:100  direction both
+bgp instance 65001 vrf bngUplinks vrf-address-family ipv4 unicast peer 120.20.0.1  remote-as 120
+bgp instance 65001 vrf bngUplinks vrf-address-family ipv4 unicast peer 120.20.0.1  activate true
+bgp instance 65001 vrf bngUplinks vrf-address-family ipv4 unicast peer 120.20.0.1  soft-reconfiguration-inbound true
+bgp instance 65001 vrf bngUplinks vrf-address-family ipv4 unicast peer 200.200.1.7  remote-as 160
+bgp instance 65001 vrf bngUplinks vrf-address-family ipv4 unicast peer 200.200.1.7  hold-time 360
+bgp instance 65001 vrf bngUplinks vrf-address-family ipv4 unicast peer 200.200.1.7  keepalive-interval 120
+bgp instance 65001 vrf bngUplinks vrf-address-family ipv4 unicast peer 200.200.1.7  activate true
+bgp instance 65001 peer 1.1.1.201  remote-as 65001
+bgp instance 65001 peer 1.1.1.201  hold-time 360
+bgp instance 65001 peer 1.1.1.201  keepalive-interval 120
+bgp instance 65001 peer 1.1.1.201 address-family ipv4 unicast  activate true
+bgp instance 65001 peer 1.1.1.201 address-family ipv4 unicast  graceful-restart-helper enable
+bgp instance 65001 peer 1.1.1.201 address-family ipv4 labeled-unicast  activate true
+bgp instance 65001 peer 1.1.1.201 address-family ipv4 labeled-unicast  soft-reconfiguration-inbound true
+bgp instance 65001 peer 1.1.1.201  update-source-interface lb0
+bgp instance 65001 peer 1.1.1.202  remote-as 65001
+bgp instance 65001 peer 1.1.1.202  hold-time 360
+bgp instance 65001 peer 1.1.1.202  keepalive-interval 120
+bgp instance 65001 peer 1.1.1.202 address-family ipv4 unicast  activate true
+bgp instance 65001 peer 1.1.1.202 address-family ipv4 labeled-unicast  soft-reconfiguration-inbound true
+bgp instance 65001 peer 1.1.1.202 address-family vpnv4 unicast  activate true
+bgp instance 65001 peer 1.1.1.202  update-source-interface lb0
+bgp instance 65001 peer 1.1.1.101  remote-as 65001
+bgp instance 65001 peer 1.1.1.101  hold-time 360
+bgp instance 65001 peer 1.1.1.101  keepalive-interval 120
+bgp instance 65001 peer 1.1.1.101 address-family ipv4 unicast  activate true
+bgp instance 65001 peer 1.1.1.101 address-family ipv4 unicast  soft-reconfiguration-inbound true
+bgp instance 65001 peer 1.1.1.101 address-family ipv4 labeled-unicast  activate true
+bgp instance 65001 peer 1.1.1.101 address-family ipv4 labeled-unicast  soft-reconfiguration-inbound true
+bgp instance 65001 peer 1.1.1.101  update-source-interface lb0
+bgp instance 65001 segment-routing  srgb lower-bound 16000 upper-bound 23999 
+ldp instance default  target-ldp peers 1.1.1.101 
+egress-qos cos-queue-map default-ctq-8q  queue-count 8
+egress-qos cos-queue-map default-ctq-8q map-entry 0  queue 0
+egress-qos cos-queue-map default-ctq-8q map-entry 1  queue 0
+egress-qos cos-queue-map default-ctq-8q map-entry 2  queue 0
+egress-qos cos-queue-map default-ctq-8q map-entry 3  queue 0
+egress-qos cos-queue-map default-ctq-8q map-entry 4  queue 0
+egress-qos cos-queue-map default-ctq-8q map-entry 5  queue 0
+egress-qos cos-queue-map default-ctq-8q map-entry 6  queue 0
+egress-qos cos-queue-map default-ctq-8q map-entry 7  queue 0
+egress-qos cos-queue-map default-ctq-8q map-entry 8  queue 1
+egress-qos cos-queue-map default-ctq-8q map-entry 9  queue 1
+egress-qos cos-queue-map default-ctq-8q map-entry 10  queue 1
+egress-qos cos-queue-map default-ctq-8q map-entry 11  queue 1
+egress-qos cos-queue-map default-ctq-8q map-entry 12  queue 1
+egress-qos cos-queue-map default-ctq-8q map-entry 13  queue 1
+egress-qos cos-queue-map default-ctq-8q map-entry 14  queue 1
+egress-qos cos-queue-map default-ctq-8q map-entry 15  queue 1
+egress-qos cos-queue-map default-ctq-8q map-entry 16  queue 2
+egress-qos cos-queue-map default-ctq-8q map-entry 17  queue 2
+egress-qos cos-queue-map default-ctq-8q map-entry 18  queue 2
+egress-qos cos-queue-map default-ctq-8q map-entry 19  queue 2
+egress-qos cos-queue-map default-ctq-8q map-entry 20  queue 2
+egress-qos cos-queue-map default-ctq-8q map-entry 21  queue 2
+egress-qos cos-queue-map default-ctq-8q map-entry 22  queue 2
+egress-qos cos-queue-map default-ctq-8q map-entry 23  queue 2
+egress-qos cos-queue-map default-ctq-8q map-entry 24  queue 3
+egress-qos cos-queue-map default-ctq-8q map-entry 25  queue 3
+egress-qos cos-queue-map default-ctq-8q map-entry 26  queue 3
+egress-qos cos-queue-map default-ctq-8q map-entry 27  queue 3
+egress-qos cos-queue-map default-ctq-8q map-entry 28  queue 3
+egress-qos cos-queue-map default-ctq-8q map-entry 29  queue 3
+egress-qos cos-queue-map default-ctq-8q map-entry 30  queue 3
+egress-qos cos-queue-map default-ctq-8q map-entry 31  queue 3
+egress-qos cos-queue-map default-ctq-8q map-entry 32  queue 4
+egress-qos cos-queue-map default-ctq-8q map-entry 33  queue 4
+egress-qos cos-queue-map default-ctq-8q map-entry 34  queue 4
+egress-qos cos-queue-map default-ctq-8q map-entry 35  queue 4
+egress-qos cos-queue-map default-ctq-8q map-entry 36  queue 4
+egress-qos cos-queue-map default-ctq-8q map-entry 37  queue 4
+egress-qos cos-queue-map default-ctq-8q map-entry 38  queue 4
+egress-qos cos-queue-map default-ctq-8q map-entry 39  queue 4
+egress-qos cos-queue-map default-ctq-8q map-entry 40  queue 5
+egress-qos cos-queue-map default-ctq-8q map-entry 41  queue 5
+egress-qos cos-queue-map default-ctq-8q map-entry 42  queue 5
+egress-qos cos-queue-map default-ctq-8q map-entry 43  queue 5
+egress-qos cos-queue-map default-ctq-8q map-entry 44  queue 5
+egress-qos cos-queue-map default-ctq-8q map-entry 45  queue 5
+egress-qos cos-queue-map default-ctq-8q map-entry 46  queue 5
+egress-qos cos-queue-map default-ctq-8q map-entry 47  queue 5
+egress-qos cos-queue-map default-ctq-8q map-entry 48  queue 6
+egress-qos cos-queue-map default-ctq-8q map-entry 49  queue 6
+egress-qos cos-queue-map default-ctq-8q map-entry 50  queue 6
+egress-qos cos-queue-map default-ctq-8q map-entry 51  queue 6
+egress-qos cos-queue-map default-ctq-8q map-entry 52  queue 6
+egress-qos cos-queue-map default-ctq-8q map-entry 53  queue 6
+egress-qos cos-queue-map default-ctq-8q map-entry 54  queue 6
+egress-qos cos-queue-map default-ctq-8q map-entry 55  queue 6
+egress-qos cos-queue-map default-ctq-8q map-entry 56  queue 7
+egress-qos cos-queue-map default-ctq-8q map-entry 57  queue 7
+egress-qos cos-queue-map default-ctq-8q map-entry 58  queue 7
+egress-qos cos-queue-map default-ctq-8q map-entry 59  queue 7
+egress-qos cos-queue-map default-ctq-8q map-entry 60  queue 7
+egress-qos cos-queue-map default-ctq-8q map-entry 61  queue 7
+egress-qos cos-queue-map default-ctq-8q map-entry 62  queue 7
+egress-qos cos-queue-map default-ctq-8q map-entry 63  queue 7
+egress-qos cos-queue-map default-ctq-4q  queue-count 4
+egress-qos cos-queue-map default-ctq-4q map-entry 0  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 1  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 2  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 3  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 4  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 5  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 6  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 7  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 8  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 9  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 10  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 11  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 12  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 13  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 14  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 15  queue 0
+egress-qos cos-queue-map default-ctq-4q map-entry 16  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 17  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 18  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 19  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 20  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 21  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 22  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 23  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 24  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 25  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 26  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 27  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 28  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 29  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 30  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 31  queue 1
+egress-qos cos-queue-map default-ctq-4q map-entry 32  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 33  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 34  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 35  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 36  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 37  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 38  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 39  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 40  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 41  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 42  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 43  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 44  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 45  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 46  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 47  queue 2
+egress-qos cos-queue-map default-ctq-4q map-entry 48  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 49  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 50  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 51  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 52  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 53  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 54  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 55  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 56  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 57  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 58  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 59  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 60  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 61  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 62  queue 3
+egress-qos cos-queue-map default-ctq-4q map-entry 63  queue 3
+ cfm-global-config admin-state disable
+nacm groups group super  user-name user
+nacm groups group super  user-name diag
+nacm groups  group admin 
+nacm groups  group limited 
+nacm rule-list  name super-acl
+nacm rule-list  group super
+nacm rule-list  rule name permit-all access-operations * action permit 
+nacm rule-list  name read-exec
+nacm rule-list  group limited
+nacm rule-list  group admin
+nacm rule-list  group super
+nacm rule-list  rule name get-permit module-name ietf-netconf rpc-name get access-operations exec action permit 
+nacm rule-list  rule name get-config-permit module-name ietf-netconf rpc-name get-config access-operations exec action permit 
+nacm rule-list  rule name get-schema-permit module-name ietf-netconf-monitoring rpc-name get-schema access-operations exec action permit 
+nacm rule-list  rule name get-bulk-permit module-name * rpc-name get-bulk access-operations exec action permit 
+nacm rule-list  name sec-exec-deny
+nacm rule-list  group *
+nacm rule-list  rule name unlock-user-account rpc-name unlock-user-account access-operations exec action deny 
+nacm rule-list  name admin-acl
+nacm rule-list  group admin
+nacm rule-list  rule name aaa-write-deny module-name * path /oc-sys:system/aaa/authentication access-operations "create update delete" action deny 
+nacm rule-list  rule name aaa-exec-deny module-name ciena-openconfig-aaa access-operations exec action deny 
+nacm rule-list  rule name nacm-all-deny module-name ietf-netconf-acm access-operations * action deny 
+nacm rule-list  rule name all-permit access-operations * action permit 
+nacm rule-list  name ntp-acl
+nacm rule-list  group super
+nacm rule-list  group admin
+nacm rule-list  rule name ntp-permit module-name ciena-ntp access-operations * action permit 
+nacm rule-list  name read-limited
+nacm rule-list  group limited
+nacm rule-list  rule name exec-deny access-operations exec action deny 
+nacm rule-list  rule name aaa-read-deny module-name openconfig-system path /oc-sys:system/aaa access-operations * action deny 
+sat emix-sequence y1564  sequence abceg
+sat emix-sequence y1564-v6  sequence vbceg
+sat emix-sequence y1564-qinq-v4  sequence wbceg
+sat emix-sequence y1564-qinq-v6  sequence xbceg
+sat emix-sequence simple  sequence aaaaaaauuuugg
+sat emix-sequence simple-v6  sequence vvvvvvvuuuugg
+sat emix-sequence simple-qinq-v4  sequence wwwwwwwuuuugg
+sat emix-sequence simple-qinq-v6  sequence xxxxxxxuuuugg
+sat emix-sequence firewall  sequence g
+sat emix-sequence tcp  sequence bbbbbbbuuuugg
+sat emix-sequence ipv6  sequence vvvvvvduuuugg
+sat emix-sequence ipv6-qinq  sequence xxxxxxduuuugg
+pfg-profiles pfg-profile default-pfg-profile  pfg-type leaf-and-root
+components component 8112  config name 8112
+components component 8112 properties  property name base-mac config name base-mac 
+components component 8112 properties  property name mac-range config name mac-range 
+components component 8112 properties  property name status-led config name status-led 
+components component 8112 properties  property name alarm-led config name alarm-led 
+components component 8112 properties  property name psa-led config name psa-led 
+components component 8112 properties  property name psb-led config name psb-led 
+components component 8112 properties  property name battery config name battery 
+components component 8112 subcomponents  subcomponent name fan-board config name fan-board 
+components component 8112 subcomponents  subcomponent name psu-board config name psu-board 
+components component 8112 subcomponents  subcomponent name cpu1-temperature config name cpu1-temperature 
+components component 8112 subcomponents  subcomponent name cpu2-temperature config name cpu2-temperature 
+components component 8112 subcomponents  subcomponent name front-temperature config name front-temperature 
+components component 8112 subcomponents  subcomponent name switch-temperature config name switch-temperature 
+components component fan-board  config name fan-board
+components component fan-board subcomponents  subcomponent name fan1 config name fan1 
+components component fan-board subcomponents  subcomponent name fan2 config name fan2 
+components component fan-board subcomponents  subcomponent name fan3 config name fan3 
+components component fan-board subcomponents  subcomponent name fan4 config name fan4 
+components component fan-board subcomponents  subcomponent name fan5 config name fan5 
+components component fan-board subcomponents  subcomponent name fan6 config name fan6 
+components component fan-board subcomponents  subcomponent name fan7 config name fan7 
+components component fan-board subcomponents  subcomponent name fan8 config name fan8 
+components component fan1  config name fan1
+components component fan1 properties  property name installed config name installed 
+components component fan1 properties  property name current-speed config name current-speed 
+components component fan1 properties  property name avg-speed config name avg-speed 
+components component fan1 properties  property name max-speed config name max-speed 
+components component fan1 properties  property name min-speed config name min-speed 
+components component fan2  config name fan2
+components component fan2 properties  property name installed config name installed 
+components component fan2 properties  property name current-speed config name current-speed 
+components component fan2 properties  property name avg-speed config name avg-speed 
+components component fan2 properties  property name max-speed config name max-speed 
+components component fan2 properties  property name min-speed config name min-speed 
+components component fan3  config name fan3
+components component fan3 properties  property name installed config name installed 
+components component fan3 properties  property name current-speed config name current-speed 
+components component fan3 properties  property name avg-speed config name avg-speed 
+components component fan3 properties  property name max-speed config name max-speed 
+components component fan3 properties  property name min-speed config name min-speed 
+components component fan4  config name fan4
+components component fan4 properties  property name installed config name installed 
+components component fan4 properties  property name current-speed config name current-speed 
+components component fan4 properties  property name avg-speed config name avg-speed 
+components component fan4 properties  property name max-speed config name max-speed 
+components component fan4 properties  property name min-speed config name min-speed 
+components component fan5  config name fan5
+components component fan5 properties  property name installed config name installed 
+components component fan5 properties  property name current-speed config name current-speed 
+components component fan5 properties  property name avg-speed config name avg-speed 
+components component fan5 properties  property name max-speed config name max-speed 
+components component fan5 properties  property name min-speed config name min-speed 
+components component fan6  config name fan6
+components component fan6 properties  property name installed config name installed 
+components component fan6 properties  property name current-speed config name current-speed 
+components component fan6 properties  property name avg-speed config name avg-speed 
+components component fan6 properties  property name max-speed config name max-speed 
+components component fan6 properties  property name min-speed config name min-speed 
+components component fan7  config name fan7
+components component fan7 properties  property name installed config name installed 
+components component fan7 properties  property name current-speed config name current-speed 
+components component fan7 properties  property name avg-speed config name avg-speed 
+components component fan7 properties  property name max-speed config name max-speed 
+components component fan7 properties  property name min-speed config name min-speed 
+components component fan8  config name fan8
+components component fan8 properties  property name installed config name installed 
+components component fan8 properties  property name current-speed config name current-speed 
+components component fan8 properties  property name avg-speed config name avg-speed 
+components component fan8 properties  property name max-speed config name max-speed 
+components component fan8 properties  property name min-speed config name min-speed 
+components component psu-board  config name psu-board
+components component psu-board properties  property name status config name status 
+components component psu-board subcomponents  subcomponent name psa config name psa 
+components component psu-board subcomponents  subcomponent name psb config name psb 
+components component psa  config name psa
+components component psa properties  property name psu-state config name psu-state 
+components component psa properties  property name psu-type config name psu-type 
+components component psb  config name psb
+components component psb properties  property name psu-state config name psu-state 
+components component psb properties  property name psu-type config name psu-type 
+components component cpu1-temperature  config name cpu1-temperature
+components component cpu2-temperature  config name cpu2-temperature
+components component front-temperature  config name front-temperature
+components component switch-temperature  config name switch-temperature
+ default-md-levels md-level 0 mhf-creation none default-id-permission none 
+ mac-management mac-aging enabled mac-aging-timeout 300 
+ptps ptp 1  state admin-state enabled
+ptps ptp 1  properties parent-id 1 transmitter frequency  
+ptps ptp 2  state admin-state enabled
+ptps ptp 2  properties parent-id 2 transmitter frequency  
+ptps ptp 3  state admin-state enabled
+ptps ptp 3  properties parent-id 3 transmitter frequency  
+ptps ptp 4  state admin-state enabled
+ptps ptp 4  properties parent-id 4 transmitter frequency  
+ptps ptp 5  state admin-state enabled
+ptps ptp 5  properties parent-id 5 transmitter frequency  
+ptps ptp 6  state admin-state enabled
+ptps ptp 6  properties parent-id 6 transmitter frequency  
+ptps ptp 7  state admin-state enabled
+ptps ptp 7  properties parent-id 7 transmitter frequency  
+ptps ptp 8  state admin-state enabled
+ptps ptp 8  properties parent-id 8 transmitter frequency  
+ptps ptp 9  state admin-state enabled
+ptps ptp 9  properties parent-id 9 transmitter frequency  
+ptps ptp 10  state admin-state enabled
+ptps ptp 10  properties parent-id 10 transmitter frequency  
+ptps ptp 11  state admin-state enabled
+ptps ptp 11  properties parent-id 11 transmitter frequency  
+ptps ptp 12  state admin-state enabled
+ptps ptp 12  properties parent-id 12 transmitter frequency  
+ptps ptp 13  state admin-state enabled
+ptps ptp 13  properties parent-id 13 transmitter frequency  
+ptps ptp 14  state admin-state enabled
+ptps ptp 14  properties parent-id 14 transmitter frequency  
+ptps ptp 15  state admin-state enabled
+ptps ptp 15  properties parent-id 15 transmitter frequency  
+ptps ptp 16  state admin-state enabled
+ptps ptp 16  properties parent-id 16 transmitter frequency  
+ptps ptp 17  state admin-state enabled
+ptps ptp 17  properties parent-id 17 transmitter frequency  
+ptps ptp 18  state admin-state enabled
+ptps ptp 18  properties parent-id 18 transmitter frequency  
+ptps ptp 19  state admin-state enabled
+ptps ptp 19  properties parent-id 19 transmitter frequency  
+ptps ptp 20  state admin-state enabled
+ptps ptp 20  properties parent-id 20 transmitter frequency  
+ptps ptp 21  state admin-state enabled
+ptps ptp 21  properties parent-id 21 transmitter frequency  
+ptps ptp 22  state admin-state enabled
+ptps ptp 22  properties parent-id 22 transmitter frequency  
+ptps ptp 23  state admin-state enabled
+ptps ptp 23  properties parent-id 23 transmitter frequency  
+ptps ptp 24  state admin-state enabled
+ptps ptp 24  properties parent-id 24 transmitter frequency  
+ptps ptp 25  state admin-state enabled
+ptps ptp 25  properties parent-id 25 transmitter frequency  
+ptps ptp 26  state admin-state enabled
+ptps ptp 26  properties parent-id 26 transmitter frequency  
+ptps ptp 27  state admin-state enabled
+ptps ptp 27  properties parent-id 27 transmitter frequency  
+ptps ptp 28  state admin-state enabled
+ptps ptp 28  properties parent-id 28 transmitter frequency  
+ptps ptp 29  state admin-state enabled
+ptps ptp 29  properties parent-id 29 transmitter frequency  
+ptps ptp 30  state admin-state enabled
+ptps ptp 30  properties parent-id 30 transmitter frequency  
+ptps ptp 31  state admin-state enabled
+ptps ptp 31  properties parent-id 31 transmitter frequency  
+ptps ptp 32  state admin-state enabled
+ptps ptp 32  properties parent-id 32 transmitter frequency  
+ptps ptp 33  state admin-state enabled
+ptps ptp 33  properties parent-id 33 transmitter frequency  
+ptps ptp 34  state admin-state enabled
+ptps ptp 34  properties parent-id 34 transmitter frequency  
+ptps ptp 35  state admin-state enabled
+ptps ptp 35  properties parent-id 35 transmitter frequency  
+ptps ptp 36  state admin-state enabled
+ptps ptp 36  properties parent-id 36 transmitter frequency  
+ptps ptp 37  state admin-state enabled
+ptps ptp 37  properties parent-id 37 transmitter frequency  
+ptps ptp 38  state admin-state enabled
+ptps ptp 38  properties parent-id 38 transmitter frequency  
+ptps ptp 39  state admin-state enabled
+ptps ptp 39  properties parent-id 39 transmitter frequency  
+ptps ptp 40  state admin-state enabled
+ptps ptp 40  properties parent-id 40 transmitter frequency  
+rib vrf default ipv4 10.0.0.0/8  next-hop 10.92.44.1 
+subsystems subsystem virtual-forwarding-plane cpu-resource  socket socket-id 0 cpu num-of-cores 1 
+subsystems subsystem virtual-forwarding-plane  cpu-profile profile default-profile
+twamp server 
+twamp session-reflector 
+ vrf vrfName default
+ vrf vrfName bngUplinks
+xcvrs xcvr 1  state admin-state enabled
+xcvrs xcvr 1  properties mode auto
+xcvrs xcvr 2  state admin-state enabled
+xcvrs xcvr 2  properties mode auto
+xcvrs xcvr 3  state admin-state enabled
+xcvrs xcvr 3  properties mode auto
+xcvrs xcvr 4  state admin-state enabled
+xcvrs xcvr 4  properties mode auto
+xcvrs xcvr 5  state admin-state enabled
+xcvrs xcvr 5  properties mode auto
+xcvrs xcvr 6  state admin-state enabled
+xcvrs xcvr 6  properties mode auto
+xcvrs xcvr 7  state admin-state enabled
+xcvrs xcvr 7  properties mode auto
+xcvrs xcvr 8  state admin-state enabled
+xcvrs xcvr 8  properties mode auto
+xcvrs xcvr 9  state admin-state enabled
+xcvrs xcvr 9  properties mode auto
+xcvrs xcvr 10  state admin-state enabled
+xcvrs xcvr 10  properties mode auto
+xcvrs xcvr 11  state admin-state enabled
+xcvrs xcvr 11  properties mode auto
+xcvrs xcvr 12  state admin-state enabled
+xcvrs xcvr 12  properties mode auto
+xcvrs xcvr 13  state admin-state enabled
+xcvrs xcvr 13  properties mode auto
+xcvrs xcvr 14  state admin-state enabled
+xcvrs xcvr 14  properties mode auto
+xcvrs xcvr 15  state admin-state enabled
+xcvrs xcvr 15  properties mode auto
+xcvrs xcvr 16  state admin-state enabled
+xcvrs xcvr 16  properties mode auto
+xcvrs xcvr 17  state admin-state enabled
+xcvrs xcvr 17  properties mode auto
+xcvrs xcvr 18  state admin-state enabled
+xcvrs xcvr 18  properties mode auto
+xcvrs xcvr 19  state admin-state enabled
+xcvrs xcvr 19  properties mode auto
+xcvrs xcvr 20  state admin-state enabled
+xcvrs xcvr 20  properties mode auto
+xcvrs xcvr 21  state admin-state enabled
+xcvrs xcvr 21  properties mode auto
+xcvrs xcvr 22  state admin-state enabled
+xcvrs xcvr 22  properties mode auto
+xcvrs xcvr 23  state admin-state enabled
+xcvrs xcvr 23  properties mode auto
+xcvrs xcvr 24  state admin-state enabled
+xcvrs xcvr 24  properties mode auto
+xcvrs xcvr 25  state admin-state enabled
+xcvrs xcvr 25  properties mode auto
+xcvrs xcvr 26  state admin-state enabled
+xcvrs xcvr 26  properties mode auto
+xcvrs xcvr 27  state admin-state enabled
+xcvrs xcvr 27  properties mode auto
+xcvrs xcvr 28  state admin-state enabled
+xcvrs xcvr 28  properties mode auto
+xcvrs xcvr 29  state admin-state enabled
+xcvrs xcvr 29  properties mode auto
+xcvrs xcvr 30  state admin-state enabled
+xcvrs xcvr 30  properties mode auto
+xcvrs xcvr 31  state admin-state enabled
+xcvrs xcvr 31  properties mode auto
+xcvrs xcvr 32  state admin-state enabled
+xcvrs xcvr 32  properties mode auto
+xcvrs xcvr 33  state admin-state enabled
+xcvrs xcvr 33  properties mode auto
+xcvrs xcvr 34  state admin-state enabled
+xcvrs xcvr 34  properties mode auto
+xcvrs xcvr 35  state admin-state enabled
+xcvrs xcvr 35  properties mode auto
+xcvrs xcvr 36  state admin-state enabled
+xcvrs xcvr 36  properties mode auto
+xcvrs xcvr 37  state admin-state enabled
+xcvrs xcvr 37  properties mode auto
+xcvrs xcvr 38  state admin-state enabled
+xcvrs xcvr 38  properties mode auto
+xcvrs xcvr 39  state admin-state enabled
+xcvrs xcvr 39  properties mode auto
+xcvrs xcvr 40  state admin-state enabled
+xcvrs xcvr 40  properties mode auto
+bfd ip-sh sessions  session interface IPI-3-PE2 dest-addr 200.200.2.3 source-addr 200.200.2.2 desired-min-tx-interval 3300 required-min-rx-interval 3300 accelerate true 
+ hello-params profile-name tls-profile cipher-suites cipher-suite tlscmn:ecdhe-rsa-with-aes-128-cbc-sha elliptic-curves elliptic-curve ciena-tls-types:secp256r1 session-resumption-timeout 3600 ocsp-state disabled 
+isis instance  tag 1
+isis instance  net 49.0001.0010.0100.1102.00
+isis instance  level-type level-2
+isis instance proto-ipv4 redistribute 
+isis instance fast-reroute level  level-type level-2
+isis instance fast-reroute level  lfa per-prefix-enable true ti-lfa per-prefix-enable true 
+isis instance interfaces  interface name IPI-3-PE2 interface-type point-to-point level-type level-2 hello-padding false level-2 wide-metric 300 bfd enable true 
+isis instance interfaces  interface name IPI-37-AGG1 interface-type point-to-point level-type level-2 hello-padding false level-2 wide-metric 300 bfd enable true 
+isis instance interfaces  interface name IPI-38-AGG1 interface-type point-to-point level-type level-2 hello-padding false level-2 wide-metric 300 bfd enable true 
+isis instance interfaces  interface name lb0 interface-type point-to-point level-type level-2 
+isis instance  mpls-te router-id 1.1.1.102 level-type level-2 
+isis instance  cspf-flag true
+isis instance  segment-routing enabled true
+l2vpn-services  l2vpn name L2VPN-R1-UPLINK forwarding-domain FD-R1-UPLINK pseudowire PW-R1-UP-102-101 
+l2vpn-services  l2vpn name L2VPN-VRRP forwarding-domain FD-BENU-VRRP pseudowire PW-VRRP-102-101 
+management-plane server-applications  application application web-gui enable true 
+pkix peer-auth-profiles  peer-auth-profile peer-auth-profile-name peer-auth-profile check-cert-expiry true 
+ pm global-config admin-state enabled
+pseudowires pseudowire  name PW-R1-UP-102-101
+pseudowires pseudowire  mtu 9150
+pseudowires pseudowire  configured-pw peer-ip 1.1.1.101 pw-id 37500 
+pseudowires pseudowire  stats-collection on
+pseudowires pseudowire  name PW-VRRP-102-101
+pseudowires pseudowire  mtu 9150
+pseudowires pseudowire  configured-pw peer-ip 1.1.1.101 pw-id 37501 
+pseudowires pseudowire  stats-collection on
+telemetry-system server  config enable true tls-service-profile test 
+ tls-service-profiles tls-service-profile-name test tls-profile-name tls-profile tls-peer-auth-profile-name peer-auth-profile tls-certificate-name testCert 
+transport-selection-templates transport-selection-template  name BNG-SR
+transport-selection-templates transport-selection-template  type global
+transport-selection-templates transport-selection-template  transport-type transport-name sr-be priority 10 

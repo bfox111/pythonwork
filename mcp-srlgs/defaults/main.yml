@@ -1,0 +1,14 @@
+---
+# defaults file for blueplanet-integration-tests
+server: https://10.135.6.91
+mcp_username: admin
+mcp_password: adminpw
+mcp_token: none
+mcp_tenant: master
+
+# Sets defaults
+bp_keyed_resources: {}
+bp_keyed_resourceProviders: {}
+bp_keyed_products: {}
+bp_keyed_domains: {}
+bp_keyed_products_by_domain: {}

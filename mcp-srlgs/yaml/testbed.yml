@@ -1,0 +1,27 @@
+devices:
+  5170:
+    connections:
+      cli:
+        ip: 10.135.6.50
+        protocol: ssh
+    credentials:
+      default:
+        password: '%ENC{w5PDosOGw6LDlMKQwpbCmA==}'
+        username: diag
+      enable:
+        password: '%ASK{}'
+    os: saos10x
+    type: saos10x
+  3926-2:
+    connections:
+      cli:
+        ip: 10.135.6.37
+        protocol: ssh
+    credentials:
+      default:
+        password: '%ENC{w6fDsMOR}'
+        username: su
+      enable:
+        password: '%ASK{}'
+    os: saos6x
+    type: saos6x

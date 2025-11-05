@@ -1,0 +1,47 @@
+---
+
+# This playbook creates the manual external conduit SRLG pool.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+  - include_tasks: task_get_token.yml
+
+  - name: 'create conduit SRLG external pool'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/srlgFormatMappings'
+      method: POST
+      body:
+        {
+          "data": [
+            {
+              "type": "riskType",
+              "attributes": {
+                "name": "ExternalConduit",
+                "value": "0",
+                "reservedForExtPool": true
+              }
+            }
+          ]
+        }
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code: 202
+    register: result
+
+  - name: get job_id
+    set_fact:
+      cacheable: false
+      job_id: "{{ result.json['id'] }}"
+
+  - debug:
+      var: job_id
+      verbosity: 3
+
+  - import_tasks: task_await_job_completion.yml

@@ -1,0 +1,29 @@
+# This task applies a region to a node.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+  - name: '*** Apply region to node ***'
+    uri:
+      url: '{{ server }}/nsi/api/networkConstructs/{{ item }}'
+      method: PATCH
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      body:
+        {
+            "operations": [
+                {
+                    "op": "replace",
+                    "attributes": {
+                        "tags": [
+                            "{{ region }}"
+                        ]
+                    }
+                }
+            ]
+        }        
+      body_format: json
+      status_code: 202, 200
+    register: result
+    changed_when: result.status == 202 or result.status == 200

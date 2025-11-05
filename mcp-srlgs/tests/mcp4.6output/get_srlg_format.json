@@ -1,0 +1,251 @@
+{
+    "data": {
+        "id": "SrlgFormat",
+        "type": "srlgFormat",
+        "attributes": {
+            "isEnabled": true,
+            "type": "structured",
+            "isAutoAssignmentOn": true,
+            "isPropagationOn": true,
+            "length": 32,
+            "displayFormat": "decimal",
+            "structure": [
+                {
+                    "name": "subNetwork",
+                    "displayName": "Region",
+                    "startPos": 4,
+                    "length": 5,
+                    "displayFormat": "enum",
+                    "isPoolIdentifier": true
+                },
+                {
+                    "name": "riskType",
+                    "displayName": "riskType",
+                    "startPos": 9,
+                    "length": 4,
+                    "displayFormat": "enum",
+                    "isPoolIdentifier": true
+                },
+                {
+                    "name": "riskValue",
+                    "displayName": "riskValue",
+                    "startPos": 13,
+                    "length": 20,
+                    "displayFormat": "decimal"
+                }
+            ]
+        },
+        "relationships": {
+            "srlgFormatMappings": {
+                "data": [
+                    {
+                        "type": "riskType",
+                        "id": "riskType::Photonic_Node"
+                    },
+                    {
+                        "type": "subNetwork",
+                        "id": "subNetwork::NorthEastRegion"
+                    },
+                    {
+                        "type": "riskType",
+                        "id": "riskType::ExternalConduit"
+                    },
+                    {
+                        "type": "riskType",
+                        "id": "riskType::ROADM_Degree"
+                    },
+                    {
+                        "type": "subNetwork",
+                        "id": "subNetwork::SouthWestRegion"
+                    },
+                    {
+                        "type": "subNetwork",
+                        "id": "subNetwork::NorthWestRegion"
+                    },
+                    {
+                        "type": "subNetwork",
+                        "id": "subNetwork::SouthEastRegion"
+                    },
+                    {
+                        "type": "riskType",
+                        "id": "riskType::Add_Drop_Bank"
+                    },
+                    {
+                        "type": "riskType",
+                        "id": "riskType::Line_Module"
+                    }
+                ]
+            },
+            "assignableEntityConfiguration": {
+                "data": [
+                    {
+                        "type": "assignableEntityConfiguration",
+                        "id": "assignableEntityConfiguration::fres"
+                    },
+                    {
+                        "type": "assignableEntityConfiguration",
+                        "id": "assignableEntityConfiguration::networkConstructs"
+                    },
+                    {
+                        "type": "assignableEntityConfiguration",
+                        "id": "assignableEntityConfiguration::equipments"
+                    }
+                ]
+            }
+        }
+    },
+    "included": [
+        {
+            "id": "riskType::Photonic_Node",
+            "type": "riskType",
+            "attributes": {
+                "name": "Photonic Node",
+                "value": "1"
+            }
+        },
+        {
+            "id": "subNetwork::NorthEastRegion",
+            "type": "subNetwork",
+            "attributes": {
+                "name": "NorthEastRegion",
+                "value": "1"
+            }
+        },
+        {
+            "id": "riskType::ExternalConduit",
+            "type": "riskType",
+            "attributes": {
+                "name": "ExternalConduit",
+                "value": "0",
+                "reservedForExtPool": true
+            }
+        },
+        {
+            "id": "riskType::ROADM_Degree",
+            "type": "riskType",
+            "attributes": {
+                "name": "ROADM Degree",
+                "value": "2"
+            }
+        },
+        {
+            "id": "subNetwork::SouthWestRegion",
+            "type": "subNetwork",
+            "attributes": {
+                "name": "SouthWestRegion",
+                "value": "4"
+            }
+        },
+        {
+            "id": "subNetwork::NorthWestRegion",
+            "type": "subNetwork",
+            "attributes": {
+                "name": "NorthWestRegion",
+                "value": "3"
+            }
+        },
+        {
+            "id": "subNetwork::SouthEastRegion",
+            "type": "subNetwork",
+            "attributes": {
+                "name": "SouthEastRegion",
+                "value": "2"
+            }
+        },
+        {
+            "id": "riskType::Add_Drop_Bank",
+            "type": "riskType",
+            "attributes": {
+                "name": "Add/Drop Bank",
+                "value": "3"
+            }
+        },
+        {
+            "id": "riskType::Line_Module",
+            "type": "riskType",
+            "attributes": {
+                "name": "Line Module",
+                "value": "6"
+            }
+        },
+        {
+            "id": "assignableEntityConfiguration::fres",
+            "type": "assignableEntityConfiguration",
+            "attributes": {
+                "entityType": "fres",
+                "filters": []
+            }
+        },
+        {
+            "id": "assignableEntityConfiguration::networkConstructs",
+            "type": "assignableEntityConfiguration",
+            "attributes": {
+                "entityType": "networkConstructs",
+                "filters": [
+                    {
+                        "riskType": "Photonic Node",
+                        "criteria": [
+                            {
+                                "name": "namedQuery",
+                                "values": [
+                                    "OADMCapabilityNodes"
+                                ]
+                            },
+                            {
+                                "name": "networkConstructType",
+                                "values": [
+                                    "networkElement"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "assignableEntityConfiguration::equipments",
+            "type": "assignableEntityConfiguration",
+            "attributes": {
+                "entityType": "equipments",
+                "filters": [
+                    {
+                        "riskType": "ROADM Degree",
+                        "criteria": [
+                            {
+                                "name": "provisionedSpec.partNumber",
+                                "values": [
+                                    "NTK722AA"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "riskType": "Add/Drop Bank",
+                        "criteria": [
+                            {
+                                "name": "provisionedSpec.partNumber",
+                                "values": [
+                                    "NTK723AA",
+                                    "NTK720CA"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "riskType": "Line Module",
+                        "criteria": [
+                            {
+                                "name": "provisionedSpec.partNumber",
+                                "values": [
+                                    "NTK762EA",
+                                    "NTK762MA",
+                                    "NTK614AA"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

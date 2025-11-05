@@ -1,0 +1,151 @@
+{
+    "oc-if:interfaces" : { "interface" : ["name"],
+			   "subinterface": ["index"],
+			   "address": ["ip"]
+			 },
+    "ldp" :              { "interface" : ["name"],
+			   "interface-state" : ["name"],
+			   "peer": ["lsr-id"],
+			   "instance": ["tag"],
+			   "next-hop": ["address"],
+			   "peers": ["address"],
+			   "entity": ["index"],
+			   "ldp-session": ["peer-address"],
+			   "remote-address": ["peer-address"],
+			   "ipv4-prefix-fec-table": ["ipv4-address"],
+			   "adjacency": ["prefix"],
+			   "upstream": ["prefix"],
+			   "downstream": ["index", "prefix"],
+			   "ldp-route-target": ["next-hop-address"]
+			 },
+    "dhcpv6-client" :    { "client" : ["interface-name"]
+			 },
+    "dhcp-client"   :    { "client" : ["interface-name"]
+			 },
+    "system" :           { "user" : ["username"]
+			 },
+    "subsystems" :       { "subsystem" : ["name"]
+			 },
+    "nacm" :             { "group" : ["name"]
+			 },
+    "xcvrs" :            { "xcvr" : ["xcvr-id"]
+			 },
+    "sat" :              { "emix-sequence" : ["name"]
+			 },
+    "pfg-profiles" :     { "pfg-profile" : ["name"]
+			 },
+    "components" :       { "component" : ["name"]
+			 },
+	"maintenance-domain" :     { "maintenance-domain" : ["id"],
+								 "maintenance-association" : ["id"],
+								 "maintenance-association-end-point" : ["mep-identifier"],
+								 "component-list" : ["component-id"]
+			 },
+    "ptps" :             { "ptp" : ["ptp-id"]
+			 },
+    "rib" :              { "vrf" : ["name"],
+			   "ipv4" : ["destination-prefix"],
+			   "next-hop" : ["address"]
+			 },
+    "interface-qos-binding" :           { "interface-qos-binding" : ["name"]
+			 },
+    "cos-to-frame-maps" :
+                         { "cos-to-frame-map" : ["name"],
+			   "map-entry": ["cos", "color"]
+			 },
+    "frame-to-cos-maps" :
+                         { "frame-to-cos-map" : ["name"],
+			   "map-entry": ["name"]
+			 },
+    "routing-policy" :
+                         { "prefix-list" : ["name"],
+			   "sequence": ["number"],
+			   "community-list" : ["name"],
+			   "community" : ["name", "append"],
+			   "ext-community" : ["name"],
+			   "ext-community-rt" : ["append"],
+			   "standard" : ["value", "action"],
+			   "well-known" : ["value", "action"],
+			   "regex" : ["value", "action"],
+			   "site-of-origin" : ["value", "action"],
+			   "member" : ["value", "action"],
+			   "aggregator" : ["as", "ip-address"],
+			   "route-target" : ["value", "action"],
+			   "ext-community-list" : ["name"],
+			   "as-path-list" : ["name"],
+			   "statement" : ["sequence"],
+			   "policy": ["name"]
+			 },
+    "fds" :              { "vlan-stack" : ["tag"],
+			   "fd": ["name"]
+			 },
+    "fps" :              { "vlan-stack" : ["tag"],
+			   "fp": ["name"],
+			   "normalized-vid": ["tag"],
+			   "egress-l2-transform": ["egress-name"],
+			   "ingress-l2-transform": ["ingress-name"]
+			 },
+    "classifiers" :      { "vtags" : ["tag"],
+			   "classifier": ["name"],
+			   "filter-entry": ["filter-parameter"],
+			   "mpls-labels": ["label"]
+			 },
+    "logical-ports" :    {
+			   "logical-port": ["name"]
+			 },
+    "mpls" :             {
+                           "label-block": ["index"],
+                           "protocol": ["name"],
+			   "interface": ["name"]
+			 },
+    "license-management-config" :
+                         { "license-server-config" : ["hostname"],
+			   "license-server-state" : ["hostname"],
+			   "license-feature": ["feature-name"]
+			 },
+    "egress-qos" :      { "cos-queue-map" : ["name"],
+			   "map-entry": ["cos"],
+			   "queue-group-profile": ["name"],
+			   "queue": ["queue-number"],
+			   "scheduler-profile": ["name"],
+			   "tap-point": ["number"],
+			   "queue-group": ["name"],
+			   "scheduler": ["name"],
+			   "queue-group-indirection": ["name"],
+			   "cos-to-queue-map-association": ["name"],
+			   "congestion-avoidance-profile": ["name"],
+			   "curve": ["curve-number"]
+			 },
+    "snmp" :             { "group" : ["name"],
+			   "view" : ["name"],
+			   "target" : ["name"],
+			   "proxy" : ["name"],
+			   "user" : ["name"],
+			   "remote" : ["engine-id"],
+			   "listen" : ["name"],
+			   "target-params" : ["name"],
+			   "notify" : ["key", "name"],
+			   "member" : ["security-name"],
+			   "access" : ["context", "security-model", "security-level"],
+			   "community" : ["index"]
+			 },
+    "bgp" :              { "instance" : ["as"],
+			   "address-family" : ["afi", "safi", "adjacency-table"],
+			   "peer" : ["address", "adjacency-table"],
+			   "peer-group" : ["name"],
+			   "vrf" : ["name"],
+			   "route-target" : ["id"],
+			   "vrf-address-family" : ["afi", "safi"],
+			   "aggregate-address" : ["address"],
+			   "peer-adjacency-out" : ["address"],
+			   "peer-adjacency-in" : ["address"],
+			   "redistribute" : ["protocol"],
+			   "network" : ["address", "rd"],
+			   "next-hop" : ["address"],
+			   "policy" : ["name", "direction"],
+			   "prefix" : ["entry-seq"],
+			   "route-target" : ["id"],
+			   "redistribute" : ["protocol"],
+			   "prefix-list" : ["name", "direction"]
+			 }
+}

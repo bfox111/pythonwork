@@ -1,0 +1,41 @@
+---
+# This is a play for my network.  I have 2 fiber pairs that should share a conduit SRLG.
+#
+# First, I will retrieve a new SRLG using get_conduit_srlg.yml
+# I will label the SRLG at "RTE9" identifying their shared risk.
+#
+# Then I will apply the SRLG to the 2 fiber pairs, identifying them by TID/RLA-TID/RLA
+#  
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+    - debug:
+        msg: 'Get new SRLG'
+    - import_tasks: task_get_token.yml
+    - import_tasks: task_get_new_srlg.yml
+      vars:
+        label: "RTE9"
+        region: "NorthEastRegion"
+
+- name: 'Setup Boston-Waltham fiber SRLG'
+  import_playbook: apply_srlg_to_fiber.yml
+  vars:
+    nodeA: "65T-Boston"
+    rlaA:  "1-2"
+    nodeZ: "65T-Waltham"
+    rlaZ:  "1-1"
+    srlg:  "{{ srlg }}"
+
+- name: 'Setup Boston-Weston fiber SRLG'
+  import_playbook: apply_srlg_to_fiber.yml
+  vars:
+    nodeA: "65T-Boston"
+    rlaA:  "1-12"
+    nodeZ: "65T-Weston"
+    rlaZ:  "1-2"
+    srlg:  "{{ srlg }}"
+

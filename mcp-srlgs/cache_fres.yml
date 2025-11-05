@@ -1,0 +1,20 @@
+---
+# This playbook gets the FREs and writes the data to data/fre_info_by_id.json and 
+# data/fre_info_by_name.json.  This is used for SRLG info.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    next_link: "{{ server }}/nsi/api/networkConstructs"
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: Get All IP Interface FRE IDs
+    block:
+    - name: Set nodeId fact
+      set_fact:
+        cacheable: false
+        tmp: "{{ result.json.token | get_all_fres(server) }}"

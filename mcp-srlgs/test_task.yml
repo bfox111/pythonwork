@@ -1,0 +1,24 @@
+---
+# This playbook is used to test task files.
+# Define whatever variables are necessary and call the task.
+# This is just for testing while writing code.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    fiber: -4429078174125413972
+    label: "Barbara"
+    region: "NorthEastRegion"
+    nodeA: "65T-Cambridge"
+    rlaA: "1-2"
+    nodeZ: "65T-Waltham"
+    rlaZ: "1-2"
+    srlg: 16777217    # if SRLG is passed in, use it.  Otherwise, get an SRLG.
+    overwrite: 0
+
+  tasks:
+  - import_tasks: task_get_token.yml
+  - import_tasks: task_get_fibers_with_srlg.yml

@@ -1,0 +1,2505 @@
+src/bbl.c:    { "session-count",          required_argument,  NULL, 'c' },
+src/bbl.c:                    if(session->session_state != BBL_IDLE) rate--;
+src/bbl.c:                    if(session->cfm_cc) {
+src/bbl.c:                    switch(session->access_type) {
+src/bbl.c:                            session->session_state = BBL_PPPOE_INIT;
+src/bbl.c:                            session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl.c:                            session->session_state = BBL_IPOE_SETUP;
+src/bbl.c:                            session->send_requests = 0;
+src/bbl.c:                            if(session->access_config->ipv4_enable) {
+src/bbl.c:                                if(session->dhcp_state > BBL_DHCP_DISABLED) {
+src/bbl.c:                                } else if(session->ip_address && session->peer_ip_address) {
+src/bbl.c:                                    session->send_requests |= BBL_SEND_ARP_REQUEST;
+src/bbl.c:                            if(session->access_config->ipv6_enable) {
+src/bbl.c:                                if(session->dhcpv6_state > BBL_DHCP_DISABLED) {
+src/bbl.c:                                    session->send_requests |= BBL_SEND_ICMPV6_RS;
+src/bbl_a10nsp.c:    if(session->a10nsp_session) {
+src/bbl_a10nsp.c:        if(session->a10nsp_session->pppoe_aci) {
+src/bbl_a10nsp.c:            free(session->a10nsp_session->pppoe_aci);
+src/bbl_a10nsp.c:        if(session->a10nsp_session->pppoe_ari) {
+src/bbl_a10nsp.c:            free(session->a10nsp_session->pppoe_ari);
+src/bbl_a10nsp.c:        if(session->a10nsp_session->dhcp_aci) {
+src/bbl_a10nsp.c:            free(session->a10nsp_session->dhcp_aci);
+src/bbl_a10nsp.c:        if(session->a10nsp_session->dhcp_ari) {
+src/bbl_a10nsp.c:            free(session->a10nsp_session->dhcp_ari);
+src/bbl_a10nsp.c:        if(session->a10nsp_session->dhcpv6_aci) {
+src/bbl_a10nsp.c:            free(session->a10nsp_session->dhcpv6_aci);
+src/bbl_a10nsp.c:        if(session->a10nsp_session->dhcpv6_ari) {
+src/bbl_a10nsp.c:            free(session->a10nsp_session->dhcpv6_ari);
+src/bbl_a10nsp.c:        free(session->a10nsp_session);
+src/bbl_a10nsp.c:        session->a10nsp_session = NULL;
+src/bbl_a10nsp.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_a10nsp.c:                    if(a10nsp_session->pppoe_aci) {
+src/bbl_a10nsp.c:                        free(a10nsp_session->pppoe_aci);
+src/bbl_a10nsp.c:                    a10nsp_session->pppoe_aci = strdup(pppoed->access_line->aci);
+src/bbl_a10nsp.c:                    if(a10nsp_session->pppoe_ari) {
+src/bbl_a10nsp.c:                        free(a10nsp_session->pppoe_ari);
+src/bbl_a10nsp.c:                    a10nsp_session->pppoe_ari = strdup(pppoed->access_line->ari);
+src/bbl_a10nsp.c:            pppoed->session_id = (uint16_t)session->session_id;
+src/bbl_a10nsp.c:        a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_a10nsp.c:        a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_a10nsp.c:            if(ipcp->address == a10nsp_session->ipv4_address) {
+src/bbl_a10nsp.c:                ipcp->address = a10nsp_session->ipv4_address;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:                a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:            session->a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_a10nsp.c:                    if(a10nsp_session->dhcp_aci) {
+src/bbl_a10nsp.c:                        free(a10nsp_session->dhcp_aci);
+src/bbl_a10nsp.c:                    a10nsp_session->dhcp_aci = strdup(dhcp->access_line->aci);
+src/bbl_a10nsp.c:                    if(a10nsp_session->dhcp_ari) {
+src/bbl_a10nsp.c:                        free(a10nsp_session->dhcp_ari);
+src/bbl_a10nsp.c:                    a10nsp_session->dhcp_ari = strdup(dhcp->access_line->ari);
+src/bbl_a10nsp.c:    dhcp->header->yiaddr = a10nsp_session->ipv4_address;
+src/bbl_a10nsp.c:    dhcp->address = a10nsp_session->ipv4_address;
+src/bbl_a10nsp.c:        a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_a10nsp.c:            if(a10nsp_session->dhcpv6_aci) {
+src/bbl_a10nsp.c:                free(a10nsp_session->dhcpv6_aci);
+src/bbl_a10nsp.c:            a10nsp_session->dhcp_aci = strdup(dhcpv6_outer->access_line->aci);
+src/bbl_a10nsp.c:            if(a10nsp_session->dhcpv6_ari) {
+src/bbl_a10nsp.c:                free(a10nsp_session->dhcpv6_ari);
+src/bbl_a10nsp.c:            a10nsp_session->dhcpv6_ari = strdup(dhcpv6_outer->access_line->ari);
+src/bbl_a10nsp.c:        a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_a10nsp.c:        a10nsp_session->stats.packets_tx++;
+src/bbl_a10nsp.c:    if(!session->a10nsp_session) {
+src/bbl_a10nsp.c:            session->session_id, interface->name, eth->vlan_outer);
+src/bbl_a10nsp.c:        session->a10nsp_session = calloc(1, sizeof(bbl_a10nsp_session_s));
+src/bbl_a10nsp.c:        session->a10nsp_session->session = session;
+src/bbl_a10nsp.c:        session->a10nsp_session->ipv4_address = bbl_a10nsp_ipv4_address();
+src/bbl_a10nsp.c:        session->a10nsp_session->a10nsp_interface = interface;
+src/bbl_a10nsp.c:        session->a10nsp_session->s_vlan = eth->vlan_outer;
+src/bbl_a10nsp.c:        session->a10nsp_session->qinq_received = eth->qinq;
+src/bbl_a10nsp.c:        session->a10nsp_interface = interface;
+src/bbl_a10nsp.c:    session->a10nsp_session->stats.packets_rx++;
+src/bbl_a10nsp.c:    /* The session-id is mapped into the last 3 bytes of
+src/bbl_a10nsp.c:                     "tx-packets-session-ipv4", interface->stats.session_ipv4_tx,
+src/bbl_a10nsp.c:                     "tx-pps-session-ipv4", interface->stats.rate_session_ipv4_tx.avg,
+src/bbl_a10nsp.c:                     "rx-packets-session-ipv4", interface->stats.session_ipv4_rx,
+src/bbl_a10nsp.c:                     "rx-pps-session-ipv4", interface->stats.rate_session_ipv4_rx.avg,
+src/bbl_a10nsp.c:                     "rx-loss-packets-session-ipv4", interface->stats.session_ipv4_loss,
+src/bbl_a10nsp.c:                     "tx-packets-session-ipv6", interface->stats.session_ipv6_tx,
+src/bbl_a10nsp.c:                     "tx-pps-session-ipv6", interface->stats.rate_session_ipv6_tx.avg,
+src/bbl_a10nsp.c:                     "rx-packets-session-ipv6", interface->stats.session_ipv6_rx,
+src/bbl_a10nsp.c:                     "rx-pps-session-ipv6", interface->stats.rate_session_ipv6_rx.avg,
+src/bbl_a10nsp.c:                     "rx-loss-packets-session-ipv6", interface->stats.session_ipv6_loss,
+src/bbl_a10nsp.c:                     "tx-packets-session-ipv6pd", interface->stats.session_ipv6pd_tx,
+src/bbl_a10nsp.c:                     "tx-pps-session-ipv6pd", interface->stats.rate_session_ipv6pd_tx.avg,
+src/bbl_a10nsp.c:                     "rx-packets-session-ipv6pd", interface->stats.session_ipv6pd_rx,
+src/bbl_a10nsp.c:                     "rx-pps-session-ipv6pd", interface->stats.rate_session_ipv6pd_rx.avg,
+src/bbl_a10nsp.c:                     "rx-loss-packets-session-ipv6pd", interface->stats.session_ipv6pd_loss,
+src/bbl_access.c:    eth->src = session->client_mac;
+src/bbl_access.c:    eth->qinq = session->access_config->qinq;
+src/bbl_access.c:    eth->vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_access.c:    eth->vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_access.c:    eth->vlan_three = session->access_third_vlan;
+src/bbl_access.c:    return bbl_txq_to_buffer(session->access_interface->txq, eth);
+src/bbl_access.c:    icmpv6->mac = session->client_mac;
+src/bbl_access.c:    return bbl_txq_to_buffer(session->access_interface->txq, eth);
+src/bbl_access.c:    return bbl_txq_to_buffer(session->access_interface->txq, eth);
+src/bbl_access.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_access.c:        if(session->session_state != BBL_ESTABLISHED ||
+src/bbl_access.c:            session->ipcp_state != BBL_PPP_OPENED) {
+src/bbl_access.c:        if(session->session_state != BBL_ESTABLISHED) {
+src/bbl_access.c:    if(!session->zapping_joined_group || !session->zapping_leaved_group) {
+src/bbl_access.c:    if(session->zapping_view_start_time.tv_sec) {
+src/bbl_access.c:        timespec_sub(&time_diff, &time_now, &session->zapping_view_start_time);
+src/bbl_access.c:            session->zapping_view_start_time.tv_sec = 0;
+src/bbl_access.c:            session->zapping_count = 0;
+src/bbl_access.c:    group = session->zapping_joined_group;
+src/bbl_access.c:            session->zapping_join_delay_sum += join_delay;
+src/bbl_access.c:            session->zapping_join_count++;
+src/bbl_access.c:            if(join_delay > session->stats.max_join_delay) session->stats.max_join_delay = join_delay;
+src/bbl_access.c:            if(session->stats.min_join_delay) {
+src/bbl_access.c:                if(join_delay < session->stats.min_join_delay) session->stats.min_join_delay = join_delay;
+src/bbl_access.c:                session->stats.min_join_delay = join_delay;
+src/bbl_access.c:            session->stats.avg_join_delay = session->zapping_join_delay_sum / session->zapping_join_count;
+src/bbl_access.c:                session->stats.join_delay_violations++;
+src/bbl_access.c:                session->stats.join_delay_violations_2s++;
+src/bbl_access.c:                session->stats.join_delay_violations_1s++;
+src/bbl_access.c:                session->stats.join_delay_violations_500ms++;
+src/bbl_access.c:                session->stats.join_delay_violations_250ms++;
+src/bbl_access.c:                session->stats.join_delay_violations_125ms++;
+src/bbl_access.c:                session->session_id, join_delay, format_ipv4_address(&group->group));
+src/bbl_access.c:            session->stats.mc_not_received++;
+src/bbl_access.c:                session->session_id, format_ipv4_address(&group->group));
+src/bbl_access.c:    if(next_group > session->zapping_group_max) {
+src/bbl_access.c:    group->robustness_count = session->igmp_robustness;
+src/bbl_access.c:    group = session->zapping_leaved_group;
+src/bbl_access.c:        session->zapping_leave_delay_sum += leave_delay;
+src/bbl_access.c:        session->zapping_leave_count++;
+src/bbl_access.c:        if(leave_delay > session->stats.max_leave_delay) session->stats.max_leave_delay = leave_delay;
+src/bbl_access.c:        if(session->stats.min_leave_delay) {
+src/bbl_access.c:            if(leave_delay < session->stats.min_leave_delay) session->stats.min_leave_delay = leave_delay;
+src/bbl_access.c:            session->stats.min_leave_delay = leave_delay;
+src/bbl_access.c:        session->stats.avg_leave_delay = session->zapping_leave_delay_sum / session->zapping_leave_count;
+src/bbl_access.c:            session->session_id, leave_delay, format_ipv4_address(&group->group));
+src/bbl_access.c:        group->robustness_count = session->igmp_robustness;
+src/bbl_access.c:        session->zapping_leaved_group = session->zapping_joined_group;
+src/bbl_access.c:        session->zapping_joined_group = group;
+src/bbl_access.c:            session->session_id,
+src/bbl_access.c:            format_ipv4_address(&session->zapping_leaved_group->group),
+src/bbl_access.c:            format_ipv4_address(&session->zapping_joined_group->group));
+src/bbl_access.c:            session->session_id,
+src/bbl_access.c:            format_ipv4_address(&session->zapping_joined_group->group));
+src/bbl_access.c:    session->send_requests |= BBL_SEND_IGMP;
+src/bbl_access.c:    session->zapping_count++;
+src/bbl_access.c:        if(session->zapping_count >= g_ctx->config.igmp_zap_count) {
+src/bbl_access.c:            clock_gettime(CLOCK_MONOTONIC, &session->zapping_view_start_time);
+src/bbl_access.c:    if(session->session_state != BBL_ESTABLISHED ||
+src/bbl_access.c:       (session->access_type == ACCESS_TYPE_PPPOE && 
+src/bbl_access.c:        session->ipcp_state != BBL_PPP_OPENED)) {
+src/bbl_access.c:    group = &session->igmp_groups[0];
+src/bbl_access.c:    group->robustness_count = session->igmp_robustness;
+src/bbl_access.c:    session->zapping_count = 1;
+src/bbl_access.c:    session->send_requests |= BBL_SEND_IGMP;
+src/bbl_access.c:        session->session_id, format_ipv4_address(&group->group));
+src/bbl_access.c:        session->zapping_joined_group = group;
+src/bbl_access.c:        group = &session->igmp_groups[1];
+src/bbl_access.c:        session->zapping_leaved_group = group;
+src/bbl_access.c:            session->zapping_count = rand() % g_ctx->config.igmp_zap_count;
+src/bbl_access.c:        timer_add_periodic(&g_ctx->timer_root, &session->timer_zapping, "IGMP Zapping", g_ctx->config.igmp_zap_interval, 2, session, &bbl_access_igmp_zapping);
+src/bbl_access.c:            session->session_id, g_ctx->config.igmp_zap_interval);
+src/bbl_access.c:            session->stats.dhcpv6_rx++;
+src/bbl_access.c:            session->stats.accounting_packets_rx++;
+src/bbl_access.c:            session->stats.accounting_bytes_rx += eth->length;
+src/bbl_access.c:    if(session->access_config->ipv4_enable) {
+src/bbl_access.c:        if(!session->arp_resolved ||
+src/bbl_access.c:           (session->dhcp_state > BBL_DHCP_DISABLED && session->dhcp_state < BBL_DHCP_BOUND)) {
+src/bbl_access.c:            if(session->ip_address) {
+src/bbl_access.c:                ACTIVATE_ENDPOINT(session->endpoint.ipv4);
+src/bbl_access.c:    if(session->access_config->ipv6_enable) {
+src/bbl_access.c:        if(!session->icmpv6_ra_received ||
+src/bbl_access.c:           (session->dhcpv6_state > BBL_DHCP_DISABLED && session->dhcpv6_state < BBL_DHCP_BOUND)) {
+src/bbl_access.c:            if(*(uint64_t*)&session->ipv6_address) {
+src/bbl_access.c:                ACTIVATE_ENDPOINT(session->endpoint.ipv6);
+src/bbl_access.c:            if(*(uint64_t*)&session->delegated_ipv6_address) {
+src/bbl_access.c:                ACTIVATE_ENDPOINT(session->endpoint.ipv6pd);
+src/bbl_access.c:        if(session->session_state != BBL_ESTABLISHED) {
+src/bbl_access.c:            if(session->access_config->ipv4_enable) {
+src/bbl_access.c:                    timer_add(&g_ctx->timer_root, &session->timer_igmp, "IGMP", g_ctx->config.igmp_start_delay, 0, session, &bbl_access_igmp_initial_join);
+src/bbl_access.c:    if(session->access_type == ACCESS_TYPE_PPPOE &&
+src/bbl_access.c:       session->ip6cp_state != BBL_PPP_OPENED) {
+src/bbl_access.c:        if(!session->icmpv6_ra_received) {
+src/bbl_access.c:            session->icmpv6_ra_received = true;
+src/bbl_access.c:                memcpy(&session->ipv6_prefix, &icmpv6->prefix, sizeof(ipv6_prefix));
+src/bbl_access.c:                *(uint64_t*)&session->ipv6_address[0] = *(uint64_t*)session->ipv6_prefix.address;
+src/bbl_access.c:                *(uint64_t*)&session->ipv6_address[8] = session->ip6cp_ipv6_identifier;
+src/bbl_access.c:                if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_access.c:                    ACTIVATE_ENDPOINT(session->endpoint.ipv6);
+src/bbl_access.c:                session->version++;
+src/bbl_access.c:                    session->session_id, format_ipv6_address(&session->ipv6_prefix.address), session->ipv6_prefix.len);
+src/bbl_access.c:                    memcpy(&session->ipv6_dns1, icmpv6->dns1, IPV6_ADDR_LEN);
+src/bbl_access.c:                        memcpy(&session->ipv6_dns2, icmpv6->dns2, IPV6_ADDR_LEN);
+src/bbl_access.c:            if(session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_access.c:                if(!session->arp_resolved) {
+src/bbl_access.c:                    memcpy(session->server_mac, eth->src, ETH_ADDR_LEN);
+src/bbl_access.c:            } else if(session->dhcpv6_state > BBL_DHCP_DISABLED) {
+src/bbl_access.c:                    LOG(PPPOE, "DHCPv6 (ID: %u) Failed to start DHCPv6 over PPPoE because of missing M or O flag in ICMPv6 RA\n", session->session_id);
+src/bbl_access.c:        if(memcmp(icmpv6->prefix.address, session->ipv6_address, IPV6_ADDR_LEN) == 0) {
+src/bbl_access.c:        } else if(memcmp(icmpv6->prefix.address, session->link_local_ipv6_address, IPV6_ADDR_LEN) == 0) {
+src/bbl_access.c:    if(session->ip_address &&
+src/bbl_access.c:       session->ip_address == ipv4->dst &&
+src/bbl_access.c:        group = &session->igmp_groups[i];
+src/bbl_access.c:                        session->mc_rx_last_seq = bbl->flow_seq;
+src/bbl_access.c:                    if((session->mc_rx_last_seq +1) < bbl->flow_seq) {
+src/bbl_access.c:                        loss = bbl->flow_seq - (session->mc_rx_last_seq +1);
+src/bbl_access.c:                        session->stats.mc_loss += loss;
+src/bbl_access.c:                            session->session_id, bbl->flow_id, bbl->flow_seq, session->mc_rx_last_seq);
+src/bbl_access.c:                    session->mc_rx_last_seq = bbl->flow_seq;
+src/bbl_access.c:                if(session->zapping_joined_group && (session->zapping_leaved_group == group)) {
+src/bbl_access.c:                    if(session->zapping_joined_group->first_mc_rx_time.tv_sec) {
+src/bbl_access.c:                        session->stats.mc_old_rx_after_first_new++;
+src/bbl_access.c:        session->stats.accounting_packets_rx++;
+src/bbl_access.c:        session->stats.accounting_bytes_rx += eth->length;
+src/bbl_access.c:        session->stats.ipv4_fragmented_rx++;
+src/bbl_access.c:            session->stats.igmp_rx++;
+src/bbl_access.c:            session->stats.icmp_rx++;
+src/bbl_access.c:                session->stats.icmp_tx++;
+src/bbl_access.c:                session->stats.dhcp_rx++;
+src/bbl_access.c:    session->stats.accounting_packets_rx++;
+src/bbl_access.c:    session->stats.accounting_bytes_rx += eth->length;
+src/bbl_access.c:        session->stats.mc_rx++;
+src/bbl_access.c:            session->stats.icmpv6_rx++;
+src/bbl_access.c:                session->stats.icmpv6_tx++;
+src/bbl_access.c:    session->stats.accounting_packets_rx++;
+src/bbl_access.c:    session->stats.accounting_bytes_rx += eth->length;
+src/bbl_access.c:        session->session_traffic.flows_verified++;
+src/bbl_access.c:    session->l2tp = true;
+src/bbl_access.c:                session->l2tp_session = *search;
+src/bbl_access.c:                session->l2tp_session->pppoe_session = session;
+src/bbl_access.c:                    session->session_id, session->l2tp_session->key.tunnel_id, session->l2tp_session->key.session_id);
+src/bbl_access.c:                bbl_access_l2tp_stream_force_verified(session, session->session_traffic.ipv6_up);
+src/bbl_access.c:                bbl_access_l2tp_stream_force_verified(session, session->session_traffic.ipv6_down);
+src/bbl_access.c:                bbl_access_l2tp_stream_force_verified(session, session->session_traffic.ipv6pd_up);
+src/bbl_access.c:                bbl_access_l2tp_stream_force_verified(session, session->session_traffic.ipv6pd_down);
+src/bbl_access.c:    LOG(ERROR, "L2TP (ID: %u) Failed to get BNG Blaster LNS session\n", session->session_id);
+src/bbl_access.c:    if(session->session_state == BBL_PPP_AUTH) {
+src/bbl_access.c:                    if(session->reply_message) {
+src/bbl_access.c:                        free(session->reply_message);
+src/bbl_access.c:                    session->reply_message = malloc(pap->reply_message_len+1);
+src/bbl_access.c:                    memcpy(session->reply_message, pap->reply_message, pap->reply_message_len);
+src/bbl_access.c:                    session->reply_message[pap->reply_message_len] = 0;
+src/bbl_access.c:                if(session->access_config->ipcp_enable) {
+src/bbl_access.c:                    session->ipcp_state = BBL_PPP_INIT;
+src/bbl_access.c:                    session->ipcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:                    session->send_requests |= BBL_SEND_IPCP_REQUEST;
+src/bbl_access.c:                    session->send_requests &= ~BBL_SEND_IPCP_RESPONSE;
+src/bbl_access.c:                if(session->access_config->ip6cp_enable) {
+src/bbl_access.c:                    session->ip6cp_state = BBL_PPP_INIT;
+src/bbl_access.c:                    session->ip6cp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:                    session->send_requests |= BBL_SEND_IP6CP_REQUEST;
+src/bbl_access.c:                    session->send_requests &= ~BBL_SEND_IP6CP_RESPONSE;
+src/bbl_access.c:                session->lcp_request_code = PPP_CODE_TERM_REQUEST;
+src/bbl_access.c:                session->lcp_options_len = 0;
+src/bbl_access.c:                session->lcp_state = BBL_PPP_TERMINATE;
+src/bbl_access.c:                session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:    if(session->session_state == BBL_PPP_AUTH) {
+src/bbl_access.c:                    LOG(PPPOE, "CHAP (ID: %u) CHAP challenge length must be greater than 0\n", session->session_id);
+src/bbl_access.c:                    session->lcp_request_code = PPP_CODE_TERM_REQUEST;
+src/bbl_access.c:                    session->lcp_options_len = 0;
+src/bbl_access.c:                    session->lcp_state = BBL_PPP_TERMINATE;
+src/bbl_access.c:                    session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:                    MD5_Update(&md5_ctx, session->password, strlen(session->password));
+src/bbl_access.c:                    MD5_Final(session->chap_response, &md5_ctx);
+src/bbl_access.c:                    session->chap_identifier = chap->identifier;
+src/bbl_access.c:                    session->send_requests |= BBL_SEND_CHAP_RESPONSE;
+src/bbl_access.c:                    if(session->reply_message) {
+src/bbl_access.c:                        free(session->reply_message);
+src/bbl_access.c:                    session->reply_message = malloc(chap->reply_message_len+1);
+src/bbl_access.c:                    memcpy(session->reply_message, chap->reply_message, chap->reply_message_len);
+src/bbl_access.c:                    session->reply_message[chap->reply_message_len] = 0;
+src/bbl_access.c:                if(session->access_config->ipcp_enable) {
+src/bbl_access.c:                    session->ipcp_state = BBL_PPP_INIT;
+src/bbl_access.c:                    session->ipcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:                    session->send_requests |= BBL_SEND_IPCP_REQUEST;
+src/bbl_access.c:                    session->send_requests &= ~BBL_SEND_IPCP_RESPONSE;
+src/bbl_access.c:                if(session->access_config->ip6cp_enable) {
+src/bbl_access.c:                    session->ip6cp_state = BBL_PPP_INIT;
+src/bbl_access.c:                    session->ip6cp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:                    session->send_requests |= BBL_SEND_IP6CP_REQUEST;
+src/bbl_access.c:                    session->send_requests &= ~BBL_SEND_IP6CP_RESPONSE;
+src/bbl_access.c:                session->lcp_request_code = PPP_CODE_TERM_REQUEST;
+src/bbl_access.c:                session->lcp_options_len = 0;
+src/bbl_access.c:                session->lcp_state = BBL_PPP_TERMINATE;
+src/bbl_access.c:                session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:    if(session->session_state == BBL_ESTABLISHED) {
+src/bbl_access.c:    bool ipcp = bbl_access_ncp_success(session->ipcp_state);
+src/bbl_access.c:    bool ip6cp = bbl_access_ncp_success(session->ip6cp_state);
+src/bbl_access.c:        if(session->session_state != BBL_ESTABLISHED) {
+src/bbl_access.c:                timer_add(&g_ctx->timer_root, &session->timer_session, "Session", g_ctx->config.pppoe_session_time, 0, session, &bbl_access_session_timeout);
+src/bbl_access.c:            if(session->ipcp_state == BBL_PPP_OPENED) {
+src/bbl_access.c:                if(session->l2tp == false && !session->a10nsp_session &&
+src/bbl_access.c:                    timer_add(&g_ctx->timer_root, &session->timer_igmp, "IGMP", g_ctx->config.igmp_start_delay, 0, session, &bbl_access_igmp_initial_join);
+src/bbl_access.c:    if(session->lcp_state != BBL_PPP_OPENED) {
+src/bbl_access.c:        LOG(PPPOE, "LCP PROTOCOL REJECT (ID: %u) Send IP6CP protocol reject\n", session->session_id);
+src/bbl_access.c:        *(uint16_t*)session->lcp_options = htobe16(PROTOCOL_IP6CP);
+src/bbl_access.c:        session->lcp_options_len = 2;
+src/bbl_access.c:        session->lcp_peer_identifier = ++session->lcp_identifier;
+src/bbl_access.c:        session->lcp_response_code = PPP_CODE_PROT_REJECT;
+src/bbl_access.c:        session->send_requests |= BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:                session->ip6cp_ipv6_peer_identifier = ip6cp->ipv6_identifier;
+src/bbl_access.c:                memcpy(session->ip6cp_options, ip6cp->options, ip6cp->options_len);
+src/bbl_access.c:                session->ip6cp_options_len = ip6cp->options_len;
+src/bbl_access.c:            switch(session->ip6cp_state) {
+src/bbl_access.c:                    session->ip6cp_state = BBL_PPP_PEER_ACK;
+src/bbl_access.c:                    session->ip6cp_state = BBL_PPP_OPENED;
+src/bbl_access.c:                    session->link_local_ipv6_address[0] = 0xfe;
+src/bbl_access.c:                    session->link_local_ipv6_address[1] = 0x80;
+src/bbl_access.c:                    *(uint64_t*)&session->link_local_ipv6_address[8] = session->ip6cp_ipv6_identifier;
+src/bbl_access.c:                    if(session->l2tp == false) {
+src/bbl_access.c:                        session->send_requests |= BBL_SEND_ICMPV6_RS;
+src/bbl_access.c:            session->ip6cp_peer_identifier = ip6cp->identifier;
+src/bbl_access.c:            session->ip6cp_response_code = PPP_CODE_CONF_ACK;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_IP6CP_RESPONSE;
+src/bbl_access.c:            session->ip6cp_retries = 0;
+src/bbl_access.c:                session->ip6cp_ipv6_identifier = ip6cp->ipv6_identifier;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_IP6CP_REQUEST;
+src/bbl_access.c:            session->ip6cp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:            session->ip6cp_retries = 0;
+src/bbl_access.c:            switch(session->ip6cp_state) {
+src/bbl_access.c:                    session->ip6cp_state = BBL_PPP_LOCAL_ACK;
+src/bbl_access.c:                    session->ip6cp_state = BBL_PPP_OPENED;
+src/bbl_access.c:                    session->link_local_ipv6_address[0] = 0xfe;
+src/bbl_access.c:                    session->link_local_ipv6_address[1] = 0x80;
+src/bbl_access.c:                    *(uint64_t*)&session->link_local_ipv6_address[8] = session->ip6cp_ipv6_identifier;
+src/bbl_access.c:                    if(session->l2tp == false) {
+src/bbl_access.c:                        session->send_requests |= BBL_SEND_ICMPV6_RS;
+src/bbl_access.c:            session->ip6cp_peer_identifier = ip6cp->identifier;
+src/bbl_access.c:            session->ip6cp_response_code = PPP_CODE_TERM_ACK;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_IP6CP_RESPONSE;
+src/bbl_access.c:            session->ip6cp_retries = 0;
+src/bbl_access.c:            session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_access.c:    if(session->lcp_state != BBL_PPP_OPENED) {
+src/bbl_access.c:        LOG(PPPOE, "LCP PROTOCOL REJECT (ID: %u) Send IPCP protocol reject\n", session->session_id);
+src/bbl_access.c:        *(uint16_t*)session->lcp_options = htobe16(PROTOCOL_IPCP);
+src/bbl_access.c:        session->lcp_options_len = 2;
+src/bbl_access.c:        session->lcp_peer_identifier = ++session->lcp_identifier;
+src/bbl_access.c:        session->lcp_response_code = PPP_CODE_PROT_REJECT;
+src/bbl_access.c:        session->send_requests |= BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:                session->peer_ip_address = ipcp->address;
+src/bbl_access.c:                memcpy(session->ipcp_options, ipcp->options, ipcp->options_len);
+src/bbl_access.c:                session->ipcp_options_len = ipcp->options_len;
+src/bbl_access.c:            switch(session->ipcp_state) {
+src/bbl_access.c:                    session->ipcp_state = BBL_PPP_PEER_ACK;
+src/bbl_access.c:                    session->ipcp_state = BBL_PPP_OPENED;
+src/bbl_access.c:                    ACTIVATE_ENDPOINT(session->endpoint.ipv4);
+src/bbl_access.c:                    session->version++;
+src/bbl_access.c:                    LOG(IP, "IPv4 (ID: %u) address %s\n", session->session_id, 
+src/bbl_access.c:                        format_ipv4_address(&session->ip_address));
+src/bbl_access.c:            session->ipcp_peer_identifier = ipcp->identifier;
+src/bbl_access.c:            session->ipcp_response_code = PPP_CODE_CONF_ACK;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_IPCP_RESPONSE;
+src/bbl_access.c:                LOG(PPPOE, "IPCP (ID: %u) conf-reject ignored\n", session->session_id);
+src/bbl_access.c:                LOG(PPPOE, "IPCP (ID: %u) conf-reject received\n", session->session_id);
+src/bbl_access.c:                session->ipcp_retries = 0;
+src/bbl_access.c:                    LOG(PPPOE, "IPCP (ID: %u) Address option rejected\n", session->session_id);
+src/bbl_access.c:                    session->ipcp_request_dns1 = false;
+src/bbl_access.c:                    LOG(PPPOE, "IPCP (ID: %u) Primary DNS option rejected\n", session->session_id);
+src/bbl_access.c:                    session->ipcp_request_dns2 = false;
+src/bbl_access.c:                    LOG(PPPOE, "IPCP (ID: %u) Secondary DNS option rejected\n", session->session_id);
+src/bbl_access.c:                session->send_requests |= BBL_SEND_IPCP_REQUEST;
+src/bbl_access.c:                session->ipcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:            session->ipcp_retries = 0;
+src/bbl_access.c:                session->ip_address = ipcp->address;
+src/bbl_access.c:                session->dns1 = ipcp->dns1;
+src/bbl_access.c:                session->dns2 = ipcp->dns2;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_IPCP_REQUEST;
+src/bbl_access.c:            session->ipcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:            session->ipcp_retries = 0;
+src/bbl_access.c:            switch(session->ipcp_state) {
+src/bbl_access.c:                    session->ipcp_state = BBL_PPP_LOCAL_ACK;
+src/bbl_access.c:                    session->ipcp_state = BBL_PPP_OPENED;
+src/bbl_access.c:                    ACTIVATE_ENDPOINT(session->endpoint.ipv4);
+src/bbl_access.c:                    session->version++;
+src/bbl_access.c:                    LOG(IP, "IPv4 (ID: %u) address %s\n", session->session_id,
+src/bbl_access.c:                        format_ipv4_address(&session->ip_address));
+src/bbl_access.c:            session->ipcp_peer_identifier = ipcp->identifier;
+src/bbl_access.c:            session->ipcp_response_code = PPP_CODE_TERM_ACK;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_IPCP_RESPONSE;
+src/bbl_access.c:            session->ipcp_retries = 0;
+src/bbl_access.c:            session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_access.c:    session->lcp_options_len = 0;
+src/bbl_access.c:                    if((session->lcp_options_len + len) <= PPP_OPTIONS_BUFFER) {                        
+src/bbl_access.c:                        memcpy(&session->lcp_options[session->lcp_options_len], lcp->option[i], len);
+src/bbl_access.c:                        session->lcp_options_len += len;
+src/bbl_access.c:    session->lcp_peer_identifier = lcp->identifier;
+src/bbl_access.c:    session->lcp_response_code = PPP_CODE_CONF_REJECT;
+src/bbl_access.c:    session->send_requests |= BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:    bbl_access_interface_s *interface = session->access_interface;
+src/bbl_access.c:    if(session->session_state == BBL_ESTABLISHED) {
+src/bbl_access.c:        if(session->lcp_retries) {
+src/bbl_access.c:        if(session->lcp_retries > g_ctx->config.lcp_keepalive_retry) {
+src/bbl_access.c:            LOG(PPPOE, "LCP ECHO TIMEOUT (ID: %u)\n", session->session_id);
+src/bbl_access.c:            session->lcp_state = BBL_PPP_CLOSED;
+src/bbl_access.c:            if(session->ipcp_state > BBL_PPP_DISABLED) {
+src/bbl_access.c:                session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_access.c:            if(session->ip6cp_state > BBL_PPP_DISABLED) {
+src/bbl_access.c:                session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_access.c:            session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl_access.c:            session->lcp_request_code = PPP_CODE_ECHO_REQUEST;
+src/bbl_access.c:            session->lcp_identifier++;
+src/bbl_access.c:            session->lcp_options_len = 0;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:    session->lcp_state = BBL_PPP_OPENED;
+src/bbl_access.c:    switch(session->auth_protocol) {
+src/bbl_access.c:            session->send_requests |= BBL_SEND_PAP_REQUEST;
+src/bbl_access.c:            if(session->access_config->ipcp_enable) {
+src/bbl_access.c:                session->ipcp_state = BBL_PPP_INIT;
+src/bbl_access.c:                session->ipcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:                session->send_requests |= BBL_SEND_IPCP_REQUEST;
+src/bbl_access.c:                session->send_requests &= ~BBL_SEND_IPCP_RESPONSE;
+src/bbl_access.c:            if(session->access_config->ip6cp_enable) {
+src/bbl_access.c:                session->ip6cp_state = BBL_PPP_INIT;
+src/bbl_access.c:                session->ip6cp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:                session->send_requests |= BBL_SEND_IP6CP_REQUEST;
+src/bbl_access.c:                session->send_requests &= ~BBL_SEND_IP6CP_RESPONSE;
+src/bbl_access.c:        timer_add_periodic(&g_ctx->timer_root, &session->timer_lcp_echo, "LCP ECHO", 
+src/bbl_access.c:    if(session->session_state < BBL_PPP_LINK) {
+src/bbl_access.c:    if(session->session_state == BBL_PPP_TERMINATING && 
+src/bbl_access.c:                if(session->connections_status_message) {
+src/bbl_access.c:                    free(session->connections_status_message);
+src/bbl_access.c:                session->connections_status_message = malloc(lcp->vendor_value_len+1);
+src/bbl_access.c:                memcpy(session->connections_status_message, lcp->vendor_value, lcp->vendor_value_len);
+src/bbl_access.c:                session->connections_status_message[lcp->vendor_value_len] = 0;
+src/bbl_access.c:                session->lcp_response_code = PPP_CODE_VENDOR_SPECIFIC;
+src/bbl_access.c:                *(uint32_t*)session->lcp_options = session->magic_number;
+src/bbl_access.c:                memcpy(session->lcp_options+sizeof(uint32_t), lcp->vendor_oui, OUI_LEN);
+src/bbl_access.c:                session->lcp_options[7] = 2;
+src/bbl_access.c:                session->lcp_options_len = 8;
+src/bbl_access.c:                session->lcp_response_code = PPP_CODE_CODE_REJECT;
+src/bbl_access.c:                    memcpy(session->lcp_options, lcp->start, PPP_OPTIONS_BUFFER);
+src/bbl_access.c:                    session->lcp_options_len = PPP_OPTIONS_BUFFER;
+src/bbl_access.c:                    memcpy(session->lcp_options, lcp->start, lcp->len);
+src/bbl_access.c:                    session->lcp_options_len = lcp->len;
+src/bbl_access.c:            session->lcp_peer_identifier = lcp->identifier;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:            if(lcp->auth || session->access_config->authentication_protocol) {
+src/bbl_access.c:                session->auth_protocol = lcp->auth;
+src/bbl_access.c:                if(session->access_config->authentication_protocol) {
+src/bbl_access.c:                    if(session->access_config->authentication_protocol != lcp->auth) {
+src/bbl_access.c:                        lcp->auth = session->access_config->authentication_protocol;
+src/bbl_access.c:                        session->auth_protocol = 0;
+src/bbl_access.c:                if(!(session->auth_protocol == PROTOCOL_CHAP || session->auth_protocol == PROTOCOL_PAP)) {
+src/bbl_access.c:                        session->lcp_options[0] = 3;
+src/bbl_access.c:                        session->lcp_options[1] = 5;
+src/bbl_access.c:                        *(uint16_t*)&session->lcp_options[2] = htobe16(PROTOCOL_CHAP);
+src/bbl_access.c:                        session->lcp_options[4] = 5;
+src/bbl_access.c:                        session->lcp_options_len = 5;
+src/bbl_access.c:                        session->lcp_options[0] = 3;
+src/bbl_access.c:                        session->lcp_options[1] = 4;
+src/bbl_access.c:                        *(uint16_t*)&session->lcp_options[2] = htobe16(PROTOCOL_PAP);
+src/bbl_access.c:                        session->lcp_options_len = 4;
+src/bbl_access.c:                    session->lcp_peer_identifier = lcp->identifier;
+src/bbl_access.c:                    session->lcp_response_code = PPP_CODE_CONF_NAK;
+src/bbl_access.c:                    session->send_requests |= BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:                session->peer_mru = lcp->mru;
+src/bbl_access.c:                session->peer_magic_number = lcp->magic;
+src/bbl_access.c:                memcpy(session->lcp_options, lcp->options, lcp->options_len);
+src/bbl_access.c:                session->lcp_options_len = lcp->options_len;
+src/bbl_access.c:            switch(session->lcp_state) {
+src/bbl_access.c:                    session->lcp_state = BBL_PPP_PEER_ACK;
+src/bbl_access.c:            session->lcp_peer_identifier = lcp->identifier;
+src/bbl_access.c:            session->lcp_response_code = PPP_CODE_CONF_ACK;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:            session->lcp_retries = 0;
+src/bbl_access.c:            switch(session->lcp_state) {
+src/bbl_access.c:                    session->lcp_state = BBL_PPP_LOCAL_ACK;
+src/bbl_access.c:            session->lcp_retries = 0;
+src/bbl_access.c:                session->mru = lcp->mru;
+src/bbl_access.c:                session->magic_number = lcp->magic;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:            session->lcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:            session->lcp_peer_identifier = lcp->identifier;
+src/bbl_access.c:            session->lcp_response_code = PPP_CODE_ECHO_REPLY;
+src/bbl_access.c:            session->lcp_options_len = 0;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:            session->lcp_retries = 0;
+src/bbl_access.c:            session->lcp_peer_identifier = lcp->identifier;
+src/bbl_access.c:            session->lcp_response_code = PPP_CODE_TERM_ACK;
+src/bbl_access.c:            session->lcp_options_len = 0;
+src/bbl_access.c:            session->lcp_state = BBL_PPP_TERMINATE;
+src/bbl_access.c:            session->send_requests = BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:            if(session->session_state != BBL_PPP_TERMINATING) {
+src/bbl_access.c:                session->lcp_request_code = PPP_CODE_TERM_REQUEST;
+src/bbl_access.c:                session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:            session->lcp_retries = 0;
+src/bbl_access.c:            session->lcp_state = BBL_PPP_CLOSED;
+src/bbl_access.c:            if(session->ipcp_state > BBL_PPP_DISABLED) {
+src/bbl_access.c:                session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_access.c:            if(session->ip6cp_state > BBL_PPP_DISABLED) {
+src/bbl_access.c:                session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_access.c:            session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl_access.c:                session->ipcp_state = BBL_PPP_REJECTED;
+src/bbl_access.c:                LOG(PPPOE, "LCP PROTOCOL REJECT (ID: %u) Protocol IPCP reject received\n", session->session_id);
+src/bbl_access.c:                session->ip6cp_state = BBL_PPP_REJECTED;
+src/bbl_access.c:                LOG(PPPOE, "LCP PROTOCOL REJECT (ID: %u) Protocol IP6CP reject received\n", session->session_id);
+src/bbl_access.c:                    session->session_id, lcp->protocol);
+src/bbl_access.c:            session->lcp_response_code = PPP_CODE_CODE_REJECT;
+src/bbl_access.c:                memcpy(session->lcp_options, lcp->start, PPP_OPTIONS_BUFFER);
+src/bbl_access.c:                session->lcp_options_len = PPP_OPTIONS_BUFFER;
+src/bbl_access.c:                memcpy(session->lcp_options, lcp->start, lcp->len);
+src/bbl_access.c:                session->lcp_options_len = lcp->len;
+src/bbl_access.c:            session->lcp_peer_identifier = lcp->identifier;
+src/bbl_access.c:            session->send_requests |= BBL_SEND_LCP_RESPONSE;
+src/bbl_access.c:    session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:    session->lcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:            if(session->session_state == BBL_PPPOE_INIT) {
+src/bbl_access.c:                memcpy(session->server_mac, eth->src, ETH_ADDR_LEN);
+src/bbl_access.c:                    if(session->pppoe_ac_cookie) free(session->pppoe_ac_cookie);
+src/bbl_access.c:                    session->pppoe_ac_cookie = malloc(pppoed->ac_cookie_len);
+src/bbl_access.c:                    session->pppoe_ac_cookie_len = pppoed->ac_cookie_len;
+src/bbl_access.c:                    memcpy(session->pppoe_ac_cookie, pppoed->ac_cookie, pppoed->ac_cookie_len);
+src/bbl_access.c:                    if(session->pppoe_service_name_len) {
+src/bbl_access.c:                        if(pppoed->service_name_len != session->pppoe_service_name_len ||
+src/bbl_access.c:                           memcmp(pppoed->service_name, session->pppoe_service_name, session->pppoe_service_name_len) != 0) {
+src/bbl_access.c:                            LOG(PPPOE, "PPPoE Error (ID: %u) Wrong service name in PADO\n", session->session_id);
+src/bbl_access.c:                        session->pppoe_service_name = malloc(pppoed->service_name_len);
+src/bbl_access.c:                        session->pppoe_service_name_len = pppoed->service_name_len;
+src/bbl_access.c:                        memcpy(session->pppoe_service_name, pppoed->service_name, pppoed->service_name_len);
+src/bbl_access.c:                    if(session->pppoe_service_name_len) {
+src/bbl_access.c:                        LOG(PPPOE, "PPPoE Error (ID: %u) Missing service name in PADO\n", session->session_id);
+src/bbl_access.c:                if(session->pppoe_host_uniq) {
+src/bbl_access.c:                       *(uint64_t*)pppoed->host_uniq != session->pppoe_host_uniq) {
+src/bbl_access.c:                        LOG(PPPOE, "PPPoE Error (ID: %u) Wrong host-uniq in PADO\n", session->session_id);
+src/bbl_access.c:                session->pppoe_retries = 0;
+src/bbl_access.c:                session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl_access.c:            if(session->session_state == BBL_PPPOE_REQUEST) {
+src/bbl_access.c:                    if(session->pppoe_host_uniq) {
+src/bbl_access.c:                           *(uint64_t*)pppoed->host_uniq != session->pppoe_host_uniq) {
+src/bbl_access.c:                            LOG(PPPOE, "PPPoE Error (ID: %u) Wrong host-uniq in PADS\n", session->session_id);
+src/bbl_access.c:                        if(pppoed->service_name_len != session->pppoe_service_name_len ||
+src/bbl_access.c:                            memcmp(pppoed->service_name, session->pppoe_service_name, session->pppoe_service_name_len) != 0) {
+src/bbl_access.c:                            LOG(PPPOE, "PPPoE Error (ID: %u) Wrong service name in PADS\n", session->session_id);
+src/bbl_access.c:                        if(session->pppoe_service_name_len) {
+src/bbl_access.c:                            LOG(PPPOE, "PPPoE Error (ID: %u) Missing service name in PADS\n", session->session_id);
+src/bbl_access.c:                    session->pppoe_retries = 0;
+src/bbl_access.c:                    session->pppoe_session_id = pppoed->session_id;
+src/bbl_access.c:                    session->send_requests = BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:                    session->lcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:                    session->lcp_state = BBL_PPP_INIT;
+src/bbl_access.c:                        timer_add(&g_ctx->timer_root, &session->timer_lcp, "LCP timeout",
+src/bbl_access.c:                        session->send_requests = BBL_SEND_LCP_REQUEST;
+src/bbl_access.c:                        session->lcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_access.c:                    LOG(PPPOE, "PPPoE Error (ID: %u) Invalid PADS\n", session->session_id);
+src/bbl_access.c:            session->send_requests = 0;
+src/bbl_access.c:    if(arp->sender_ip == session->peer_ip_address) {
+src/bbl_access.c:            if(arp->target_ip == session->ip_address) {
+src/bbl_access.c:                session->send_requests |= BBL_SEND_ARP_REPLY;
+src/bbl_access.c:            if(!session->arp_resolved) {
+src/bbl_access.c:                session->arp_resolved = true;
+src/bbl_access.c:                memcpy(session->server_mac, arp->sender, ETH_ADDR_LEN);
+src/bbl_access.c:                    timer_add(&g_ctx->timer_root, &session->timer_arp, "ARP timeout", g_ctx->config.arp_interval, 0, session, &bbl_arp_timeout);
+src/bbl_access.c:                    timer_del(session->timer_arp);
+src/bbl_access.c:        session_id = session->session_id;
+src/bbl_access.c:        if(session->access_interface != interface) {
+src/bbl_access.c:        if(session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_access.c:            if(session->session_state != BBL_TERMINATED &&
+src/bbl_access.c:               session->session_state != BBL_IDLE) {
+src/bbl_access.c:                session->stats.packets_rx++;
+src/bbl_access.c:                session->stats.bytes_rx += eth->length;
+src/bbl_access.c:        if(session->access_interface != interface) {
+src/bbl_access.c:        if(session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_access.c:            if(session->session_state != BBL_TERMINATED &&
+src/bbl_access.c:               session->session_state != BBL_IDLE) {
+src/bbl_access.c:                session->stats.packets_rx++;
+src/bbl_access.c:                session->stats.bytes_rx += eth->length;
+src/bbl_access.c:        /* The session-id is mapped into the last 3 bytes of
+src/bbl_access.c:        if(session->session_state != BBL_TERMINATED &&
+src/bbl_access.c:           session->session_state != BBL_IDLE) {
+src/bbl_access.c:            session->stats.packets_rx++;
+src/bbl_access.c:            session->stats.bytes_rx += eth->length;
+src/bbl_access.c:            switch (session->access_type) {
+src/bbl_access.c:                     "tx-packets-session-ipv4", interface->stats.session_ipv4_tx,
+src/bbl_access.c:                     "tx-pps-session-ipv4", interface->stats.rate_session_ipv4_tx.avg,
+src/bbl_access.c:                     "rx-packets-session-ipv4", interface->stats.session_ipv4_rx,
+src/bbl_access.c:                     "rx-pps-session-ipv4", interface->stats.rate_session_ipv4_rx.avg,
+src/bbl_access.c:                     "rx-loss-packets-session-ipv4", interface->stats.session_ipv4_loss,
+src/bbl_access.c:                     "tx-packets-session-ipv6", interface->stats.session_ipv6_tx,
+src/bbl_access.c:                     "tx-pps-session-ipv6", interface->stats.rate_session_ipv6_tx.avg,
+src/bbl_access.c:                     "rx-packets-session-ipv6", interface->stats.session_ipv6_rx,
+src/bbl_access.c:                     "rx-pps-session-ipv6", interface->stats.rate_session_ipv6_rx.avg,
+src/bbl_access.c:                     "rx-loss-packets-session-ipv6", interface->stats.session_ipv6_loss,
+src/bbl_access.c:                     "tx-packets-session-ipv6pd", interface->stats.session_ipv6pd_tx,
+src/bbl_access.c:                     "tx-pps-session-ipv6pd", interface->stats.rate_session_ipv6pd_tx.avg,
+src/bbl_access.c:                     "rx-packets-session-ipv6pd", interface->stats.session_ipv6pd_rx,
+src/bbl_access.c:                     "rx-pps-session-ipv6pd", interface->stats.rate_session_ipv6pd_rx.avg,
+src/bbl_access.c:                     "rx-loss-packets-session-ipv6pd", interface->stats.session_ipv6pd_loss,
+src/bbl_cfm.c:    if(session->cfm_cc && (session->session_state != BBL_TERMINATED)) {
+src/bbl_cfm.c:        session->send_requests |= BBL_SEND_CFM_CC;
+src/bbl_cfm.c:    timer_add_periodic(&g_ctx->timer_root, &session->timer_cfm_cc, "CFM-CC", 
+src/bbl_cfm.c:            session->cfm_cc = status;
+src/bbl_cfm.c:                session->cfm_cc = status;
+src/bbl_cfm.c:            session->cfm_rdi = status;
+src/bbl_cfm.c:                session->cfm_rdi = status;
+src/bbl_config.c:const char g_default_user[] = "user{session-global}@rtbrick.com";
+src/bbl_config.c:        "igmp-version", "session-traffic-autostart", "session-group-id",
+src/bbl_config.c:    JSON_OBJ_GET_BOOL(access_interface, value, "access", "session-traffic-autostart");
+src/bbl_config.c:    JSON_OBJ_GET_NUMBER(access_interface, value, "access", "session-group-id", 0, 65535);
+src/bbl_config.c:        "traffic", "session-traffic", "streams",
+src/bbl_config.c:            "session-time", "reconnect", "discovery-timeout", "discovery-retry",
+src/bbl_config.c:        JSON_OBJ_GET_NUMBER(section, value, "pppoe", "session-time", 0, 31536000); /* max 1 year... */
+src/bbl_config.c:    section = json_object_get(root, "session-traffic");
+src/bbl_config.c:        JSON_OBJ_GET_BOOL(section, value, "session-traffic", "autostart");
+src/bbl_config.c:        JSON_OBJ_GET_NUMBER(section, value, "session-traffic", "ipv4-pps", 0, 65535);
+src/bbl_config.c:        JSON_OBJ_GET_NUMBER(section, value, "session-traffic", "ipv6-pps", 0, 65535);
+src/bbl_config.c:        JSON_OBJ_GET_NUMBER(section, value, "session-traffic", "ipv6pd-pps", 0, 65535);
+src/bbl_config.c:        JSON_OBJ_GET_NUMBER(section, value, "session-traffic", "ipv4-label", 0, 1048575);
+src/bbl_config.c:                fprintf(stderr, "JSON config error: Invalid value for session-traffic->ipv4-address\n");
+src/bbl_config.c:        JSON_OBJ_GET_NUMBER(section, value, "session-traffic", "ipv6-label", 0, 1048575);
+src/bbl_config.c:                fprintf(stderr, "JSON config error: Invalid value for session-traffic->ipv6-address\n");
+src/bbl_ctrl.c:    "session-id", "session-group-id", "direction", "reconnect-delay", 
+src/bbl_ctrl.c:         * "session-start/stop/restart" should be used instead. */
+src/bbl_ctrl.c:                session->reconnect_delay = reconnect_delay;
+src/bbl_ctrl.c:    {"session-traffic-start", bbl_session_ctrl_traffic_start, schema_all_args, true},
+src/bbl_ctrl.c:    {"session-traffic-stop", bbl_session_ctrl_traffic_stop, schema_all_args, true},
+src/bbl_ctrl.c:    {"session-traffic", bbl_session_ctrl_traffic_stats, schema_all_args, true},
+src/bbl_ctrl.c:    {"session-traffic-reset", bbl_session_ctrl_traffic_reset, schema_all_args, false},
+src/bbl_ctrl.c:    {"session-info", bbl_session_ctrl_info, schema_all_args, true},
+src/bbl_ctrl.c:    {"session-counters", bbl_session_ctrl_counters, schema_no_args, true},
+src/bbl_ctrl.c:    {"session-start", bbl_session_ctrl_start, schema_all_args, true},
+src/bbl_ctrl.c:    {"session-stop", bbl_session_ctrl_stop, schema_all_args, true},
+src/bbl_ctrl.c:    {"session-restart", bbl_session_ctrl_restart, schema_all_args, true},
+src/bbl_ctrl.c:    {"session-streams", bbl_stream_ctrl_session, schema_all_args, true},
+src/bbl_ctrl.c:    {"l2tp-session-terminate", bbl_l2tp_ctrl_session_terminate, schema_all_args, false},
+src/bbl_ctrl.c:    {"session-traffic-enabled", bbl_session_ctrl_traffic_start, schema_all_args, true},
+src/bbl_ctrl.c:    {"session-traffic-disabled", bbl_session_ctrl_traffic_stop, schema_all_args, true},
+src/bbl_ctrl.c:                    *    "command": "session-info",
+src/bbl_ctrl.c:                        value = json_object_get(arguments, "session-id");
+src/bbl_ctrl.c:                                bbl_ctrl_status(fd, "error", 400, "invalid session-id");
+src/bbl_ctrl.c:                             * new session-id. */
+src/bbl_ctrl.c:                                    session_id = session->session_id;
+src/bbl_dhcp.c:    LOG(DHCP, "DHCP (ID: %u) Stop DHCP\n", session->session_id);
+src/bbl_dhcp.c:    ENABLE_ENDPOINT(session->endpoint.ipv4);
+src/bbl_dhcp.c:    session->version++;
+src/bbl_dhcp.c:    session->arp_resolved = false;
+src/bbl_dhcp.c:    session->ip_address = 0;
+src/bbl_dhcp.c:    session->ip_netmask = 0;
+src/bbl_dhcp.c:    session->peer_ip_address = 0;
+src/bbl_dhcp.c:    session->dns1 = 0;
+src/bbl_dhcp.c:    session->dns2 = 0;
+src/bbl_dhcp.c:    timer_del(session->timer_igmp);
+src/bbl_dhcp.c:    timer_del(session->timer_zapping);
+src/bbl_dhcp.c:    session->zapping_joined_group = NULL;
+src/bbl_dhcp.c:    session->zapping_leaved_group = NULL;
+src/bbl_dhcp.c:    session->zapping_count = 0;
+src/bbl_dhcp.c:    session->zapping_view_start_time.tv_sec = 0;
+src/bbl_dhcp.c:    session->zapping_view_start_time.tv_nsec = 0;
+src/bbl_dhcp.c:    timer_del(session->timer_dhcp_retry);
+src/bbl_dhcp.c:    timer_del(session->timer_dhcp_t1);
+src/bbl_dhcp.c:    timer_del(session->timer_dhcp_t2);
+src/bbl_dhcp.c:    session->dhcp_address = 0;
+src/bbl_dhcp.c:    session->dhcp_lease_time = 0;
+src/bbl_dhcp.c:    session->dhcp_t1 = 0;
+src/bbl_dhcp.c:    session->dhcp_t2 = 0;
+src/bbl_dhcp.c:    session->dhcp_server = 0;
+src/bbl_dhcp.c:    session->dhcp_server_identifier = 0;
+src/bbl_dhcp.c:    memset(&session->dhcp_server_mac, 0xff, ETH_ADDR_LEN); /* init with broadcast MAC */
+src/bbl_dhcp.c:    session->dhcp_lease_timestamp.tv_sec = 0;
+src/bbl_dhcp.c:    session->dhcp_lease_timestamp.tv_nsec = 0;
+src/bbl_dhcp.c:    session->dhcp_request_timestamp.tv_sec = 0;
+src/bbl_dhcp.c:    session->dhcp_request_timestamp.tv_nsec = 0;
+src/bbl_dhcp.c:    if(session->dhcp_host_name) {
+src/bbl_dhcp.c:        free(session->dhcp_host_name);
+src/bbl_dhcp.c:        session->dhcp_host_name = NULL;
+src/bbl_dhcp.c:    if(session->dhcp_domain_name) {
+src/bbl_dhcp.c:        free(session->dhcp_domain_name);
+src/bbl_dhcp.c:        session->dhcp_domain_name = NULL;
+src/bbl_dhcp.c:    if(session->dhcp_established && g_ctx->dhcp_established) {
+src/bbl_dhcp.c:    session->dhcp_established = false;
+src/bbl_dhcp.c:    if(session->dhcp_requested && g_ctx->dhcp_requested) {
+src/bbl_dhcp.c:    session->dhcp_requested = false;
+src/bbl_dhcp.c:    if(!session->dhcp_requested) {
+src/bbl_dhcp.c:        session->dhcp_requested = true;
+src/bbl_dhcp.c:        session->dhcp_state = BBL_DHCP_SELECTING;
+src/bbl_dhcp.c:        session->dhcp_xid = rand();
+src/bbl_dhcp.c:        session->dhcp_request_timestamp.tv_sec = 0;
+src/bbl_dhcp.c:        session->dhcp_request_timestamp.tv_nsec = 0;
+src/bbl_dhcp.c:        session->dhcp_retry = 0;
+src/bbl_dhcp.c:        session->send_requests |= BBL_SEND_DHCP_REQUEST;
+src/bbl_dhcp.c:        LOG(DHCP, "DHCP (ID: %u) Start DHCP\n", session->session_id);
+src/bbl_dhcp.c:    if(session->dhcp_state == BBL_DHCP_BOUND) {
+src/bbl_dhcp.c:        session->dhcp_xid = rand();
+src/bbl_dhcp.c:        session->dhcp_request_timestamp.tv_sec = 0;
+src/bbl_dhcp.c:        session->dhcp_request_timestamp.tv_nsec = 0;
+src/bbl_dhcp.c:        session->dhcp_state = BBL_DHCP_RENEWING;
+src/bbl_dhcp.c:        session->dhcp_retry = 0;
+src/bbl_dhcp.c:        session->send_requests |= BBL_SEND_DHCP_REQUEST;
+src/bbl_dhcp.c:    LOG(DHCP, "DHCP (ID: %u) Lease expired\n", session->session_id);
+src/bbl_dhcp.c:    if(session->dhcp_state <= BBL_DHCP_INIT) {
+src/bbl_dhcp.c:    if(dhcp->header->xid != session->dhcp_xid) {
+src/bbl_dhcp.c:            session->stats.dhcp_rx_offer++;
+src/bbl_dhcp.c:            LOG(DHCP, "DHCP (ID: %u) DHCP-Offer received\n", session->session_id);
+src/bbl_dhcp.c:            session->stats.dhcp_rx_ack++;
+src/bbl_dhcp.c:            LOG(DHCP, "DHCP (ID: %u) DHCP-ACK received\n", session->session_id);
+src/bbl_dhcp.c:            session->stats.dhcp_rx_nak++;
+src/bbl_dhcp.c:            LOG(DHCP, "DHCP (ID: %u) DHCP-NAK received\n", session->session_id);
+src/bbl_dhcp.c:    switch(session->dhcp_state) {
+src/bbl_dhcp.c:                session->dhcp_state = BBL_DHCP_REQUESTING;
+src/bbl_dhcp.c:                session->dhcp_address = dhcp->header->yiaddr;
+src/bbl_dhcp.c:                session->dhcp_server = dhcp->header->siaddr;
+src/bbl_dhcp.c:                session->dhcp_server_identifier = dhcp->server_identifier;
+src/bbl_dhcp.c:                memcpy(session->dhcp_server_mac, eth->src, ETH_ADDR_LEN);
+src/bbl_dhcp.c:                session->dhcp_lease_time = dhcp->lease_time;
+src/bbl_dhcp.c:                session->dhcp_lease_timestamp.tv_sec = eth->timestamp.tv_sec;
+src/bbl_dhcp.c:                session->dhcp_lease_timestamp.tv_nsec = eth->timestamp.tv_nsec;
+src/bbl_dhcp.c:                if(!(session->dhcp_address && session->dhcp_server_identifier && session->dhcp_lease_time)) {
+src/bbl_dhcp.c:                    LOG(ERROR, "DHCP (ID: %u) Invalid DHCP-Offer!\n", session->session_id);
+src/bbl_dhcp.c:                timer_add(&g_ctx->timer_root, &session->timer_dhcp_t2, "DHCP T2", session->dhcp_lease_time, 0, session, &bbl_dhcp_s2);
+src/bbl_dhcp.c:                session->dhcp_request_timestamp.tv_sec = 0;
+src/bbl_dhcp.c:                session->dhcp_request_timestamp.tv_nsec = 0;
+src/bbl_dhcp.c:                session->dhcp_retry = 0;
+src/bbl_dhcp.c:                session->send_requests |= BBL_SEND_DHCP_REQUEST;
+src/bbl_dhcp.c:                session->dhcp_address = dhcp->header->yiaddr;
+src/bbl_dhcp.c:                session->dhcp_server = dhcp->header->siaddr;
+src/bbl_dhcp.c:                session->dhcp_server_identifier = dhcp->server_identifier;
+src/bbl_dhcp.c:                session->dhcp_lease_time = dhcp->lease_time;
+src/bbl_dhcp.c:                session->dhcp_lease_timestamp.tv_sec = eth->timestamp.tv_sec;
+src/bbl_dhcp.c:                session->dhcp_lease_timestamp.tv_nsec = eth->timestamp.tv_nsec;
+src/bbl_dhcp.c:                if(!(session->dhcp_address && session->dhcp_server_identifier && session->dhcp_lease_time)) {
+src/bbl_dhcp.c:                    LOG(ERROR, "DHCP (ID: %u) Invalid DHCP-ACK!\n", session->session_id);
+src/bbl_dhcp.c:                if(session->dhcp_address != session->ip_address) {
+src/bbl_dhcp.c:                    session->version++;
+src/bbl_dhcp.c:                    LOG(IP, "IPv4 (ID: %u) address %s\n", session->session_id,
+src/bbl_dhcp.c:                        format_ipv4_address(&session->dhcp_address));
+src/bbl_dhcp.c:                session->ip_address = session->dhcp_address;
+src/bbl_dhcp.c:                    session->ip_netmask = dhcp->netmask;
+src/bbl_dhcp.c:                    session->peer_ip_address = dhcp->router;
+src/bbl_dhcp.c:                    LOG(ERROR, "DHCP (ID: %u) Missing router-option in DHCP-ACK!\n", session->session_id);
+src/bbl_dhcp.c:                    session->dns1 = dhcp->dns1;
+src/bbl_dhcp.c:                    session->dns2 = dhcp->dns2;
+src/bbl_dhcp.c:                    if(session->dhcp_host_name) {
+src/bbl_dhcp.c:                        free(session->dhcp_host_name);
+src/bbl_dhcp.c:                    session->dhcp_host_name = calloc(1, dhcp->host_name_len +1);
+src/bbl_dhcp.c:                    strncpy(session->dhcp_host_name, dhcp->host_name, dhcp->host_name_len);
+src/bbl_dhcp.c:                    if(session->dhcp_domain_name) {
+src/bbl_dhcp.c:                        free(session->dhcp_domain_name);
+src/bbl_dhcp.c:                    session->dhcp_domain_name = calloc(1, dhcp->domain_name_len +1);
+src/bbl_dhcp.c:                    strncpy(session->dhcp_domain_name, dhcp->domain_name, dhcp->domain_name_len);
+src/bbl_dhcp.c:                session->dhcp_t1 = 0.5 * session->dhcp_lease_time; if(!session->dhcp_t1) session->dhcp_t1 = 1;
+src/bbl_dhcp.c:                session->dhcp_t2 = 0.875 * session->dhcp_lease_time; if(!session->dhcp_t2) session->dhcp_t2 = 1;
+src/bbl_dhcp.c:                session->send_requests &= ~BBL_SEND_DHCP_REQUEST;
+src/bbl_dhcp.c:                if(!session->dhcp_established) {
+src/bbl_dhcp.c:                    session->dhcp_established = true;
+src/bbl_dhcp.c:                session->dhcp_state = BBL_DHCP_BOUND;
+src/bbl_dhcp.c:                timer_add(&g_ctx->timer_root, &session->timer_dhcp_t1, "DHCP T1", session->dhcp_t1, 0, session, &bbl_dhcp_s1);
+src/bbl_dhcp.c:                timer_add(&g_ctx->timer_root, &session->timer_dhcp_t2, "DHCP T2", session->dhcp_t2, 0, session, &bbl_dhcp_s2);
+src/bbl_dhcp.c:                session->send_requests |= BBL_SEND_ARP_REQUEST;
+src/bbl_dhcp.c:                session->dhcp_state = BBL_DHCP_BOUND;
+src/bbl_dhcp.c:                session->dhcp_address = dhcp->header->yiaddr;
+src/bbl_dhcp.c:                session->dhcp_server = dhcp->header->siaddr;
+src/bbl_dhcp.c:                session->dhcp_server_identifier = dhcp->server_identifier;
+src/bbl_dhcp.c:                session->dhcp_lease_time = dhcp->lease_time;
+src/bbl_dhcp.c:                session->dhcp_lease_timestamp.tv_sec = eth->timestamp.tv_sec;
+src/bbl_dhcp.c:                session->dhcp_lease_timestamp.tv_nsec = eth->timestamp.tv_nsec;
+src/bbl_dhcp.c:                if(!(session->dhcp_address && session->dhcp_server_identifier && session->dhcp_lease_time)) {
+src/bbl_dhcp.c:                    LOG(ERROR, "DHCP (ID: %u) Invalid DHCP-ACK!\n", session->session_id);
+src/bbl_dhcp.c:                session->dhcp_t1 = 0.5 * session->dhcp_lease_time; if(!session->dhcp_t1) session->dhcp_t1 = 1;
+src/bbl_dhcp.c:                session->dhcp_t2 = 0.875 * session->dhcp_lease_time; if(!session->dhcp_t2) session->dhcp_t2 = 1;
+src/bbl_dhcp.c:                timer_add(&g_ctx->timer_root, &session->timer_dhcp_t1, "DHCP T1", session->dhcp_t1, 0, session, &bbl_dhcp_s1);
+src/bbl_dhcp.c:                timer_add(&g_ctx->timer_root, &session->timer_dhcp_t2, "DHCP T2", session->dhcp_t2, 0, session, &bbl_dhcp_s2);
+src/bbl_dhcp.c:                session->send_requests |= BBL_SEND_ARP_REQUEST;
+src/bbl_dhcp.c:            session->dhcp_state = BBL_DHCP_INIT;
+src/bbl_dhcp.c:            if(session->session_state == BBL_TERMINATING) {
+src/bbl_dhcpv6.c:    if(session->dhcpv6_state == BBL_DHCP_DISABLED) {
+src/bbl_dhcpv6.c:    LOG(DHCP, "DHCP (ID: %u) Stop DHCPv6\n", session->session_id);
+src/bbl_dhcpv6.c:    if(session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_dhcpv6.c:        session->ipv6_prefix.len = 0;
+src/bbl_dhcpv6.c:        memset(session->ipv6_address, 0x0, IPV6_ADDR_LEN);
+src/bbl_dhcpv6.c:        ENABLE_ENDPOINT(session->endpoint.ipv6);
+src/bbl_dhcpv6.c:    session->delegated_ipv6_prefix.len = 0;
+src/bbl_dhcpv6.c:    memset(session->delegated_ipv6_address, 0x0, IPV6_ADDR_LEN);
+src/bbl_dhcpv6.c:    ENABLE_ENDPOINT(session->endpoint.ipv6pd);
+src/bbl_dhcpv6.c:    timer_del(session->timer_dhcpv6);
+src/bbl_dhcpv6.c:    timer_del(session->timer_dhcpv6_t1);
+src/bbl_dhcpv6.c:    timer_del(session->timer_dhcpv6_t2);
+src/bbl_dhcpv6.c:    session->version++;
+src/bbl_dhcpv6.c:    session->dhcpv6_state = BBL_DHCP_INIT;
+src/bbl_dhcpv6.c:    session->dhcpv6_ia_na_option_len = 0;
+src/bbl_dhcpv6.c:    session->dhcpv6_ia_pd_option_len = 0;
+src/bbl_dhcpv6.c:    session->dhcpv6_t1 = 0;
+src/bbl_dhcpv6.c:    session->dhcpv6_t2 = 0;
+src/bbl_dhcpv6.c:    memset(session->dhcpv6_dns1, 0x0, IPV6_ADDR_LEN);
+src/bbl_dhcpv6.c:    memset(session->dhcpv6_dns2, 0x0, IPV6_ADDR_LEN);
+src/bbl_dhcpv6.c:    memset(session->dhcpv6_server_duid, 0x0, DHCPV6_BUFFER);
+src/bbl_dhcpv6.c:    session->dhcpv6_server_duid_len = 0;
+src/bbl_dhcpv6.c:    session->dhcpv6_lease_time = 0;
+src/bbl_dhcpv6.c:    session->dhcpv6_lease_timestamp.tv_sec = 0;
+src/bbl_dhcpv6.c:    session->dhcpv6_lease_timestamp.tv_nsec = 0;
+src/bbl_dhcpv6.c:    session->dhcpv6_request_timestamp.tv_sec = 0;
+src/bbl_dhcpv6.c:    session->dhcpv6_request_timestamp.tv_nsec = 0;
+src/bbl_dhcpv6.c:    if(session->dhcpv6_established && g_ctx->dhcpv6_established) {
+src/bbl_dhcpv6.c:    session->dhcpv6_established = false;
+src/bbl_dhcpv6.c:    if(session->dhcpv6_requested && g_ctx->dhcpv6_requested) {
+src/bbl_dhcpv6.c:    session->dhcpv6_requested = false;
+src/bbl_dhcpv6.c:    if(!session->dhcpv6_requested) {
+src/bbl_dhcpv6.c:        session->dhcpv6_requested = true;
+src/bbl_dhcpv6.c:        session->dhcpv6_state = BBL_DHCP_SELECTING;
+src/bbl_dhcpv6.c:        session->dhcpv6_xid = rand() & 0xffffff;
+src/bbl_dhcpv6.c:           session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_dhcpv6.c:            session->dhcpv6_ia_na_iaid = g_dhcpv6_iaid++;
+src/bbl_dhcpv6.c:            session->dhcpv6_ia_pd_iaid = g_dhcpv6_iaid++;
+src/bbl_dhcpv6.c:        session->dhcpv6_retry = 0;
+src/bbl_dhcpv6.c:        session->send_requests |= BBL_SEND_DHCPV6_REQUEST;
+src/bbl_dhcpv6.c:        LOG(DHCP, "DHCPv6 (ID: %u) Start DHCPv6\n", session->session_id);
+src/bbl_dhcpv6.c:    if(session->dhcpv6_state == BBL_DHCP_BOUND) {
+src/bbl_dhcpv6.c:        session->dhcpv6_xid = rand() & 0xffffff;
+src/bbl_dhcpv6.c:        session->dhcpv6_request_timestamp.tv_sec = 0;
+src/bbl_dhcpv6.c:        session->dhcpv6_request_timestamp.tv_nsec = 0;
+src/bbl_dhcpv6.c:        session->dhcpv6_state = BBL_DHCP_RENEWING;
+src/bbl_dhcpv6.c:        session->dhcpv6_retry = 0;
+src/bbl_dhcpv6.c:        session->send_requests |= BBL_SEND_DHCPV6_REQUEST;
+src/bbl_dhcpv6.c:    LOG(DHCP, "DHCPv6 (ID: %u) Lease expired\n", session->session_id);
+src/bbl_dhcpv6.c:            session->session_id, dhcpv6->ia_na_status_code, 
+src/bbl_dhcpv6.c:    if(session->dhcpv6_ia_na_iaid && !dhcpv6->ia_na_address) {
+src/bbl_dhcpv6.c:        LOG(DHCP, "DHCPv6 (ID: %u) missing IA_NA address\n", session->session_id);
+src/bbl_dhcpv6.c:            session->session_id, dhcpv6->ia_pd_status_code, 
+src/bbl_dhcpv6.c:    if(session->dhcpv6_ia_pd_iaid && !(dhcpv6->ia_pd_prefix && dhcpv6->ia_pd_prefix->len)) {
+src/bbl_dhcpv6.c:        LOG(DHCP, "DHCPv6 (ID: %u) missing IA_PD prefix\n", session->session_id);
+src/bbl_dhcpv6.c:    bbl_access_interface_s *interface = session->access_interface;
+src/bbl_dhcpv6.c:    if(session->dhcpv6_state <= BBL_DHCP_INIT) {
+src/bbl_dhcpv6.c:    if(dhcpv6->xid != session->dhcpv6_xid) {
+src/bbl_dhcpv6.c:        memcpy(session->dhcpv6_server_duid, dhcpv6->server_duid, dhcpv6->server_duid_len);
+src/bbl_dhcpv6.c:        session->dhcpv6_server_duid_len = dhcpv6->server_duid_len;
+src/bbl_dhcpv6.c:        memcpy(session->dhcpv6_ia_na_option, dhcpv6->ia_na_option, dhcpv6->ia_na_option_len);
+src/bbl_dhcpv6.c:        session->dhcpv6_ia_na_option_len = dhcpv6->ia_na_option_len;
+src/bbl_dhcpv6.c:        memcpy(session->dhcpv6_ia_pd_option, dhcpv6->ia_pd_option, dhcpv6->ia_pd_option_len);
+src/bbl_dhcpv6.c:        session->dhcpv6_ia_pd_option_len = dhcpv6->ia_pd_option_len;
+src/bbl_dhcpv6.c:        LOG(DHCP, "DHCPv6 (ID: %u) DHCPv6-Reply received\n", session->session_id);
+src/bbl_dhcpv6.c:        session->stats.dhcpv6_rx_reply++;
+src/bbl_dhcpv6.c:        if(session->dhcpv6_state == BBL_DHCP_RELEASE) {
+src/bbl_dhcpv6.c:            session->dhcpv6_state = BBL_DHCP_INIT;
+src/bbl_dhcpv6.c:            if(session->session_state == BBL_TERMINATING) {
+src/bbl_dhcpv6.c:        if(!session->dhcpv6_established) {
+src/bbl_dhcpv6.c:            session->dhcpv6_established = true;
+src/bbl_dhcpv6.c:                memcpy(&session->dhcpv6_dns1, dhcpv6->dns1, IPV6_ADDR_LEN);
+src/bbl_dhcpv6.c:                    memcpy(&session->dhcpv6_dns2, dhcpv6->dns2, IPV6_ADDR_LEN);
+src/bbl_dhcpv6.c:            if(session->access_type == ACCESS_TYPE_IPOE && dhcpv6->ia_na_address) {
+src/bbl_dhcpv6.c:                if(dhcpv6->ia_na_valid_lifetime) session->dhcpv6_lease_time = dhcpv6->ia_na_valid_lifetime;
+src/bbl_dhcpv6.c:                if(dhcpv6->ia_na_t1) session->dhcpv6_t1 = dhcpv6->ia_na_t1;
+src/bbl_dhcpv6.c:                if(dhcpv6->ia_na_t2) session->dhcpv6_t2 = dhcpv6->ia_na_t2;
+src/bbl_dhcpv6.c:                memcpy(&session->ipv6_address, dhcpv6->ia_na_address, sizeof(ipv6addr_t));
+src/bbl_dhcpv6.c:                memcpy(&session->ipv6_prefix.address, dhcpv6->ia_na_address, sizeof(ipv6addr_t));
+src/bbl_dhcpv6.c:                session->ipv6_prefix.len = 128;
+src/bbl_dhcpv6.c:                session->version++;
+src/bbl_dhcpv6.c:                LOG(IP, "IPv6 (ID: %u) DHCPv6 IA_NA address %s/128\n", session->session_id,
+src/bbl_dhcpv6.c:                    format_ipv6_address(&session->ipv6_address));
+src/bbl_dhcpv6.c:                if(dhcpv6->ia_pd_valid_lifetime) session->dhcpv6_lease_time = dhcpv6->ia_pd_valid_lifetime;
+src/bbl_dhcpv6.c:                if(dhcpv6->ia_pd_t1) session->dhcpv6_t1 = dhcpv6->ia_pd_t1;
+src/bbl_dhcpv6.c:                if(dhcpv6->ia_pd_t2) session->dhcpv6_t2 = dhcpv6->ia_pd_t2;
+src/bbl_dhcpv6.c:                memcpy(&session->delegated_ipv6_prefix, dhcpv6->ia_pd_prefix, sizeof(ipv6_prefix));
+src/bbl_dhcpv6.c:                *(uint64_t*)&session->delegated_ipv6_address[0] = *(uint64_t*)session->delegated_ipv6_prefix.address;
+src/bbl_dhcpv6.c:                session->delegated_ipv6_address[15] = 0x01;
+src/bbl_dhcpv6.c:                if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_dhcpv6.c:                    ACTIVATE_ENDPOINT(session->endpoint.ipv6pd);
+src/bbl_dhcpv6.c:                session->version++;
+src/bbl_dhcpv6.c:                LOG(IP, "IPv6 (ID: %u) DHCPv6 IA_PD prefix %s/%d\n", session->session_id,
+src/bbl_dhcpv6.c:                    format_ipv6_address(&session->delegated_ipv6_prefix.address), session->delegated_ipv6_prefix.len);
+src/bbl_dhcpv6.c:        session->send_requests &= ~BBL_SEND_DHCPV6_REQUEST;
+src/bbl_dhcpv6.c:        session->dhcpv6_lease_timestamp.tv_sec = eth->timestamp.tv_sec;
+src/bbl_dhcpv6.c:        session->dhcpv6_lease_timestamp.tv_nsec = eth->timestamp.tv_nsec;
+src/bbl_dhcpv6.c:        session->dhcpv6_state = BBL_DHCP_BOUND;
+src/bbl_dhcpv6.c:        if(session->dhcpv6_t1) {
+src/bbl_dhcpv6.c:            timer_add(&g_ctx->timer_root, &session->timer_dhcpv6_t1, "DHCPv6 T1", 
+src/bbl_dhcpv6.c:                      session->dhcpv6_t1, 0, session, &bbl_dhcpv6_s1);
+src/bbl_dhcpv6.c:        if(session->dhcpv6_t2) {
+src/bbl_dhcpv6.c:            timer_add(&g_ctx->timer_root, &session->timer_dhcpv6_t2, "DHCPv6 T2", 
+src/bbl_dhcpv6.c:                      session->dhcpv6_t2, 0, session, &bbl_dhcpv6_s2);
+src/bbl_dhcpv6.c:        if(session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_dhcpv6.c:            session->send_requests |= BBL_SEND_ICMPV6_RS;
+src/bbl_dhcpv6.c:        LOG(DHCP, "DHCPv6 (ID: %u) DHCPv6-Advertise received\n", session->session_id);
+src/bbl_dhcpv6.c:        session->stats.dhcpv6_rx_advertise++;
+src/bbl_dhcpv6.c:        session->dhcpv6_state = BBL_DHCP_REQUESTING;
+src/bbl_dhcpv6.c:        session->dhcpv6_retry = 0;
+src/bbl_dhcpv6.c:        session->send_requests |= BBL_SEND_DHCPV6_REQUEST;
+src/bbl_http_client.c:        case HTTP_CLIENT_SESSION_DOWN: return "session-down";
+src/bbl_http_client.c:            client->session->session_id, client->config->name);
+src/bbl_http_client.c:            client->session->session_id, client->config->name, client->request);
+src/bbl_http_client.c:            client->session->session_id, client->config->name, 
+src/bbl_http_client.c:            client->session->session_id, client->config->name, client->response);
+src/bbl_http_client.c:            client->session->session_id, config->name, config->url,
+src/bbl_http_client.c:            client->session->session_id, config->name, config->url,
+src/bbl_http_client.c:            client->session->session_id, config->name);
+src/bbl_http_client.c:    if(session->session_state == BBL_ESTABLISHED) {
+src/bbl_http_client.c:    if(session->session_state == BBL_ESTABLISHED) {
+src/bbl_http_client.c:                    client->session->session_id, config->name);
+src/bbl_http_client.c:                    client->session->session_id, config->name);
+src/bbl_http_client.c:    if(!session->netif.state) {
+src/bbl_http_client.c:    client->next = session->http_client;
+src/bbl_http_client.c:    session->http_client = client;
+src/bbl_http_client.c:    uint16_t http_client_group_id = session->access_config->http_client_group_id;
+src/bbl_http_client.c:        "session-id", client->session->session_id,
+src/bbl_http_client.c:            client = session->http_client;
+src/bbl_http_client.c:            client = session->http_client;
+src/bbl_http_client.c:            client = session->http_client;
+src/bbl_http_client.c:            client = session->http_client;
+src/bbl_igmp.c:        session->session_id,
+src/bbl_igmp.c:            session->igmp_robustness = igmp->robustness;
+src/bbl_igmp.c:                group = &session->igmp_groups[i];
+src/bbl_igmp.c:                group = &session->igmp_groups[i];
+src/bbl_igmp.c:            session->send_requests |= BBL_SEND_IGMP;
+src/bbl_igmp.c:        /* session-id is mandatory */
+src/bbl_igmp.c:        return bbl_ctrl_status(fd, "error", 400, "missing session-id");
+src/bbl_igmp.c:            if(!session->igmp_groups[i].zapping) {
+src/bbl_igmp.c:                if(session->igmp_groups[i].group == group_address) {
+src/bbl_igmp.c:                    group = &session->igmp_groups[i];
+src/bbl_igmp.c:                } else if(session->igmp_groups[i].state == IGMP_GROUP_IDLE) {
+src/bbl_igmp.c:                    group = &session->igmp_groups[i];
+src/bbl_igmp.c:        group->robustness_count = session->igmp_robustness;
+src/bbl_igmp.c:        session->send_requests |= BBL_SEND_IGMP;
+src/bbl_igmp.c:            session->session_id, format_ipv4_address(&group->group));
+src/bbl_igmp.c:                    group = &session->igmp_groups[i2];
+src/bbl_igmp.c:                    group->robustness_count = session->igmp_robustness;
+src/bbl_igmp.c:                        session->session_id, format_ipv4_address(&group->group));
+src/bbl_igmp.c:                    session->send_requests |= BBL_SEND_IGMP;
+src/bbl_igmp.c:        /* session-id is mandatory */
+src/bbl_igmp.c:        return bbl_ctrl_status(fd, "error", 400, "missing session-id");
+src/bbl_igmp.c:            if(session->igmp_groups[i].group == group_address) {
+src/bbl_igmp.c:                group = &session->igmp_groups[i];
+src/bbl_igmp.c:        group->robustness_count = session->igmp_robustness;
+src/bbl_igmp.c:        session->send_requests |= BBL_SEND_IGMP;
+src/bbl_igmp.c:            session->session_id, format_ipv4_address(&group->group));
+src/bbl_igmp.c:                group = &session->igmp_groups[i2];
+src/bbl_igmp.c:                group->robustness_count = session->igmp_robustness;
+src/bbl_igmp.c:                    session->session_id, format_ipv4_address(&group->group));
+src/bbl_igmp.c:                session->send_requests |= BBL_SEND_IGMP;
+src/bbl_igmp.c:        /* session-id is mandatory */
+src/bbl_igmp.c:        return bbl_ctrl_status(fd, "error", 400, "missing session-id");
+src/bbl_igmp.c:            group = &session->igmp_groups[i];
+src/bbl_interactive.c:            wprintw(stats_win, "\n     State: %s \n", session_state_string(session->session_state));
+src/bbl_interactive.c:            if(session->username) {
+src/bbl_interactive.c:                wprintw(stats_win, "  Username: %s \n", session->username);
+src/bbl_interactive.c:            if(session->agent_remote_id) {
+src/bbl_interactive.c:                wprintw(stats_win, "       ARI: %s \n", session->agent_remote_id);
+src/bbl_interactive.c:            if(session->agent_remote_id) {
+src/bbl_interactive.c:                wprintw(stats_win, "       ACI: %s \n", session->agent_circuit_id);
+src/bbl_interactive.c:            if(session->connections_status_message || session->reply_message) {
+src/bbl_interactive.c:                if(session->reply_message) {
+src/bbl_interactive.c:                    wprintw(stats_win, "  Reply-Message: %s \n", session->reply_message);
+src/bbl_interactive.c:                if(session->connections_status_message) {
+src/bbl_interactive.c:                    wprintw(stats_win, "  Connection-Status-Message: %s \n", session->connections_status_message);
+src/bbl_interactive.c:                session->stats.packets_tx, session->stats.rate_packets_tx.avg,
+src/bbl_interactive.c:                session->stats.rate_bytes_tx.avg * 8 / 1000);
+src/bbl_interactive.c:                session->stats.packets_rx, session->stats.rate_packets_rx.avg,
+src/bbl_interactive.c:                session->stats.rate_bytes_rx.avg * 8 / 1000);
+src/bbl_interactive.c:            if(session->streams.head) {
+src/bbl_interactive.c:                bbl_stream_s *stream = session->streams.head;
+src/bbl_l2tp.c:        if(l2tp_session->key.session_id) {
+src/bbl_l2tp.c:                       l2tp_session->tunnel->server->host_name, l2tp_session->tunnel->tunnel_id, l2tp_session->key.session_id);
+src/bbl_l2tp.c:            CIRCLEQ_REMOVE(&l2tp_session->tunnel->session_qhead, l2tp_session, session_qnode);
+src/bbl_l2tp.c:        dict_remove(g_ctx->l2tp_session_dict, &l2tp_session->key);
+src/bbl_l2tp.c:        if(l2tp_session->pppoe_session) {
+src/bbl_l2tp.c:            l2tp_session->pppoe_session->l2tp_session = NULL;
+src/bbl_l2tp.c:        if(l2tp_session->proxy_auth_name) free(l2tp_session->proxy_auth_name);
+src/bbl_l2tp.c:        if(l2tp_session->proxy_auth_challenge) free(l2tp_session->proxy_auth_challenge);
+src/bbl_l2tp.c:        if(l2tp_session->proxy_auth_response) free(l2tp_session->proxy_auth_response);
+src/bbl_l2tp.c:        if(l2tp_session->peer_called_number) free(l2tp_session->peer_called_number);
+src/bbl_l2tp.c:        if(l2tp_session->peer_calling_number) free(l2tp_session->peer_calling_number);
+src/bbl_l2tp.c:        if(l2tp_session->peer_sub_address) free(l2tp_session->peer_sub_address);
+src/bbl_l2tp.c:        l2tp.session_id = l2tp_session->peer_session_id;
+src/bbl_l2tp.c:    bbl_l2tp_tunnel_s *l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_l2tp.c:    l2tp.session_id = l2tp_session->peer_session_id;
+src/bbl_l2tp.c:        l2tp_session->stats.data_tx++;
+src/bbl_l2tp.c:            l2tp_session->stats.data_ipv4_tx++;
+src/bbl_l2tp.c:            l2tp_session->state = BBL_L2TP_SESSION_MAX;
+src/bbl_l2tp.c:            l2tp_session->tunnel = l2tp_tunnel;
+src/bbl_l2tp.c:            l2tp_session->key.session_id = 0;
+src/bbl_l2tp.c:                l2tp_session->key.tunnel_id = g_ctx->next_tunnel_id++;
+src/bbl_l2tp.c:                if(l2tp_session->key.tunnel_id == 0) continue; /* skip tunnel 0 */
+src/bbl_l2tp.c:                search = dict_search(g_ctx->l2tp_session_dict, &l2tp_session->key);
+src/bbl_l2tp.c:            l2tp_tunnel->tunnel_id = l2tp_session->key.tunnel_id;
+src/bbl_l2tp.c:            result = dict_insert(g_ctx->l2tp_session_dict, &l2tp_session->key);
+src/bbl_l2tp.c:    l2tp_session->tunnel = l2tp_tunnel;
+src/bbl_l2tp.c:    l2tp_session->state = BBL_L2TP_SESSION_WAIT_CONN;
+src/bbl_l2tp.c:    l2tp_session->key.tunnel_id = l2tp_tunnel->tunnel_id;
+src/bbl_l2tp.c:        l2tp_session->key.session_id = l2tp_tunnel->next_session_id++;
+src/bbl_l2tp.c:        if(l2tp_session->key.session_id == 0) continue; /* skip tunnel 0 */
+src/bbl_l2tp.c:        search = dict_search(g_ctx->l2tp_session_dict, &l2tp_session->key);
+src/bbl_l2tp.c:    result = dict_insert(g_ctx->l2tp_session_dict, &l2tp_session->key);
+src/bbl_l2tp.c:    bbl_l2tp_tunnel_s *l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_l2tp.c:        l2tp_session->result_code = 2;
+src/bbl_l2tp.c:        l2tp_session->error_code = 6;
+src/bbl_l2tp.c:        l2tp_session->error_message = "decode error";
+src/bbl_l2tp.c:    if(l2tp_session->state == BBL_L2TP_SESSION_WAIT_CONN) {
+src/bbl_l2tp.c:        l2tp_session->state = BBL_L2TP_SESSION_ESTABLISHED;
+src/bbl_l2tp.c:                  l2tp_session->key.session_id);
+src/bbl_l2tp.c:    bbl_l2tp_tunnel_s *l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_l2tp.c:    l2tp_session->state = BBL_L2TP_SESSION_TERMINATED;
+src/bbl_l2tp.c:            l2tp_session->key.session_id);
+src/bbl_l2tp.c:    if(l2tp_session->state != BBL_L2TP_SESSION_ESTABLISHED) {
+src/bbl_l2tp.c:    l2tp_session->stats.data_rx++;
+src/bbl_l2tp.c:            lcp_rx->padding = l2tp_session->tunnel->server->lcp_padding;
+src/bbl_l2tp.c:                l2tp_session->disconnect_code = 3;
+src/bbl_l2tp.c:                l2tp_session->disconnect_protocol = 0;
+src/bbl_l2tp.c:                l2tp_session->disconnect_direction = 1;
+src/bbl_l2tp.c:                bbl_l2tp_send(l2tp_session->tunnel, l2tp_session, L2TP_MESSAGE_CDN);
+src/bbl_l2tp.c:                L2TP_REPLY_MESSAGE, l2tp_session->key.tunnel_id, l2tp_session->key.session_id);
+src/bbl_l2tp.c:                L2TP_REPLY_MESSAGE, l2tp_session->key.tunnel_id, l2tp_session->key.session_id);
+src/bbl_l2tp.c:                    if(l2tp_session->ipcp_state == BBL_PPP_LOCAL_ACK) {
+src/bbl_l2tp.c:                        l2tp_session->ipcp_state = BBL_PPP_OPENED;
+src/bbl_l2tp.c:                        l2tp_session->ipcp_state = BBL_PPP_PEER_ACK;
+src/bbl_l2tp.c:                if(l2tp_session->ipcp_state == BBL_PPP_PEER_ACK) {
+src/bbl_l2tp.c:                    l2tp_session->ipcp_state = BBL_PPP_OPENED;
+src/bbl_l2tp.c:                    l2tp_session->ipcp_state = BBL_PPP_LOCAL_ACK;
+src/bbl_l2tp.c:                if(l2tp_session->ip6cp_state == BBL_PPP_LOCAL_ACK) {
+src/bbl_l2tp.c:                    l2tp_session->ip6cp_state = BBL_PPP_OPENED;
+src/bbl_l2tp.c:                    l2tp_session->ip6cp_state = BBL_PPP_PEER_ACK;
+src/bbl_l2tp.c:                if(l2tp_session->ip6cp_state == BBL_PPP_PEER_ACK) {
+src/bbl_l2tp.c:                    l2tp_session->ip6cp_state = BBL_PPP_OPENED;
+src/bbl_l2tp.c:                    l2tp_session->ip6cp_state = BBL_PPP_LOCAL_ACK;
+src/bbl_l2tp.c:            l2tp_session->stats.data_ipv4_rx++;
+src/bbl_l2tp.c:        l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_l2tp.c:                        if(l2tp_session->key.session_id) {
+src/bbl_l2tp.c:                        if(l2tp_session->key.session_id) {
+src/bbl_l2tp.c:    if(l2tp_session->proxy_auth_response) {
+src/bbl_l2tp.c:        if(l2tp_session->proxy_auth_type == L2TP_PROXY_AUTH_TYPE_PAP) {
+src/bbl_l2tp.c:            proxy_auth_response = (char*)l2tp_session->proxy_auth_response;
+src/bbl_l2tp.c:                     "state", l2tp_session_state_string(l2tp_session->state),
+src/bbl_l2tp.c:                     "tunnel-id", l2tp_session->key.tunnel_id,
+src/bbl_l2tp.c:                     "session-id", l2tp_session->key.session_id,
+src/bbl_l2tp.c:                     "peer-tunnel-id", l2tp_session->tunnel->peer_tunnel_id,
+src/bbl_l2tp.c:                     "peer-session-id", l2tp_session->peer_session_id,
+src/bbl_l2tp.c:                     "peer-proxy-auth-type", l2tp_session->proxy_auth_type,
+src/bbl_l2tp.c:                     "peer-proxy-auth-name", string_or_na(l2tp_session->proxy_auth_name),
+src/bbl_l2tp.c:                     "peer-called-number", string_or_na(l2tp_session->peer_called_number),
+src/bbl_l2tp.c:                     "peer-calling-number", string_or_na(l2tp_session->peer_calling_number),
+src/bbl_l2tp.c:                     "peer-sub-address", string_or_na(l2tp_session->peer_sub_address),
+src/bbl_l2tp.c:                     "peer-tx-bps", l2tp_session->peer_tx_bps,
+src/bbl_l2tp.c:                     "peer-rx-bps", l2tp_session->peer_rx_bps,
+src/bbl_l2tp.c:                     "peer-ari", string_or_na(l2tp_session->peer_ari),
+src/bbl_l2tp.c:                     "peer-aci", string_or_na(l2tp_session->peer_aci),
+src/bbl_l2tp.c:                     "data-packets-rx", l2tp_session->stats.data_rx,
+src/bbl_l2tp.c:                     "data-packets-tx", l2tp_session->stats.data_tx,
+src/bbl_l2tp.c:                     "data-ipv4-packets-rx", l2tp_session->stats.data_ipv4_rx,
+src/bbl_l2tp.c:                     "data-ipv4-packets-tx", l2tp_session->stats.data_ipv4_tx);
+src/bbl_l2tp.c:    json_unpack(arguments, "{s:i}", "session-id", &l2tp_session_id);
+src/bbl_l2tp.c:            l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_l2tp.c:                if(!l2tp_session->key.session_id) continue; /* skip tunnel session */
+src/bbl_l2tp.c:                    if(!l2tp_session->key.session_id) continue; /* skip tunnel session */
+src/bbl_l2tp.c:        l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_l2tp.c:        l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_l2tp.c:        /* session-id is mandatory */
+src/bbl_l2tp.c:        return bbl_ctrl_status(fd, "error", 400, "missing session-id");
+src/bbl_l2tp.c:        l2tp_session = session->l2tp_session;
+src/bbl_l2tp.c:        l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_l2tp.c:        if(l2tp_session->state != BBL_L2TP_SESSION_ESTABLISHED) {
+src/bbl_l2tp.c:        l2tp_session->result_code = result_code;
+src/bbl_l2tp.c:        l2tp_session->error_code = error_code;
+src/bbl_l2tp.c:        l2tp_session->error_message = error_message;
+src/bbl_l2tp.c:        l2tp_session->disconnect_code = disconnect_code;
+src/bbl_l2tp.c:        l2tp_session->disconnect_protocol = disconnect_protocol;
+src/bbl_l2tp.c:        l2tp_session->disconnect_direction = disconnect_direction;
+src/bbl_l2tp.c:        l2tp_session->disconnect_message = disconnect_message;
+src/bbl_l2tp_avp.c:    if(!l2tp_session->disconnect_code) {
+src/bbl_l2tp_avp.c:    *(uint16_t*)buf = htobe16(l2tp_session->disconnect_code);
+src/bbl_l2tp_avp.c:    *(uint16_t*)buf = htobe16(l2tp_session->disconnect_protocol);
+src/bbl_l2tp_avp.c:    *buf = l2tp_session->disconnect_direction;
+src/bbl_l2tp_avp.c:    if(l2tp_session->disconnect_message) {
+src/bbl_l2tp_avp.c:        memcpy(buf, l2tp_session->disconnect_message, strlen(l2tp_session->disconnect_message));
+src/bbl_l2tp_avp.c:        BUMP_WRITE_BUFFER(buf, len, strlen(l2tp_session->disconnect_message));
+src/bbl_l2tp_avp.c:        avp_len += strlen(l2tp_session->disconnect_message);
+src/bbl_l2tp_avp.c:                        l2tp_session->peer_session_id = be16toh(*(uint16_t*)avp.value);
+src/bbl_l2tp_avp.c:                        l2tp_session->peer_call_serial_number = be32toh(*(uint32_t*)avp.value);
+src/bbl_l2tp_avp.c:                        l2tp_session->peer_framing = be32toh(*(uint32_t*)avp.value);
+src/bbl_l2tp_avp.c:                        l2tp_session->peer_bearer = be32toh(*(uint32_t*)avp.value);
+src/bbl_l2tp_avp.c:                        if(!l2tp_session->peer_called_number && avp.len) {
+src/bbl_l2tp_avp.c:                            l2tp_session->peer_called_number = malloc(avp.len + 1);
+src/bbl_l2tp_avp.c:                            memcpy(l2tp_session->peer_called_number, avp.value, avp.len);
+src/bbl_l2tp_avp.c:                            *(l2tp_session->peer_called_number + avp.len) = '\0';
+src/bbl_l2tp_avp.c:                        if(!l2tp_session->peer_calling_number && avp.len) {
+src/bbl_l2tp_avp.c:                            l2tp_session->peer_calling_number = malloc(avp.len + 1);
+src/bbl_l2tp_avp.c:                            memcpy(l2tp_session->peer_calling_number, avp.value, avp.len);
+src/bbl_l2tp_avp.c:                            *(l2tp_session->peer_calling_number + avp.len) = '\0';
+src/bbl_l2tp_avp.c:                        if(!l2tp_session->peer_sub_address && avp.len) {
+src/bbl_l2tp_avp.c:                            l2tp_session->peer_sub_address = malloc(avp.len + 1);
+src/bbl_l2tp_avp.c:                            memcpy(l2tp_session->peer_sub_address, avp.value, avp.len);
+src/bbl_l2tp_avp.c:                            *(l2tp_session->peer_sub_address + avp.len) = '\0';
+src/bbl_l2tp_avp.c:                        l2tp_session->peer_tx_bps = be32toh(*(uint32_t*)avp.value);
+src/bbl_l2tp_avp.c:                        l2tp_session->peer_rx_bps = be32toh(*(uint32_t*)avp.value);
+src/bbl_l2tp_avp.c:                        l2tp_session->peer_physical_channel_id = be32toh(*(uint32_t*)avp.value);
+src/bbl_l2tp_avp.c:                        l2tp_session->peer_private_group_id = be32toh(*(uint32_t*)avp.value);
+src/bbl_l2tp_avp.c:                        l2tp_session->data_sequencing = true;
+src/bbl_l2tp_avp.c:                        l2tp_session->proxy_auth_type = be16toh(*(uint16_t*)avp.value);
+src/bbl_l2tp_avp.c:                        if(!l2tp_session->proxy_auth_name && avp.len) {
+src/bbl_l2tp_avp.c:                            l2tp_session->proxy_auth_name = malloc(avp.len + 1);
+src/bbl_l2tp_avp.c:                            memcpy(l2tp_session->proxy_auth_name, avp.value, avp.len);
+src/bbl_l2tp_avp.c:                            *(l2tp_session->proxy_auth_name + avp.len) = '\0';
+src/bbl_l2tp_avp.c:                            l2tp_session->proxy_auth_name_len = avp.len;
+src/bbl_l2tp_avp.c:                        if(!l2tp_session->proxy_auth_challenge && avp.len) {
+src/bbl_l2tp_avp.c:                            l2tp_session->proxy_auth_challenge = malloc(avp.len);
+src/bbl_l2tp_avp.c:                            memcpy(l2tp_session->proxy_auth_challenge, avp.value, avp.len);
+src/bbl_l2tp_avp.c:                            l2tp_session->proxy_auth_challenge_len = avp.len;
+src/bbl_l2tp_avp.c:                        l2tp_session->proxy_auth_id = be16toh(*(uint16_t*)avp.value);
+src/bbl_l2tp_avp.c:                        if(!l2tp_session->proxy_auth_response && avp.len) {
+src/bbl_l2tp_avp.c:                            l2tp_session->proxy_auth_response = malloc(avp.len + 1);
+src/bbl_l2tp_avp.c:                            memcpy(l2tp_session->proxy_auth_response, avp.value, avp.len);
+src/bbl_l2tp_avp.c:                            *(l2tp_session->proxy_auth_response + avp.len) = '\0';
+src/bbl_l2tp_avp.c:                            l2tp_session->proxy_auth_response_len = avp.len;
+src/bbl_l2tp_avp.c:                        l2tp_session->connect_speed_update_enabled = true;
+src/bbl_l2tp_avp.c:                        if(!l2tp_session->peer_aci && avp.len) {
+src/bbl_l2tp_avp.c:                            l2tp_session->peer_aci = malloc(avp.len + 1);
+src/bbl_l2tp_avp.c:                            memcpy(l2tp_session->peer_aci, avp.value, avp.len);
+src/bbl_l2tp_avp.c:                            *(l2tp_session->peer_aci + avp.len) = '\0';
+src/bbl_l2tp_avp.c:                        if(!l2tp_session->peer_ari && avp.len) {
+src/bbl_l2tp_avp.c:                            l2tp_session->peer_ari = malloc(avp.len + 1);
+src/bbl_l2tp_avp.c:                            memcpy(l2tp_session->peer_ari, avp.value, avp.len);
+src/bbl_l2tp_avp.c:                            *(l2tp_session->peer_ari + avp.len) = '\0';
+src/bbl_l2tp_avp.c:                            if(l2tp_session->connect_speed_update_enabled && l2tp_session->state == BBL_L2TP_SESSION_ESTABLISHED) {
+src/bbl_l2tp_avp.c:                                l2tp_session->peer_tx_bps = be32toh(*(uint32_t*)(avp.value+4));
+src/bbl_l2tp_avp.c:                                l2tp_session->peer_rx_bps = be32toh(*(uint32_t*)(avp.value+8));
+src/bbl_l2tp_avp.c:                avp.value = (void*)(&l2tp_session->key.session_id);
+src/bbl_l2tp_avp.c:                avp.value = (void*)(&l2tp_session->key.session_id);
+src/bbl_l2tp_avp.c:                                                l2tp_session->result_code,
+src/bbl_l2tp_avp.c:                                                l2tp_session->error_code,
+src/bbl_l2tp_avp.c:                                                l2tp_session->error_message);
+src/bbl_network.c:                     "tx-packets-session-ipv4", interface->stats.session_ipv4_tx,
+src/bbl_network.c:                     "tx-pps-session-ipv4", interface->stats.rate_session_ipv4_tx.avg,
+src/bbl_network.c:                     "rx-packets-session-ipv4", interface->stats.session_ipv4_rx,
+src/bbl_network.c:                     "rx-pps-session-ipv4", interface->stats.rate_session_ipv4_rx.avg,
+src/bbl_network.c:                     "rx-loss-packets-session-ipv4", interface->stats.session_ipv4_loss,
+src/bbl_network.c:                     "tx-packets-session-ipv6", interface->stats.session_ipv6_tx,
+src/bbl_network.c:                     "tx-pps-session-ipv6", interface->stats.rate_session_ipv6_tx.avg,
+src/bbl_network.c:                     "rx-packets-session-ipv6", interface->stats.session_ipv6_rx,
+src/bbl_network.c:                     "rx-pps-session-ipv6", interface->stats.rate_session_ipv6_rx.avg,
+src/bbl_network.c:                     "rx-loss-packets-session-ipv6", interface->stats.session_ipv6_loss,
+src/bbl_network.c:                     "tx-packets-session-ipv6pd", interface->stats.session_ipv6pd_tx,
+src/bbl_network.c:                     "tx-pps-session-ipv6pd", interface->stats.rate_session_ipv6pd_tx.avg,
+src/bbl_network.c:                     "rx-packets-session-ipv6pd", interface->stats.session_ipv6pd_rx,
+src/bbl_network.c:                     "rx-pps-session-ipv6pd", interface->stats.rate_session_ipv6pd_rx.avg,
+src/bbl_network.c:                     "rx-loss-packets-session-ipv6pd", interface->stats.session_ipv6pd_loss,
+src/bbl_session.c:    bbl_stream_s *stream = session->streams.head;
+src/bbl_session.c:    bbl_access_interface_s *interface = session->access_interface;
+src/bbl_session.c:    bbl_access_interface_s *interface = session->access_interface;
+src/bbl_session.c:    if(session->session_state == BBL_ESTABLISHED ||
+src/bbl_session.c:       session->session_state == BBL_PPP_NETWORK) {
+src/bbl_session.c:            if(session->ipcp_state == BBL_PPP_CLOSED) {
+src/bbl_session.c:                session->ipcp_state = BBL_PPP_INIT;
+src/bbl_session.c:                session->ipcp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_IPCP_REQUEST;
+src/bbl_session.c:            if(session->ip6cp_state == BBL_PPP_CLOSED) {
+src/bbl_session.c:                session->ip6cp_state = BBL_PPP_INIT;
+src/bbl_session.c:                session->ip6cp_request_code = PPP_CODE_CONF_REQUEST;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_IP6CP_REQUEST;
+src/bbl_session.c:    if(session->session_state == BBL_ESTABLISHED ||
+src/bbl_session.c:       session->session_state == BBL_PPP_NETWORK) {
+src/bbl_session.c:            if(session->ipcp_state == BBL_PPP_OPENED) {
+src/bbl_session.c:                session->ipcp_state = BBL_PPP_TERMINATE;
+src/bbl_session.c:                session->ipcp_request_code = PPP_CODE_TERM_REQUEST;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_IPCP_REQUEST;
+src/bbl_session.c:                session->ip_address = 0;
+src/bbl_session.c:                session->peer_ip_address = 0;
+src/bbl_session.c:                session->dns1 = 0;
+src/bbl_session.c:                session->dns2 = 0;
+src/bbl_session.c:            if(session->ip6cp_state == BBL_PPP_OPENED) {
+src/bbl_session.c:                session->ip6cp_state = BBL_PPP_TERMINATE;
+src/bbl_session.c:                session->ip6cp_request_code = PPP_CODE_TERM_REQUEST;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_IP6CP_REQUEST;
+src/bbl_session.c:                session->ipv6_prefix.len = 0;
+src/bbl_session.c:                session->icmpv6_ra_received = false;
+src/bbl_session.c:                memset(session->ipv6_dns1, 0x0, IPV6_ADDR_LEN);
+src/bbl_session.c:                memset(session->ipv6_dns2, 0x0, IPV6_ADDR_LEN);
+src/bbl_session.c:    bbl_compute_avg_rate(&session->stats.rate_packets_tx, session->stats.packets_tx);
+src/bbl_session.c:    bbl_compute_avg_rate(&session->stats.rate_packets_rx, session->stats.packets_rx);
+src/bbl_session.c:    bbl_compute_avg_rate(&session->stats.rate_bytes_tx, session->stats.bytes_tx);
+src/bbl_session.c:    bbl_compute_avg_rate(&session->stats.rate_bytes_rx, session->stats.bytes_rx);
+src/bbl_session.c:            if(session->ipcp_state == BBL_PPP_OPENED) {
+src/bbl_session.c:            if(session->ip6cp_state == BBL_PPP_OPENED) {
+src/bbl_session.c:            session->lcp_request_code = PPP_CODE_TERM_REQUEST;
+src/bbl_session.c:            session->lcp_options_len = 0;
+src/bbl_session.c:            session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_session.c:            session->lcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:            if(session->ipcp_state > BBL_PPP_DISABLED) {
+src/bbl_session.c:                session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:            if(session->ip6cp_state > BBL_PPP_DISABLED) {
+src/bbl_session.c:                session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:            session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl_session.c:            if(!(session->dhcp_state == BBL_DHCP_DISABLED || 
+src/bbl_session.c:                 session->dhcp_state == BBL_DHCP_RELEASE)) {
+src/bbl_session.c:                session->dhcp_state = BBL_DHCP_RELEASE;
+src/bbl_session.c:                session->dhcp_xid = rand();
+src/bbl_session.c:                session->dhcp_request_timestamp.tv_sec = 0;
+src/bbl_session.c:                session->dhcp_request_timestamp.tv_nsec = 0;
+src/bbl_session.c:                session->dhcp_retry = 0;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_DHCP_REQUEST;
+src/bbl_session.c:            if(!(session->dhcpv6_state == BBL_DHCP_DISABLED || 
+src/bbl_session.c:                 session->dhcpv6_state == BBL_DHCP_RELEASE)) {
+src/bbl_session.c:                session->dhcpv6_state = BBL_DHCP_RELEASE;
+src/bbl_session.c:                session->dhcpv6_xid = rand() & 0xffffff;
+src/bbl_session.c:                session->dhcpv6_request_timestamp.tv_sec = 0;
+src/bbl_session.c:                session->dhcpv6_request_timestamp.tv_nsec = 0;
+src/bbl_session.c:                session->dhcpv6_retry = 0;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_DHCPV6_REQUEST;
+src/bbl_session.c:            if(session->dhcp_state != BBL_DHCP_DISABLED) {
+src/bbl_session.c:            if(session->dhcpv6_state != BBL_DHCP_DISABLED) {
+src/bbl_session.c:    switch(session->session_state) {
+src/bbl_session.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_session.c:    } else if(session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_session.c: * @param session_id session-id
+src/bbl_session.c:    if(session->username) {
+src/bbl_session.c:        free(session->username);
+src/bbl_session.c:        session->username = NULL;
+src/bbl_session.c:    if(session->password) {
+src/bbl_session.c:        free(session->password);
+src/bbl_session.c:        session->password = NULL;
+src/bbl_session.c:    if(session->agent_circuit_id) {
+src/bbl_session.c:        free(session->agent_circuit_id);
+src/bbl_session.c:        session->agent_circuit_id = NULL;
+src/bbl_session.c:    if(session->agent_remote_id) {
+src/bbl_session.c:        free(session->agent_remote_id);
+src/bbl_session.c:        session->agent_remote_id = NULL;
+src/bbl_session.c:    if(session->access_aggregation_circuit_id) {
+src/bbl_session.c:        free(session->access_aggregation_circuit_id);
+src/bbl_session.c:        session->access_aggregation_circuit_id = NULL;
+src/bbl_session.c:    if(session->cfm_ma_name) {
+src/bbl_session.c:        free(session->cfm_ma_name);
+src/bbl_session.c:        session->cfm_ma_name = NULL;
+src/bbl_session.c:    if(session->pppoe_ac_cookie) {
+src/bbl_session.c:        free(session->pppoe_ac_cookie);
+src/bbl_session.c:        session->pppoe_ac_cookie = NULL;
+src/bbl_session.c:    session->pppoe_ac_cookie_len = 0;
+src/bbl_session.c:        if(session->pppoe_service_name) {
+src/bbl_session.c:            free(session->pppoe_service_name);
+src/bbl_session.c:            session->pppoe_service_name = NULL;
+src/bbl_session.c:        session->pppoe_service_name_len = 0;
+src/bbl_session.c:    if(session->reply_message) {
+src/bbl_session.c:        free(session->reply_message);
+src/bbl_session.c:        session->reply_message = NULL;
+src/bbl_session.c:    if(session->connections_status_message) {
+src/bbl_session.c:        free(session->connections_status_message);
+src/bbl_session.c:        session->connections_status_message = NULL;
+src/bbl_session.c:    memset(&session->server_mac, 0xff, ETH_ADDR_LEN); /* init with broadcast MAC */
+src/bbl_session.c:    session->version++;
+src/bbl_session.c:    session->reconnect_delay = 0;
+src/bbl_session.c:    session->reconnect_disabled = false;
+src/bbl_session.c:    timer_del(session->timer_reconnect);
+src/bbl_session.c:    session->pppoe_retries = 0;
+src/bbl_session.c:    session->lcp_retries = 0;
+src/bbl_session.c:    session->lcp_options_len = 0;
+src/bbl_session.c:    session->lcp_response_code = 0;
+src/bbl_session.c:    session->lcp_request_code = 0;
+src/bbl_session.c:    session->auth_protocol = 0;
+src/bbl_session.c:    session->auth_retries = 0;
+src/bbl_session.c:    session->ipcp_retries = 0;
+src/bbl_session.c:    session->ipcp_request_dns1 = g_ctx->config.ipcp_request_dns1;
+src/bbl_session.c:    session->ipcp_request_dns2 = g_ctx->config.ipcp_request_dns2;
+src/bbl_session.c:    session->ip6cp_retries = 0;
+src/bbl_session.c:    session->pppoe_session_id = 0;
+src/bbl_session.c:    if(session->pppoe_ac_cookie) {
+src/bbl_session.c:        free(session->pppoe_ac_cookie);
+src/bbl_session.c:        session->pppoe_ac_cookie = NULL;
+src/bbl_session.c:    session->pppoe_ac_cookie_len = 0;
+src/bbl_session.c:        if(session->pppoe_service_name) {
+src/bbl_session.c:            free(session->pppoe_service_name);
+src/bbl_session.c:            session->pppoe_service_name = NULL;
+src/bbl_session.c:        session->pppoe_service_name_len = 0;
+src/bbl_session.c:    session->mru = session->access_config->ppp_mru;
+src/bbl_session.c:    session->peer_mru = 0;
+src/bbl_session.c:    session->peer_magic_number = 0;
+src/bbl_session.c:    session->ip_address = 0;
+src/bbl_session.c:    session->peer_ip_address = 0;
+src/bbl_session.c:    session->dns1 = 0;
+src/bbl_session.c:    session->dns2 = 0;
+src/bbl_session.c:    session->ipv6_prefix.len = 0;
+src/bbl_session.c:    session->delegated_ipv6_prefix.len = 0;
+src/bbl_session.c:    session->arp_resolved = false;
+src/bbl_session.c:    session->icmpv6_ra_received = false;
+src/bbl_session.c:    if(session->dhcpv6_state > BBL_DHCP_DISABLED) {
+src/bbl_session.c:        session->dhcpv6_state = BBL_DHCP_INIT;
+src/bbl_session.c:    session->dhcpv6_requested = false;
+src/bbl_session.c:    session->dhcpv6_established = false;
+src/bbl_session.c:    session->dhcpv6_ia_na_option_len = 0;
+src/bbl_session.c:    session->dhcpv6_ia_pd_option_len = 0;
+src/bbl_session.c:    memset(session->ipv6_address, 0x0, IPV6_ADDR_LEN);
+src/bbl_session.c:    memset(session->delegated_ipv6_address, 0x0, IPV6_ADDR_LEN);
+src/bbl_session.c:    memset(session->ipv6_dns1, 0x0, IPV6_ADDR_LEN);
+src/bbl_session.c:    memset(session->ipv6_dns2, 0x0, IPV6_ADDR_LEN);
+src/bbl_session.c:    memset(session->dhcpv6_dns1, 0x0, IPV6_ADDR_LEN);
+src/bbl_session.c:    memset(session->dhcpv6_dns2, 0x0, IPV6_ADDR_LEN);
+src/bbl_session.c:    session->zapping_joined_group = NULL;
+src/bbl_session.c:    session->zapping_leaved_group = NULL;
+src/bbl_session.c:    session->zapping_count = 0;
+src/bbl_session.c:    session->zapping_view_start_time.tv_sec = 0;
+src/bbl_session.c:    session->zapping_view_start_time.tv_nsec = 0;
+src/bbl_session.c:    if(session->reply_message) {
+src/bbl_session.c:        free(session->reply_message);
+src/bbl_session.c:        session->reply_message = NULL;
+src/bbl_session.c:    if(session->connections_status_message) {
+src/bbl_session.c:        free(session->connections_status_message);
+src/bbl_session.c:        session->connections_status_message = NULL;
+src/bbl_session.c:    session->l2tp = false;
+src/bbl_session.c:    if(session->l2tp_session &&
+src/bbl_session.c:       session->l2tp_session->pppoe_session == session) {
+src/bbl_session.c:        session->l2tp_session->pppoe_session = NULL;
+src/bbl_session.c:    session->l2tp_session = NULL;
+src/bbl_session.c:    if(g_ctx->stats.session_traffic_flows_verified >= session->session_traffic.flows_verified) {
+src/bbl_session.c:        g_ctx->stats.session_traffic_flows_verified -= session->session_traffic.flows_verified;
+src/bbl_session.c:    session->session_traffic.flows_verified = 0;
+src/bbl_session.c:    ENABLE_ENDPOINT(session->endpoint.ipv4);
+src/bbl_session.c:    ENABLE_ENDPOINT(session->endpoint.ipv6);
+src/bbl_session.c:    ENABLE_ENDPOINT(session->endpoint.ipv6pd);
+src/bbl_session.c:    bbl_stream_reset(session->session_traffic.ipv4_up);
+src/bbl_session.c:    bbl_stream_reset(session->session_traffic.ipv4_down);
+src/bbl_session.c:    bbl_stream_reset(session->session_traffic.ipv6_up);
+src/bbl_session.c:    bbl_stream_reset(session->session_traffic.ipv6_down);
+src/bbl_session.c:    bbl_stream_reset(session->session_traffic.ipv6pd_up);
+src/bbl_session.c:    bbl_stream_reset(session->session_traffic.ipv6pd_down);
+src/bbl_session.c:    session->stats.igmp_rx = 0;
+src/bbl_session.c:    session->stats.igmp_tx = 0;
+src/bbl_session.c:    session->stats.min_join_delay = 0;
+src/bbl_session.c:    session->stats.avg_join_delay = 0;
+src/bbl_session.c:    session->stats.max_join_delay = 0;
+src/bbl_session.c:    session->stats.min_leave_delay = 0;
+src/bbl_session.c:    session->stats.avg_leave_delay = 0;
+src/bbl_session.c:    session->stats.max_leave_delay = 0;
+src/bbl_session.c:    session->stats.mc_old_rx_after_first_new = 0;
+src/bbl_session.c:    session->stats.mc_rx = 0;
+src/bbl_session.c:    session->stats.mc_loss = 0;
+src/bbl_session.c:    session->stats.mc_not_received = 0;
+src/bbl_session.c:    session->stats.icmp_rx = 0;
+src/bbl_session.c:    session->stats.icmp_tx = 0;
+src/bbl_session.c:    session->stats.icmpv6_rx = 0;
+src/bbl_session.c:    session->stats.icmpv6_tx = 0;
+src/bbl_session.c:    if(g_teardown || session->session_state != BBL_TERMINATED) {
+src/bbl_session.c:    session->session_state = BBL_IDLE;
+src/bbl_session.c:    session_state_t old_state = session->session_state;
+src/bbl_session.c:        session->session_state = new_state;
+src/bbl_session.c:        session->version++;
+src/bbl_session.c:        assert(session->session_state > BBL_IDLE && session->session_state < BBL_MAX);
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv4);
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv6);
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv6pd);
+src/bbl_session.c:            if(session->ipcp_state > BBL_PPP_DISABLED) {
+src/bbl_session.c:                session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:            if(session->ip6cp_state > BBL_PPP_DISABLED) {
+src/bbl_session.c:                session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv4);
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv6);
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv6pd);
+src/bbl_session.c:            if(session->dhcp_established) {
+src/bbl_session.c:                session->dhcp_established = false;
+src/bbl_session.c:            if(session->dhcp_requested) {
+src/bbl_session.c:                session->dhcp_requested = false;
+src/bbl_session.c:            if(session->dhcpv6_established) {
+src/bbl_session.c:                session->dhcpv6_established = false;
+src/bbl_session.c:            if(session->dhcpv6_requested) {
+src/bbl_session.c:                session->dhcpv6_requested = false;
+src/bbl_session.c:            timer_del(session->timer_arp);
+src/bbl_session.c:            timer_del(session->timer_padi);
+src/bbl_session.c:            timer_del(session->timer_padr);
+src/bbl_session.c:            timer_del(session->timer_lcp);
+src/bbl_session.c:            timer_del(session->timer_lcp_echo);
+src/bbl_session.c:            timer_del(session->timer_auth);
+src/bbl_session.c:            timer_del(session->timer_ipcp);
+src/bbl_session.c:            timer_del(session->timer_ip6cp);
+src/bbl_session.c:            timer_del(session->timer_dhcp_retry);
+src/bbl_session.c:            timer_del(session->timer_dhcp_t1);
+src/bbl_session.c:            timer_del(session->timer_dhcp_t2);
+src/bbl_session.c:            timer_del(session->timer_dhcpv6);
+src/bbl_session.c:            timer_del(session->timer_dhcpv6_t1);
+src/bbl_session.c:            timer_del(session->timer_dhcpv6_t2);
+src/bbl_session.c:            timer_del(session->timer_igmp);
+src/bbl_session.c:            timer_del(session->timer_zapping);
+src/bbl_session.c:            timer_del(session->timer_icmpv6);
+src/bbl_session.c:            timer_del(session->timer_session);
+src/bbl_session.c:            timer_del(session->timer_reconnect);
+src/bbl_session.c:            if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_session.c:                session->lcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:                if(session->ipcp_state > BBL_PPP_DISABLED) {
+src/bbl_session.c:                    session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:                if(session->ip6cp_state > BBL_PPP_DISABLED) {
+src/bbl_session.c:                    session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv4);
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv6);
+src/bbl_session.c:            ENABLE_ENDPOINT(session->endpoint.ipv6pd);
+src/bbl_session.c:                session->stats.flapped++;
+src/bbl_session.c:                if(!session->reconnect_disabled && 
+src/bbl_session.c:                   ((session->access_type == ACCESS_TYPE_PPPOE && g_ctx->config.pppoe_reconnect) || 
+src/bbl_session.c:                    (session->access_type == ACCESS_TYPE_IPOE && g_ctx->config.sessions_reconnect))) {
+src/bbl_session.c:                    if(!session->reconnect_delay) {
+src/bbl_session.c:                        session->reconnect_delay = 1;
+src/bbl_session.c:                    timer_add(&g_ctx->timer_root, &session->timer_reconnect, "RECONNECT", 
+src/bbl_session.c:                              session->reconnect_delay, 0, session, &bbl_session_reconnect_job);
+src/bbl_session.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_session.c:        switch(session->session_state) {
+src/bbl_session.c:                session->lcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:                if(session->ipcp_state > BBL_PPP_DISABLED) {
+src/bbl_session.c:                    session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:                if(session->ip6cp_state > BBL_PPP_DISABLED) {
+src/bbl_session.c:                    session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:                session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl_session.c:                session->lcp_request_code = PPP_CODE_TERM_REQUEST;
+src/bbl_session.c:                session->lcp_options_len = 0;
+src/bbl_session.c:                session->lcp_state = BBL_PPP_TERMINATE;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_session.c:        switch(session->dhcp_state) {
+src/bbl_session.c:                session->dhcp_state = BBL_DHCP_INIT;
+src/bbl_session.c:                session->dhcp_state = BBL_DHCP_RELEASE;
+src/bbl_session.c:                session->dhcp_xid = rand();
+src/bbl_session.c:                session->dhcp_request_timestamp.tv_sec = 0;
+src/bbl_session.c:                session->dhcp_request_timestamp.tv_nsec = 0;
+src/bbl_session.c:                session->dhcp_retry = 0;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_DHCP_REQUEST;
+src/bbl_session.c:        switch(session->dhcpv6_state) {
+src/bbl_session.c:                session->dhcpv6_state = BBL_DHCP_INIT;
+src/bbl_session.c:                session->dhcpv6_state = BBL_DHCP_RELEASE;
+src/bbl_session.c:                session->dhcpv6_xid = rand() & 0xffffff;
+src/bbl_session.c:                session->dhcpv6_request_timestamp.tv_sec = 0;
+src/bbl_session.c:                session->dhcpv6_request_timestamp.tv_nsec = 0;
+src/bbl_session.c:                session->dhcpv6_retry = 0;
+src/bbl_session.c:                session->send_requests |= BBL_SEND_DHCPV6_REQUEST;
+src/bbl_session.c:        s = replace_substring(source, "{session-global}", snum1);
+src/bbl_session.c:        memset(&session->server_mac, 0xff, ETH_ADDR_LEN); /* init with broadcast MAC */
+src/bbl_session.c:        memset(&session->dhcp_server_mac, 0xff, ETH_ADDR_LEN); /* init with broadcast MAC */
+src/bbl_session.c:        session->session_id = i; /* BNG Blaster internal session identifier */
+src/bbl_session.c:        session->session_group_id = access_config->session_group_id;
+src/bbl_session.c:        session->access_type = access_config->access_type;
+src/bbl_session.c:        session->access_interface = access_config->access_interface;
+src/bbl_session.c:        session->network_interface = bbl_network_interface_get(access_config->network_interface);
+src/bbl_session.c:        session->vlan_key.ifindex = access_config->access_interface->ifindex;
+src/bbl_session.c:        session->vlan_key.outer_vlan_id= access_config->access_outer_vlan;
+src/bbl_session.c:        session->vlan_key.inner_vlan_id = access_config->access_inner_vlan;
+src/bbl_session.c:        session->access_third_vlan = access_config->access_third_vlan;
+src/bbl_session.c:        session->access_config = access_config;
+src/bbl_session.c:        session->client_mac[0] = 0x02;
+src/bbl_session.c:        session->client_mac[1] = 0x00;
+src/bbl_session.c:        session->client_mac[2] = g_ctx->config.mac_modifier;
+src/bbl_session.c:        session->client_mac[3] = i>>16;
+src/bbl_session.c:        session->client_mac[4] = i>>8;
+src/bbl_session.c:        session->client_mac[5] = i;
+src/bbl_session.c:        ((uint8_t *)&session->ip6cp_ipv6_identifier)[0] = session->client_mac[0];
+src/bbl_session.c:        ((uint8_t *)&session->ip6cp_ipv6_identifier)[1] = session->client_mac[1];
+src/bbl_session.c:        ((uint8_t *)&session->ip6cp_ipv6_identifier)[2] = session->client_mac[2];
+src/bbl_session.c:        ((uint8_t *)&session->ip6cp_ipv6_identifier)[3] = 0xFF;
+src/bbl_session.c:        ((uint8_t *)&session->ip6cp_ipv6_identifier)[4] = 0xFE;
+src/bbl_session.c:        ((uint8_t *)&session->ip6cp_ipv6_identifier)[5] = session->client_mac[3];
+src/bbl_session.c:        ((uint8_t *)&session->ip6cp_ipv6_identifier)[6] = session->client_mac[4];
+src/bbl_session.c:        ((uint8_t *)&session->ip6cp_ipv6_identifier)[7] = session->client_mac[5];
+src/bbl_session.c:        session->link_local_ipv6_address[0] = 0xfe;
+src/bbl_session.c:        session->link_local_ipv6_address[1] = 0x80;
+src/bbl_session.c:        session->link_local_ipv6_address[8] = 0xff;
+src/bbl_session.c:        session->link_local_ipv6_address[9] = 0xff;
+src/bbl_session.c:        session->link_local_ipv6_address[10] = 0xff;
+src/bbl_session.c:        session->link_local_ipv6_address[11] = 0xff;
+src/bbl_session.c:        session->link_local_ipv6_address[12] = 0xff;
+src/bbl_session.c:        session->link_local_ipv6_address[13] = session->client_mac[3];
+src/bbl_session.c:        session->link_local_ipv6_address[14] = session->client_mac[4];
+src/bbl_session.c:        session->link_local_ipv6_address[15] = session->client_mac[5];
+src/bbl_session.c:        session->dhcpv6_duid[1] = 3;
+src/bbl_session.c:        session->dhcpv6_duid[3] = 1;
+src/bbl_session.c:        memcpy(&session->dhcpv6_duid[4], session->client_mac, ETH_ADDR_LEN);
+src/bbl_session.c:        update_strings(&session->username, access_config->username, NULL, NULL);
+src/bbl_session.c:        update_strings(&session->password, access_config->password, NULL, NULL);
+src/bbl_session.c:        update_strings(&session->agent_circuit_id, access_config->agent_circuit_id, NULL, NULL);
+src/bbl_session.c:        update_strings(&session->agent_remote_id, access_config->agent_remote_id, NULL, NULL);
+src/bbl_session.c:        update_strings(&session->access_aggregation_circuit_id, access_config->access_aggregation_circuit_id, NULL, NULL);
+src/bbl_session.c:            session->cfm_cc = true;
+src/bbl_session.c:            session->cfm_level = access_config->cfm_level;
+src/bbl_session.c:            session->cfm_ma_id = access_config->cfm_ma_id;
+src/bbl_session.c:            update_strings(&session->cfm_ma_name, access_config->cfm_ma_name, NULL, NULL);
+src/bbl_session.c:        session->rate_up = access_config->rate_up;
+src/bbl_session.c:        session->rate_down = access_config->rate_down;
+src/bbl_session.c:        session->dsl_type = access_config->dsl_type;
+src/bbl_session.c:                    session->access_line_profile = access_line_profile;
+src/bbl_session.c:                    if(session->rate_up == 0) {
+src/bbl_session.c:                        session->rate_up = access_line_profile->act_up;
+src/bbl_session.c:                    if(session->rate_down == 0) {
+src/bbl_session.c:                        session->rate_down = access_line_profile->act_down;
+src/bbl_session.c:                    if(session->dsl_type == 0) {
+src/bbl_session.c:                        session->dsl_type = access_line_profile->dsl_type;
+src/bbl_session.c:        session->igmp_autostart = access_config->igmp_autostart;
+src/bbl_session.c:        session->igmp_version = access_config->igmp_version;
+src/bbl_session.c:        session->igmp_robustness = 2; /* init robustness with 2 */
+src/bbl_session.c:        session->zapping_group_max = be32toh(g_ctx->config.igmp_group) + ((g_ctx->config.igmp_group_count - 1) * be32toh(g_ctx->config.igmp_group_iter));
+src/bbl_session.c:        if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_session.c:            session->mru = access_config->ppp_mru;
+src/bbl_session.c:            session->magic_number = htobe32(i);
+src/bbl_session.c:            session->lcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:                session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:                session->ipcp_request_dns1 = g_ctx->config.ipcp_request_dns1;
+src/bbl_session.c:                session->ipcp_request_dns2 = g_ctx->config.ipcp_request_dns2;
+src/bbl_session.c:                session->endpoint.ipv4 = ENDPOINT_ENABLED;
+src/bbl_session.c:                session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_session.c:                session->endpoint.ipv6 = ENDPOINT_ENABLED;
+src/bbl_session.c:                    session->dhcpv6_state = BBL_DHCP_INIT;
+src/bbl_session.c:                    session->endpoint.ipv6pd = ENDPOINT_ENABLED;
+src/bbl_session.c:                session->pppoe_service_name = (uint8_t*)g_ctx->config.pppoe_service_name;
+src/bbl_session.c:                session->pppoe_service_name_len = strlen(g_ctx->config.pppoe_service_name);
+src/bbl_session.c:                session->pppoe_host_uniq = htobe64(i);
+src/bbl_session.c:        } else if(session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_session.c:                session->endpoint.ipv4 = ENDPOINT_ENABLED;
+src/bbl_session.c:                    session->ip_address = access_config->static_ip;
+src/bbl_session.c:                    session->peer_ip_address = access_config->static_gateway;
+src/bbl_session.c:                    session->dhcp_state = BBL_DHCP_INIT;
+src/bbl_session.c:                    session->endpoint.ipv4 = ENDPOINT_DISABLED;
+src/bbl_session.c:                session->endpoint.ipv6 = ENDPOINT_ENABLED;
+src/bbl_session.c:                    session->dhcpv6_state = BBL_DHCP_INIT;
+src/bbl_session.c:                    session->endpoint.ipv6pd = ENDPOINT_ENABLED;
+src/bbl_session.c:        session->access_interface = access_config->access_interface;
+src/bbl_session.c:        session->network_interface = bbl_network_interface_get(access_config->network_interface);
+src/bbl_session.c:            session->session_state = BBL_IDLE;
+src/bbl_session.c:            session->session_state = BBL_TERMINATED;
+src/bbl_session.c:        if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_session.c:            result = dict_insert(g_ctx->vlan_session_dict, &session->vlan_key);
+src/bbl_session.c:        session->streams.group_id = access_config->stream_group_id;
+src/bbl_session.c:        timer_add_periodic(&g_ctx->timer_root, &session->timer_rate, "Rate Computation", 1, 0, session, &bbl_session_rate_job);
+src/bbl_session.c:            timer_add_periodic(&g_ctx->timer_root, &session->timer_monkey, "MONKEY", 1, 1337, session, &bbl_session_monkey_job);
+src/bbl_session.c:        session_id = session->session_id;
+src/bbl_session.c:    if(session->access_config->ipv4_enable) {
+src/bbl_session.c:        if(session->dhcp_state > BBL_DHCP_DISABLED && session->dhcp_state < BBL_DHCP_BOUND) {
+src/bbl_session.c:        if(!session->arp_resolved) {
+src/bbl_session.c:    if(session->access_config->ipv6_enable) {
+src/bbl_session.c:        if (session->dhcpv6_state > BBL_DHCP_DISABLED && session->dhcpv6_state < BBL_DHCP_BOUND) {
+src/bbl_session.c:        if(!session->icmpv6_ra_received) {
+src/bbl_session.c:    if(session->ip_address) {
+src/bbl_session.c:        ipv4 = format_ipv4_address(&session->ip_address);
+src/bbl_session.c:    if(session->ip_netmask) {
+src/bbl_session.c:        ipv4_netmask = format_ipv4_address(&session->ip_netmask);
+src/bbl_session.c:    if(session->peer_ip_address) {
+src/bbl_session.c:        ipv4_gw = format_ipv4_address(&session->peer_ip_address);
+src/bbl_session.c:    if(session->dns1) {
+src/bbl_session.c:        dns1 = format_ipv4_address(&session->dns1);
+src/bbl_session.c:    if(session->dns2) {
+src/bbl_session.c:        dns2 = format_ipv4_address(&session->dns2);
+src/bbl_session.c:    if(session->ipv6_prefix.len) {
+src/bbl_session.c:        ipv6 = format_ipv6_prefix(&session->ipv6_prefix);
+src/bbl_session.c:    if(session->delegated_ipv6_prefix.len) {
+src/bbl_session.c:        ipv6pd = format_ipv6_prefix(&session->delegated_ipv6_prefix);
+src/bbl_session.c:    if(*(uint64_t*)session->ipv6_dns1) {
+src/bbl_session.c:        ipv6_dns1 = format_ipv6_address(&session->ipv6_dns1);
+src/bbl_session.c:    if(*(uint64_t*)session->ipv6_dns2) {
+src/bbl_session.c:        ipv6_dns2 = format_ipv6_address(&session->ipv6_dns2);
+src/bbl_session.c:    if(*(uint64_t*)session->dhcpv6_dns1) {
+src/bbl_session.c:        dhcpv6_dns1 = format_ipv6_address(&session->dhcpv6_dns1);
+src/bbl_session.c:    if(*(uint64_t*)session->dhcpv6_dns2) {
+src/bbl_session.c:        dhcpv6_dns2 = format_ipv6_address(&session->dhcpv6_dns2);
+src/bbl_session.c:    if(session->session_traffic.flows) {
+src/bbl_session.c:            "total-flows", session->session_traffic.flows,
+src/bbl_session.c:            "verified-flows", session->session_traffic.flows_verified);
+src/bbl_session.c:        if(session->session_traffic.ipv4_down) {
+src/bbl_session.c:            stream = session->session_traffic.ipv4_down;
+src/bbl_session.c:        if(session->session_traffic.ipv4_up) {
+src/bbl_session.c:            stream = session->session_traffic.ipv4_up;
+src/bbl_session.c:        if(session->session_traffic.ipv6_down) {
+src/bbl_session.c:            stream = session->session_traffic.ipv6_down;
+src/bbl_session.c:        if(session->session_traffic.ipv6_up) {
+src/bbl_session.c:            stream = session->session_traffic.ipv6_up;
+src/bbl_session.c:        if(session->session_traffic.ipv6pd_down) {
+src/bbl_session.c:            stream = session->session_traffic.ipv6pd_down;
+src/bbl_session.c:        if(session->session_traffic.ipv6pd_up) {
+src/bbl_session.c:            stream = session->session_traffic.ipv6pd_up;
+src/bbl_session.c:    if(session->a10nsp_session) {
+src/bbl_session.c:            "interface", session->a10nsp_session->a10nsp_interface->name,
+src/bbl_session.c:            "s-vlan", session->a10nsp_session->s_vlan,
+src/bbl_session.c:            "qinq-send", session->a10nsp_session->a10nsp_interface->qinq,
+src/bbl_session.c:            "qinq-received", session->a10nsp_session->qinq_received,
+src/bbl_session.c:            "pppoe-aci", session->a10nsp_session->pppoe_aci,
+src/bbl_session.c:            "pppoe-ari", session->a10nsp_session->pppoe_ari,
+src/bbl_session.c:            "dhcp-aci", session->a10nsp_session->dhcp_aci,
+src/bbl_session.c:            "dhcp-ari", session->a10nsp_session->dhcp_ari,
+src/bbl_session.c:            "dhcpv6-aci", session->a10nsp_session->dhcpv6_aci,
+src/bbl_session.c:            "dhcpv6-ari", session->a10nsp_session->dhcpv6_ari,
+src/bbl_session.c:            "tx-packets", session->a10nsp_session->stats.packets_tx,
+src/bbl_session.c:            "rx-packets", session->a10nsp_session->stats.packets_rx);
+src/bbl_session.c:    if(session->l2tp_session) {
+src/bbl_session.c:        l2tp_session = l2tp_session_json(session->l2tp_session);
+src/bbl_session.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_session.c:            "session-id", session->session_id,
+src/bbl_session.c:            "session-state", session_state_string(session->session_state),
+src/bbl_session.c:            "session-substate", bbl_session_substate_pppoe(session),
+src/bbl_session.c:            "session-version", session->version,
+src/bbl_session.c:            "flapped", session->stats.flapped,
+src/bbl_session.c:            "interface", session->access_interface->name,
+src/bbl_session.c:            "outer-vlan", session->vlan_key.outer_vlan_id,
+src/bbl_session.c:            "inner-vlan", session->vlan_key.inner_vlan_id,
+src/bbl_session.c:            "mac", format_mac_address(session->client_mac),
+src/bbl_session.c:            "username", session->username,
+src/bbl_session.c:            "agent-circuit-id", session->agent_circuit_id,
+src/bbl_session.c:            "agent-remote-id", session->agent_remote_id,
+src/bbl_session.c:            "reply-message", session->reply_message,
+src/bbl_session.c:            "connection-status-message", session->connections_status_message,
+src/bbl_session.c:            "lcp-state", ppp_state_string(session->lcp_state),
+src/bbl_session.c:            "ipcp-state", ppp_state_string(session->ipcp_state),
+src/bbl_session.c:            "ip6cp-state", ppp_state_string(session->ip6cp_state),
+src/bbl_session.c:            "dhcpv6-state", dhcp_state_string(session->dhcpv6_state),
+src/bbl_session.c:            "tx-packets", session->stats.packets_tx,
+src/bbl_session.c:            "rx-packets", session->stats.packets_rx,
+src/bbl_session.c:            "rx-fragmented-packets", session->stats.ipv4_fragmented_rx,
+src/bbl_session.c:            "tx-bytes", session->stats.bytes_tx,
+src/bbl_session.c:            "rx-bytes", session->stats.bytes_rx,
+src/bbl_session.c:            "tx-accounting-packets", session->stats.accounting_packets_tx,
+src/bbl_session.c:            "rx-accounting-packets", session->stats.accounting_packets_rx,
+src/bbl_session.c:            "tx-accounting-bytes", session->stats.accounting_bytes_tx,
+src/bbl_session.c:            "rx-accounting-bytes", session->stats.accounting_bytes_rx,
+src/bbl_session.c:            "tx-igmp", session->stats.igmp_tx,
+src/bbl_session.c:            "rx-igmp", session->stats.igmp_rx,
+src/bbl_session.c:            "tx-icmp", session->stats.icmp_tx,
+src/bbl_session.c:            "rx-icmp", session->stats.icmp_rx,
+src/bbl_session.c:            "tx-icmpv6", session->stats.icmpv6_tx,
+src/bbl_session.c:            "rx-icmpv6", session->stats.icmpv6_rx,
+src/bbl_session.c:            "session-traffic", session_traffic,
+src/bbl_session.c:        if(session->dhcp_lease_timestamp.tv_sec && now.tv_sec > session->dhcp_lease_timestamp.tv_sec) {
+src/bbl_session.c:            seconds = now.tv_sec - session->dhcp_lease_timestamp.tv_sec;
+src/bbl_session.c:        if(seconds <= session->dhcp_lease_time) dhcp_lease_expire = session->dhcp_lease_time - seconds;
+src/bbl_session.c:        if(seconds <= session->dhcp_t1) dhcp_lease_expire_t1 = session->dhcp_t1 - seconds;
+src/bbl_session.c:        if(seconds <= session->dhcp_t2) dhcp_lease_expire_t2 = session->dhcp_t2 - seconds;
+src/bbl_session.c:        if(session->dhcpv6_lease_timestamp.tv_sec && now.tv_sec > session->dhcpv6_lease_timestamp.tv_sec) {
+src/bbl_session.c:            seconds = now.tv_sec - session->dhcpv6_lease_timestamp.tv_sec;
+src/bbl_session.c:        if(seconds <= session->dhcpv6_lease_time) dhcpv6_lease_expire = session->dhcpv6_lease_time - seconds;
+src/bbl_session.c:        if(seconds <= session->dhcpv6_t1) dhcpv6_lease_expire_t1 = session->dhcpv6_t1 - seconds;
+src/bbl_session.c:        if(seconds <= session->dhcpv6_t2) dhcpv6_lease_expire_t2 = session->dhcpv6_t2 - seconds;
+src/bbl_session.c:            "session-id", session->session_id,
+src/bbl_session.c:            "session-state", session_state_string(session->session_state),
+src/bbl_session.c:            "session-substate", bbl_session_substate_ipoe(session),
+src/bbl_session.c:            "session-version", session->version,
+src/bbl_session.c:            "flapped", session->stats.flapped,
+src/bbl_session.c:            "interface", session->access_interface->name,
+src/bbl_session.c:            "outer-vlan", session->vlan_key.outer_vlan_id,
+src/bbl_session.c:            "inner-vlan", session->vlan_key.inner_vlan_id,
+src/bbl_session.c:            "mac", format_mac_address(session->client_mac),
+src/bbl_session.c:            "agent-circuit-id", session->agent_circuit_id,
+src/bbl_session.c:            "agent-remote-id", session->agent_remote_id,
+src/bbl_session.c:            "dhcp-state", dhcp_state_string(session->dhcp_state),
+src/bbl_session.c:            "dhcp-server", format_ipv4_address(&session->dhcp_server_identifier),
+src/bbl_session.c:            "dhcp-lease-time", session->dhcp_lease_time,
+src/bbl_session.c:            "dhcp-tx", session->stats.dhcp_tx,
+src/bbl_session.c:            "dhcp-rx", session->stats.dhcp_rx,
+src/bbl_session.c:            "dhcp-tx-discover", session->stats.dhcp_tx_discover,
+src/bbl_session.c:            "dhcp-rx-offer", session->stats.dhcp_rx_offer,
+src/bbl_session.c:            "dhcp-tx-request", session->stats.dhcp_tx_request,
+src/bbl_session.c:            "dhcp-rx-ack", session->stats.dhcp_rx_ack,
+src/bbl_session.c:            "dhcp-rx-nak", session->stats.dhcp_rx_nak,
+src/bbl_session.c:            "dhcp-tx-release", session->stats.dhcp_tx_release,
+src/bbl_session.c:            "dhcpv6-state", dhcp_state_string(session->dhcpv6_state),
+src/bbl_session.c:            "dhcpv6-lease-time", session->dhcpv6_lease_time,
+src/bbl_session.c:            "dhcpv6-tx", session->stats.dhcpv6_tx,
+src/bbl_session.c:            "dhcpv6-rx", session->stats.dhcpv6_rx,
+src/bbl_session.c:            "dhcpv6-tx-solicit", session->stats.dhcpv6_tx_solicit,
+src/bbl_session.c:            "dhcpv6-rx-advertise", session->stats.dhcpv6_rx_advertise,
+src/bbl_session.c:            "dhcpv6-tx-request", session->stats.dhcpv6_tx_request,
+src/bbl_session.c:            "dhcpv6-rx-reply", session->stats.dhcpv6_rx_reply,
+src/bbl_session.c:            "dhcpv6-tx-renew", session->stats.dhcpv6_tx_renew,
+src/bbl_session.c:            "dhcpv6-tx-release", session->stats.dhcpv6_tx_release,
+src/bbl_session.c:            "tx-packets", session->stats.packets_tx,
+src/bbl_session.c:            "rx-packets", session->stats.packets_rx,
+src/bbl_session.c:            "rx-fragmented-packets", session->stats.ipv4_fragmented_rx,
+src/bbl_session.c:            "tx-bytes", session->stats.bytes_tx,
+src/bbl_session.c:            "rx-bytes", session->stats.bytes_rx,
+src/bbl_session.c:            "tx-accounting-packets", session->stats.accounting_packets_tx,
+src/bbl_session.c:            "rx-accounting-packets", session->stats.accounting_packets_rx,
+src/bbl_session.c:            "tx-accounting-bytes", session->stats.accounting_bytes_tx,
+src/bbl_session.c:            "rx-accounting-bytes", session->stats.accounting_bytes_rx,
+src/bbl_session.c:            "tx-arp", session->stats.arp_tx,
+src/bbl_session.c:            "rx-arp", session->stats.arp_rx,
+src/bbl_session.c:            "tx-igmp", session->stats.igmp_tx,
+src/bbl_session.c:            "rx-igmp", session->stats.igmp_rx,
+src/bbl_session.c:            "tx-icmp", session->stats.icmp_tx,
+src/bbl_session.c:            "rx-icmp", session->stats.icmp_rx,
+src/bbl_session.c:            "tx-icmpv6", session->stats.icmpv6_tx,
+src/bbl_session.c:            "rx-icmpv6", session->stats.icmpv6_rx,
+src/bbl_session.c:            "session-traffic", session_traffic,
+src/bbl_session.c:        if(session->session_state != BBL_ESTABLISHED || 
+src/bbl_session.c:           session->session_traffic.flows != session->session_traffic.flows_verified) {
+src/bbl_session.c:                                     "session-id", session->session_id,
+src/bbl_session.c:                                     "session-state", session_state_string(session->session_state),
+src/bbl_session.c:                                     "session-traffic-flows", session->session_traffic.flows,
+src/bbl_session.c:                                     "session-traffic-flows-verified", session->session_traffic.flows_verified);
+src/bbl_session.c:                             "session-counters",
+src/bbl_session.c:                             "session-traffic-flows", g_ctx->stats.session_traffic_flows,
+src/bbl_session.c:                             "session-traffic-flows-verified", g_ctx->stats.session_traffic_flows_verified,
+src/bbl_session.c:        /* session-id is mandatory */
+src/bbl_session.c:        return bbl_ctrl_status(fd, "error", 400, "missing session-id");
+src/bbl_session.c:                         "session-info", session_json);
+src/bbl_session.c:    if(json_unpack(arguments, "{s:i}", "session-group-id", &session_group_id) == 0) {
+src/bbl_session.c:            return bbl_ctrl_status(fd, "error", 400, "invalid session-group-id");
+src/bbl_session.c:                if(session->session_state == BBL_TERMINATED) {
+src/bbl_session.c:                    session->reconnect_disabled = false;
+src/bbl_session.c:                    session->reconnect_delay = reconnect_delay;
+src/bbl_session.c:                session->reconnect_disabled = true;
+src/bbl_session.c:                if(session_group_id >= 0 && session->session_group_id != session_group_id) {
+src/bbl_session.c:                    /* Skip sessions with wrong session-group-id if present. */
+src/bbl_session.c:                    if(session->session_state == BBL_TERMINATED) {
+src/bbl_session.c:                        session->reconnect_disabled = false;
+src/bbl_session.c:                        session->reconnect_delay = reconnect_delay;
+src/bbl_session.c:                    session->reconnect_disabled = true;
+src/bbl_session.c:    if(json_unpack(arguments, "{s:i}", "session-group-id", &session_group_id) == 0) {
+src/bbl_session.c:            return bbl_ctrl_status(fd, "error", 400, "invalid session-group-id");
+src/bbl_session.c:            if(session_group_id >= 0 && session->session_group_id != session_group_id) {
+src/bbl_session.c:                /* Skip sessions with wrong session-group-id if present. */
+src/bbl_session.c:            if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_session.c:                if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_session.c:    if(json_unpack(arguments, "{s:i}", "session-group-id", &session_group_id) == 0) {
+src/bbl_session.c:            return bbl_ctrl_status(fd, "error", 400, "invalid session-group-id");
+src/bbl_session.c:                if((session_group_id < 0) || session->session_group_id == session_group_id) {
+src/bbl_session.c:    if(json_unpack(arguments, "{s:i}", "session-group-id", &session_group_id) == 0) {
+src/bbl_session.c:            return bbl_ctrl_status(fd, "error", 400, "invalid session-group-id");
+src/bbl_session.c:            if(session_group_id >= 0 && session->session_group_id != session_group_id) {
+src/bbl_session.c:                /* Skip sessions with wrong session-group-id if present. */
+src/bbl_session.c:            if(g_ctx->stats.session_traffic_flows_verified >= session->session_traffic.flows_verified) {
+src/bbl_session.c:                g_ctx->stats.session_traffic_flows_verified -= session->session_traffic.flows_verified;
+src/bbl_session.c:            session->session_traffic.flows_verified = 0;
+src/bbl_session.c:            bbl_stream_reset(session->session_traffic.ipv4_up);
+src/bbl_session.c:            bbl_stream_reset(session->session_traffic.ipv4_down);
+src/bbl_session.c:            bbl_stream_reset(session->session_traffic.ipv6_up);
+src/bbl_session.c:            bbl_stream_reset(session->session_traffic.ipv6_down);
+src/bbl_session.c:            bbl_stream_reset(session->session_traffic.ipv6pd_up);
+src/bbl_session.c:            bbl_stream_reset(session->session_traffic.ipv6pd_down);
+src/bbl_session.c:                             "session-traffic",
+src/bbl_stats.c:            stats->mc_old_rx_after_first_new += session->stats.mc_old_rx_after_first_new;
+src/bbl_stats.c:            stats->mc_not_received += session->stats.mc_not_received;
+src/bbl_stats.c:            if(session->stats.avg_join_delay) {
+src/bbl_stats.c:                stats->avg_join_delay += session->stats.avg_join_delay;
+src/bbl_stats.c:                if(session->stats.max_join_delay > stats->max_join_delay) stats->max_join_delay = session->stats.max_join_delay;
+src/bbl_stats.c:                    if(session->stats.min_join_delay < stats->min_join_delay) stats->min_join_delay = session->stats.min_join_delay;
+src/bbl_stats.c:                    stats->min_join_delay = session->stats.min_join_delay;
+src/bbl_stats.c:            if(session->stats.avg_leave_delay) {
+src/bbl_stats.c:                stats->avg_leave_delay += session->stats.avg_leave_delay;
+src/bbl_stats.c:                if(session->stats.max_leave_delay > stats->max_leave_delay) stats->max_leave_delay = session->stats.max_leave_delay;
+src/bbl_stats.c:                    if(session->stats.min_leave_delay < stats->min_leave_delay) stats->min_leave_delay = session->stats.min_leave_delay;
+src/bbl_stats.c:                    stats->min_leave_delay = session->stats.min_leave_delay;
+src/bbl_stats.c:            stats->join_delay_violations += session->stats.join_delay_violations;
+src/bbl_stats.c:            stats->join_delay_violations_125ms += session->stats.join_delay_violations_125ms;
+src/bbl_stats.c:            stats->join_delay_violations_250ms += session->stats.join_delay_violations_250ms;
+src/bbl_stats.c:            stats->join_delay_violations_500ms += session->stats.join_delay_violations_500ms;
+src/bbl_stats.c:            stats->join_delay_violations_1s += session->stats.join_delay_violations_1s;
+src/bbl_stats.c:            stats->join_delay_violations_2s += session->stats.join_delay_violations_2s;
+src/bbl_stats.c:            stats->zapping_join_count += session->zapping_join_count;
+src/bbl_stats.c:            stats->zapping_leave_count += session->zapping_leave_count;
+src/bbl_stats.c:                session->zapping_count = 0;
+src/bbl_stats.c:                session->zapping_join_delay_sum = 0;
+src/bbl_stats.c:                session->zapping_join_count = 0;
+src/bbl_stats.c:                session->zapping_leave_delay_sum = 0;
+src/bbl_stats.c:                session->zapping_leave_count = 0;
+src/bbl_stats.c:                session->stats.min_join_delay = 0;
+src/bbl_stats.c:                session->stats.avg_join_delay = 0;
+src/bbl_stats.c:                session->stats.max_join_delay = 0;
+src/bbl_stats.c:                session->stats.join_delay_violations = 0;
+src/bbl_stats.c:                session->stats.join_delay_violations_125ms = 0;
+src/bbl_stats.c:                session->stats.join_delay_violations_250ms = 0;
+src/bbl_stats.c:                session->stats.join_delay_violations_500ms = 0;
+src/bbl_stats.c:                session->stats.join_delay_violations_1s = 0;
+src/bbl_stats.c:                session->stats.join_delay_violations_2s = 0;
+src/bbl_stats.c:                session->stats.min_leave_delay = 0;
+src/bbl_stats.c:                session->stats.avg_leave_delay = 0;
+src/bbl_stats.c:                session->stats.max_leave_delay = 0;
+src/bbl_stats.c:                session->stats.mc_old_rx_after_first_new = 0;
+src/bbl_stats.c:                session->stats.mc_not_received = 0;
+src/bbl_stats.c:            stream = session->session_traffic.ipv4_down;
+src/bbl_stats.c:            stream = session->session_traffic.ipv4_up;
+src/bbl_stats.c:            stream = session->session_traffic.ipv6_down;
+src/bbl_stats.c:            stream = session->session_traffic.ipv6_up;
+src/bbl_stats.c:            stream = session->session_traffic.ipv6pd_down;
+src/bbl_stats.c:            stream = session->session_traffic.ipv6pd_up;
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv4", json_integer(network_interface->stats.session_ipv4_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4", json_integer(network_interface->stats.session_ipv4_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4-loss", json_integer(network_interface->stats.session_ipv4_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv4-avg-pps-max", json_integer(network_interface->stats.rate_session_ipv4_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4-avg-pps-max", json_integer(network_interface->stats.rate_session_ipv4_rx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6", json_integer(network_interface->stats.session_ipv6_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6", json_integer(network_interface->stats.session_ipv6_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6-loss", json_integer(network_interface->stats.session_ipv6_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6-avg-pps-max", json_integer(network_interface->stats.rate_session_ipv6_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6-avg-pps-max", json_integer(network_interface->stats.rate_session_ipv6_rx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6pd", json_integer(network_interface->stats.session_ipv6pd_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd", json_integer(network_interface->stats.session_ipv6pd_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd-loss", json_integer(network_interface->stats.session_ipv6pd_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6pd-avg-pps-max", json_integer(network_interface->stats.rate_session_ipv6pd_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd-avg-pps-max", json_integer(network_interface->stats.rate_session_ipv6pd_rx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv4", json_integer(access_interface->stats.session_ipv4_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4", json_integer(access_interface->stats.session_ipv4_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4-loss", json_integer(access_interface->stats.session_ipv4_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4-wrong-session", json_integer(access_interface->stats.session_ipv4_wrong_session));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv4-avg-pps-max", json_integer(access_interface->stats.rate_session_ipv4_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4-avg-pps-max", json_integer(access_interface->stats.rate_session_ipv4_rx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6", json_integer(access_interface->stats.session_ipv6_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6", json_integer(access_interface->stats.session_ipv6_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6-loss", json_integer(access_interface->stats.session_ipv6_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6-wrong-session", json_integer(access_interface->stats.session_ipv6_wrong_session));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6-avg-pps-max", json_integer(access_interface->stats.rate_session_ipv6_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6avg-pps-max", json_integer(access_interface->stats.rate_session_ipv6_rx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6pd", json_integer(access_interface->stats.session_ipv6pd_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd", json_integer(access_interface->stats.session_ipv6pd_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd-loss", json_integer(access_interface->stats.session_ipv6pd_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd-wrong-session", json_integer(access_interface->stats.session_ipv6pd_wrong_session));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6pd-avg-pps-max", json_integer(access_interface->stats.rate_session_ipv6pd_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd-avg-pps-max", json_integer(access_interface->stats.rate_session_ipv6pd_rx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv4", json_integer(a10nsp_interface->stats.session_ipv4_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4", json_integer(a10nsp_interface->stats.session_ipv4_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4-loss", json_integer(a10nsp_interface->stats.session_ipv4_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv4-avg-pps-max", json_integer(a10nsp_interface->stats.rate_session_ipv4_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv4-avg-pps-max", json_integer(a10nsp_interface->stats.rate_session_ipv4_rx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6", json_integer(a10nsp_interface->stats.session_ipv6_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6", json_integer(a10nsp_interface->stats.session_ipv6_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6-loss", json_integer(a10nsp_interface->stats.session_ipv6_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6-avg-pps-max", json_integer(a10nsp_interface->stats.rate_session_ipv6_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6-avg-pps-max", json_integer(a10nsp_interface->stats.rate_session_ipv6_rx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6pd", json_integer(a10nsp_interface->stats.session_ipv6pd_tx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd", json_integer(a10nsp_interface->stats.session_ipv6pd_rx));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd-loss", json_integer(a10nsp_interface->stats.session_ipv6pd_loss));
+src/bbl_stats.c:                json_object_set(jobj_sub, "tx-session-packets-ipv6pd-avg-pps-max", json_integer(a10nsp_interface->stats.rate_session_ipv6pd_tx.avg_max));
+src/bbl_stats.c:                json_object_set(jobj_sub, "rx-session-packets-ipv6pd-avg-pps-max", json_integer(a10nsp_interface->stats.rate_session_ipv6pd_rx.avg_max));
+src/bbl_stats.c:        json_object_set(jobj, "session-traffic", jobj_sub);
+src/bbl_stream.c:const char g_session_traffic_ipv4[] = "session-ipv4";
+src/bbl_stream.c:const char g_session_traffic_ipv6[] = "session-ipv6";
+src/bbl_stream.c:const char g_session_traffic_ipv6pd[] = "session-ipv6pd";
+src/bbl_stream.c:        network_interface = session->network_interface;
+src/bbl_stream.c:    eth.dst = session->server_mac;
+src/bbl_stream.c:    eth.src = session->client_mac;
+src/bbl_stream.c:    eth.qinq = session->access_config->qinq;
+src/bbl_stream.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_stream.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_stream.c:    bbl.session_id = session->session_id;
+src/bbl_stream.c:    bbl.ifindex = session->vlan_key.ifindex;
+src/bbl_stream.c:    bbl.outer_vlan_id = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:    bbl.inner_vlan_id = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:                ipv4.src = session->ip_address;
+src/bbl_stream.c:                if(session->l2tp_session) {
+src/bbl_stream.c:                    ipv6.src = session->ipv6_address;
+src/bbl_stream.c:                    ipv6.src = session->delegated_ipv6_address;
+src/bbl_stream.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_stream.c:        eth.dst = session->server_mac;
+src/bbl_stream.c:        eth.src = session->client_mac;
+src/bbl_stream.c:        eth.qinq = session->access_config->qinq;
+src/bbl_stream.c:        eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:        eth.dst = session->client_mac;
+src/bbl_stream.c:        eth.src = session->server_mac;
+src/bbl_stream.c:        eth.vlan_outer = a10nsp_session->s_vlan;
+src/bbl_stream.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_stream.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_stream.c:    bbl.session_id = session->session_id;
+src/bbl_stream.c:    bbl.ifindex = session->vlan_key.ifindex;
+src/bbl_stream.c:    bbl.outer_vlan_id = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:    bbl.inner_vlan_id = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:                ipv4.src = session->ip_address;
+src/bbl_stream.c:                ipv4.dst = session->ip_address;
+src/bbl_stream.c:                ipv6.src = session->link_local_ipv6_address;
+src/bbl_stream.c:                ipv6.dst = session->link_local_ipv6_address;
+src/bbl_stream.c:    bbl_a10nsp_session_s *a10nsp_session = session->a10nsp_session;
+src/bbl_stream.c:        eth.dst = session->server_mac;
+src/bbl_stream.c:        eth.src = session->client_mac;
+src/bbl_stream.c:        eth.qinq = session->access_config->qinq;
+src/bbl_stream.c:        eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:        eth.dst = session->client_mac;
+src/bbl_stream.c:        eth.src = session->server_mac;
+src/bbl_stream.c:        eth.vlan_outer = a10nsp_session->s_vlan;
+src/bbl_stream.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_stream.c:    bbl.session_id = session->session_id;
+src/bbl_stream.c:    bbl.ifindex = session->vlan_key.ifindex;
+src/bbl_stream.c:    bbl.outer_vlan_id = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:    bbl.inner_vlan_id = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:                ipv4.src = session->ip_address;
+src/bbl_stream.c:                ipv4.dst = session->ip_address;
+src/bbl_stream.c:                ipv6.src = session->link_local_ipv6_address;
+src/bbl_stream.c:                ipv6.dst = session->link_local_ipv6_address;
+src/bbl_stream.c:        network_interface = session->network_interface;
+src/bbl_stream.c:    eth.dst = session->server_mac;
+src/bbl_stream.c:    eth.src = session->client_mac;
+src/bbl_stream.c:    eth.qinq = session->access_config->qinq;
+src/bbl_stream.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_stream.c:    bbl.session_id = session->session_id;
+src/bbl_stream.c:    bbl.ifindex = session->vlan_key.ifindex;
+src/bbl_stream.c:    bbl.outer_vlan_id = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:    bbl.inner_vlan_id = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:                ipv4.src = session->ip_address;
+src/bbl_stream.c:                    ipv6.src = session->ipv6_address;
+src/bbl_stream.c:                    ipv6.src = session->delegated_ipv6_address;
+src/bbl_stream.c:        bbl.session_id = session->session_id;
+src/bbl_stream.c:        bbl.ifindex = session->vlan_key.ifindex;
+src/bbl_stream.c:        bbl.outer_vlan_id = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:        bbl.inner_vlan_id = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:                    ipv4.dst = session->ip_address;
+src/bbl_stream.c:                    if(session->access_type == ACCESS_TYPE_IPOE && 
+src/bbl_stream.c:                        eth.dst = session->client_mac;       
+src/bbl_stream.c:                        ipv6.dst = session->ipv6_address;
+src/bbl_stream.c:                        ipv6.dst = session->delegated_ipv6_address;
+src/bbl_stream.c:    bbl_l2tp_session_s *l2tp_session = stream->session->l2tp_session;
+src/bbl_stream.c:    bbl_l2tp_tunnel_s *l2tp_tunnel = l2tp_session->tunnel;
+src/bbl_stream.c:    l2tp.session_id = l2tp_session->peer_session_id;
+src/bbl_stream.c:    ipv4.dst = session->ip_address;
+src/bbl_stream.c:    bbl.session_id = session->session_id;
+src/bbl_stream.c:    bbl.ifindex = session->vlan_key.ifindex;
+src/bbl_stream.c:    bbl.outer_vlan_id = session->vlan_key.outer_vlan_id;
+src/bbl_stream.c:    bbl.inner_vlan_id = session->vlan_key.inner_vlan_id;
+src/bbl_stream.c:        if(stream->session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_stream.c:            if(stream->session->l2tp_session) {
+src/bbl_stream.c:            } else if(stream->session->a10nsp_session) {
+src/bbl_stream.c:        } else if(stream->session->access_type == ACCESS_TYPE_IPOE) {
+src/bbl_stream.c:            if(stream->session->a10nsp_session) {
+src/bbl_stream.c:                session->stats.packets_tx += packets;
+src/bbl_stream.c:                session->stats.bytes_tx += bytes;
+src/bbl_stream.c:                session->stats.accounting_packets_tx += packets;
+src/bbl_stream.c:                session->stats.accounting_bytes_tx += bytes;
+src/bbl_stream.c:                if(session->l2tp_session) {
+src/bbl_stream.c:                    session->l2tp_session->tunnel->stats.data_tx += packets;
+src/bbl_stream.c:                    session->l2tp_session->stats.data_tx += packets;
+src/bbl_stream.c:                        session->l2tp_session->stats.data_ipv4_tx += packets;
+src/bbl_stream.c:                if(session->a10nsp_session) {
+src/bbl_stream.c:                    session->a10nsp_session->stats.packets_tx += packets;
+src/bbl_stream.c:            session->stats.packets_rx += packets;
+src/bbl_stream.c:            session->stats.bytes_rx += bytes;
+src/bbl_stream.c:            session->stats.accounting_packets_rx += packets;
+src/bbl_stream.c:            session->stats.accounting_bytes_rx += bytes;
+src/bbl_stream.c:            if(session->l2tp_session) {
+src/bbl_stream.c:                session->l2tp_session->tunnel->stats.data_rx += packets;
+src/bbl_stream.c:                session->l2tp_session->stats.data_rx += packets;
+src/bbl_stream.c:                    session->l2tp_session->stats.data_ipv4_rx += packets;
+src/bbl_stream.c:            if(session->a10nsp_session) {
+src/bbl_stream.c:                session->a10nsp_session->stats.packets_rx += packets;
+src/bbl_stream.c:                        session->session_traffic.flows_verified++;
+src/bbl_stream.c:    if(session && session->version != stream->session_version) {
+src/bbl_stream.c:        stream->session_version = session->version;
+src/bbl_stream.c:    access_interface = session->access_interface;
+src/bbl_stream.c:    } else if(session->access_config->network_interface) {
+src/bbl_stream.c:        network_interface = bbl_network_interface_get(session->access_config->network_interface);
+src/bbl_stream.c:    } else if(session->access_config->a10nsp_interface) {
+src/bbl_stream.c:        a10nsp_interface = bbl_a10nsp_interface_get(session->access_config->a10nsp_interface);
+src/bbl_stream.c:                stream_up->endpoint = &(session->endpoint.ipv4);
+src/bbl_stream.c:                stream_up->endpoint = &(session->endpoint.ipv6);
+src/bbl_stream.c:                stream_up->endpoint = &(session->endpoint.ipv6pd);
+src/bbl_stream.c:        stream_up->session_next = session->streams.head;
+src/bbl_stream.c:        session->streams.head = stream_up;
+src/bbl_stream.c:            session->session_traffic.flows++;
+src/bbl_stream.c:                stream_down->endpoint = &session->endpoint.ipv4;
+src/bbl_stream.c:                stream_down->endpoint = &session->endpoint.ipv6;
+src/bbl_stream.c:                stream_down->endpoint = &session->endpoint.ipv6pd;
+src/bbl_stream.c:        stream_down->session_next = session->streams.head;
+src/bbl_stream.c:        session->streams.head = stream_down;
+src/bbl_stream.c:                session->session_traffic.flows++;
+src/bbl_stream.c:                session->session_traffic.flows++;
+src/bbl_stream.c:    if(g_ctx->config.stream_config_session_ipv4_up && session->endpoint.ipv4) {
+src/bbl_stream.c:        session->session_traffic.ipv4_up = session->streams.head;
+src/bbl_stream.c:    if(g_ctx->config.stream_config_session_ipv4_down && session->endpoint.ipv4) {
+src/bbl_stream.c:        session->session_traffic.ipv4_down = session->streams.head;
+src/bbl_stream.c:    if(g_ctx->config.stream_config_session_ipv6_up && session->endpoint.ipv6) {
+src/bbl_stream.c:        session->session_traffic.ipv6_up = session->streams.head;
+src/bbl_stream.c:    if(g_ctx->config.stream_config_session_ipv6_down && session->endpoint.ipv6) {
+src/bbl_stream.c:        session->session_traffic.ipv6_down = session->streams.head;
+src/bbl_stream.c:    if(g_ctx->config.stream_config_session_ipv6pd_up && session->endpoint.ipv6pd) {
+src/bbl_stream.c:        session->session_traffic.ipv6pd_up = session->streams.head;
+src/bbl_stream.c:    if(g_ctx->config.stream_config_session_ipv6pd_down && session->endpoint.ipv6pd) {
+src/bbl_stream.c:        session->session_traffic.ipv6pd_down = session->streams.head;
+src/bbl_stream.c:    if(session->streams.group_id) {
+src/bbl_stream.c:            if(config->stream_group_id == session->streams.group_id) {
+src/bbl_stream.c:                if(session->session_state == BBL_TERMINATED || 
+src/bbl_stream.c:                   session->session_state == BBL_IDLE) {
+src/bbl_stream.c:                if(memcmp(session->client_mac, eth->dst, ETH_ADDR_LEN) != 0) {
+src/bbl_stream.c:                    if(bbl->outer_vlan_id != session->vlan_key.outer_vlan_id ||
+src/bbl_stream.c:                       bbl->inner_vlan_id != session->vlan_key.inner_vlan_id ||
+src/bbl_stream.c:                       bbl->session_id != session->session_id) {
+src/bbl_stream.c: * streams except session-traffic and multicast 
+src/bbl_stream.c:    bbl_stream_s *stream = session->streams.head;
+src/bbl_stream.c: * streams except session-traffic and multicast
+src/bbl_stream.c: * optionally filtered by session-group-id 
+src/bbl_stream.c: * and name! The session-group-id must be set to -1
+src/bbl_stream.c: * to not filter based on session-group-id. If set
+src/bbl_stream.c: * session of the default session-group-id 0. 
+src/bbl_stream.c: * @param session_group_id session-group-id
+src/bbl_stream.c:            if(session && session->session_group_id == session_group_id) {
+src/bbl_stream.c:            if(!(stream->session && stream->session->session_group_id == session_group_id)) goto NEXT;
+src/bbl_stream.c:                json_object_set(jobj, "session-id", json_integer(stream->session->session_id));
+src/bbl_stream.c:                json_object_set(jobj, "session-traffic", json_boolean(stream->session_traffic));
+src/bbl_stream.c:            json_object_set(root, "session-id", json_integer(stream->session->session_id));
+src/bbl_stream.c:            json_object_set(root, "session-version", json_integer(stream->session_version));
+src/bbl_stream.c:            json_object_set(root, "session-traffic", json_boolean(stream->session_traffic));
+src/bbl_stream.c:    if(json_unpack(arguments, "{s:i}", "session-group-id", &session_group_id) == 0) {
+src/bbl_stream.c:            return bbl_ctrl_status(fd, "error", 400, "invalid session-group-id");
+src/bbl_stream.c:        /* session-id is mandatory */
+src/bbl_stream.c:        return bbl_ctrl_status(fd, "error", 400, "missing session-id");
+src/bbl_stream.c:        stream = session->streams.head;
+src/bbl_stream.c:                         "session-streams",
+src/bbl_stream.c:                         "session-id", session->session_id,
+src/bbl_stream.c:                         "rx-packets", session->stats.packets_rx,
+src/bbl_stream.c:                         "tx-packets", session->stats.packets_tx,
+src/bbl_stream.c:                         "rx-accounting-packets", session->stats.accounting_packets_rx,
+src/bbl_stream.c:                         "tx-accounting-packets", session->stats.accounting_packets_tx,
+src/bbl_stream.c:                         "rx-pps", session->stats.rate_packets_rx.avg,
+src/bbl_stream.c:                         "tx-pps", session->stats.rate_packets_tx.avg,
+src/bbl_stream.c:                         "rx-bps-l2", session->stats.rate_bytes_rx.avg * 8,
+src/bbl_stream.c:                         "tx-bps-l2", session->stats.rate_bytes_tx.avg * 8,
+src/bbl_stream.c:                         "rx-mbps-l2", (double)(session->stats.rate_bytes_rx.avg * 8) / 1000000.0,
+src/bbl_stream.c:                         "tx-mbps-l2", (double)(session->stats.rate_bytes_tx.avg * 8) / 1000000.0,
+src/bbl_stream.c:    if(json_unpack(arguments, "{s:i}", "session-group-id", &session_group_id) == 0) {
+src/bbl_stream.c:            return bbl_ctrl_status(fd, "error", 400, "invalid session-group-id");
+src/bbl_tcp.c:    tcp_bind_netif(tcpc->pcb, &session->netif);
+src/bbl_tcp.c:    sprintf(s, "ID: %u", session->session_id);
+src/bbl_tcp.c:        src = &session->ip_address;
+src/bbl_tcp.c:        src = &session->ipv6_address;
+src/bbl_tcp.c:    if(!(g_ctx->tcp && session->netif.state)) {
+src/bbl_tcp.c:        session->session_id,
+src/bbl_tcp.c:    ip_data.current_netif = &session->netif;
+src/bbl_tcp.c:    ip_data.current_input_netif = &session->netif;
+src/bbl_tcp.c:    tcp_input(pbuf, &session->netif);
+src/bbl_tcp.c:    if(!(g_ctx->tcp && session->netif.state)) {
+src/bbl_tcp.c:        session->session_id,
+src/bbl_tcp.c:    session->netif.input(pbuf, &session->netif);
+src/bbl_tcp.c:    ip_data.current_netif = &session->netif;
+src/bbl_tcp.c:    ip_data.current_input_netif = &session->netif;
+src/bbl_tcp.c:    tcp_input(pbuf, &session->netif);
+src/bbl_tcp.c:    if(session->session_state != BBL_ESTABLISHED) {
+src/bbl_tcp.c:    eth.src = session->client_mac;
+src/bbl_tcp.c:    eth.dst = session->server_mac;
+src/bbl_tcp.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tcp.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tcp.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tcp.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tcp.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_tcp.c:        pppoe.session_id = session->pppoe_session_id;
+src/bbl_tcp.c:    if(bbl_txq_to_buffer(session->access_interface->txq, &eth) != BBL_TXQ_OK) {
+src/bbl_tcp.c:    if(session->session_state != BBL_ESTABLISHED) {
+src/bbl_tcp.c:    eth.src = session->client_mac;
+src/bbl_tcp.c:    eth.dst = session->server_mac;
+src/bbl_tcp.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tcp.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tcp.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tcp.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tcp.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_tcp.c:        pppoe.session_id = session->pppoe_session_id;
+src/bbl_tcp.c:    if(bbl_txq_to_buffer(session->access_interface->txq, &eth) != BBL_TXQ_OK) {
+src/bbl_tcp.c:    if(!(g_ctx->tcp && session->access_config->tcp)) {
+src/bbl_tcp.c:    if(session->netif.state) {
+src/bbl_tcp.c:        LOG(ERROR, "Failed to init TCP for session %u (max 255 TCP interfaces supported)\n", session->session_id);
+src/bbl_tcp.c:    if(!netif_add(&session->netif, NULL, NULL, NULL, session, bbl_tcp_netif_init_session, ip_input))  {
+src/bbl_tcp.c:    session->netif.state = session;
+src/bbl_tcp.c:    session->netif.mtu = 1280;
+src/bbl_tcp.c:    session->netif.mtu6 = 1280;
+src/bbl_tx.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_tx.c:        if(session->session_state != BBL_ESTABLISHED ||
+src/bbl_tx.c:            session->ipcp_state != BBL_PPP_OPENED) {
+src/bbl_tx.c:        if(session->session_state != BBL_ESTABLISHED) {
+src/bbl_tx.c:        group = &session->igmp_groups[i];
+src/bbl_tx.c:                session->send_requests |= BBL_SEND_IGMP;
+src/bbl_tx.c:                session->send_requests |= BBL_SEND_IGMP;
+src/bbl_tx.c:        session->send_requests |= BBL_SEND_IGMP;
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_tx.c:        if(session->session_state != BBL_ESTABLISHED || session->ipcp_state != BBL_PPP_OPENED) {
+src/bbl_tx.c:            session->send_requests &= ~BBL_SEND_IGMP;
+src/bbl_tx.c:        pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:        if(session->session_state != BBL_ESTABLISHED) {
+src/bbl_tx.c:            session->send_requests &= ~BBL_SEND_IGMP;
+src/bbl_tx.c:    ipv4.src = session->ip_address;
+src/bbl_tx.c:        if(session->igmp_groups[i].send && session->igmp_groups[i].state) {
+src/bbl_tx.c:            group = &session->igmp_groups[i];
+src/bbl_tx.c:            if(session->igmp_version == IGMP_VERSION_3) {
+src/bbl_tx.c:                if(session->access_type != ACCESS_TYPE_PPPOE) {
+src/bbl_tx.c:                if(session->igmp_version == IGMP_VERSION_2) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_IGMP;
+src/bbl_tx.c:    timer_add(&g_ctx->timer_root, &session->timer_igmp, "IGMP", 
+src/bbl_tx.c:    session->stats.igmp_tx++;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    if(session->session_state == BBL_PPP_AUTH) {
+src/bbl_tx.c:        session->access_interface->stats.pap_timeout++;
+src/bbl_tx.c:        if(session->auth_retries > g_ctx->config.authentication_retry) {
+src/bbl_tx.c:            session->send_requests |= BBL_SEND_PAP_REQUEST;
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    pap.username = session->username;
+src/bbl_tx.c:    pap.username_len = strlen(session->username);
+src/bbl_tx.c:    pap.password = session->password;
+src/bbl_tx.c:    pap.password_len = strlen(session->password);
+src/bbl_tx.c:    timer_add(&g_ctx->timer_root, &session->timer_auth, "Authentication Timeout",
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    if(session->session_state == BBL_PPP_AUTH) {
+src/bbl_tx.c:        session->access_interface->stats.chap_timeout++;
+src/bbl_tx.c:        if(session->auth_retries > g_ctx->config.authentication_retry) {
+src/bbl_tx.c:            session->send_requests |= BBL_SEND_CHAP_RESPONSE;
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    chap.identifier = session->chap_identifier;
+src/bbl_tx.c:    chap.challenge = session->chap_response;
+src/bbl_tx.c:    chap.name = session->username;
+src/bbl_tx.c:    chap.name_len = strlen(session->username);
+src/bbl_tx.c:    timer_add(&g_ctx->timer_root, &session->timer_auth, "Authentication Timeout", 
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    if(!session->icmpv6_ra_received) {
+src/bbl_tx.c:        session->access_interface->stats.icmpv6_rs_timeout++;
+src/bbl_tx.c:        session->send_requests |= BBL_SEND_ICMPV6_RS;
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_tx.c:        if(session->ip6cp_state != BBL_PPP_OPENED) {
+src/bbl_tx.c:        eth.dst = session->server_mac;
+src/bbl_tx.c:        pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    ipv6.src = (void*)session->link_local_ipv6_address;
+src/bbl_tx.c:    timer_add(&g_ctx->timer_root, &session->timer_icmpv6, "ICMPv6", 
+src/bbl_tx.c:    session->stats.icmpv6_tx++;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    if(!(session->dhcpv6_state == BBL_DHCP_BOUND ||
+src/bbl_tx.c:         session->dhcpv6_state == BBL_DHCP_INIT)) {
+src/bbl_tx.c:        session->access_interface->stats.dhcpv6_timeout++;
+src/bbl_tx.c:        if(session->dhcpv6_retry < g_ctx->config.dhcpv6_retry) {
+src/bbl_tx.c:            session->send_requests |= BBL_SEND_DHCPV6_REQUEST;
+src/bbl_tx.c:            if(session->dhcpv6_state == BBL_DHCP_RELEASE) {
+src/bbl_tx.c:                session->dhcpv6_state = BBL_DHCP_INIT;
+src/bbl_tx.c:                if(session->session_state == BBL_TERMINATING) {
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    if(session->dhcpv6_state == BBL_DHCP_INIT ||
+src/bbl_tx.c:       session->dhcpv6_state == BBL_DHCP_BOUND) {
+src/bbl_tx.c:        dhcpv6_relay.peer_address = (void*)session->link_local_ipv6_address;
+src/bbl_tx.c:           (session->agent_circuit_id || session->agent_remote_id)) {
+src/bbl_tx.c:            access_line.aci = session->agent_circuit_id;
+src/bbl_tx.c:            access_line.ari = session->agent_remote_id;
+src/bbl_tx.c:            access_line.aaci = session->access_aggregation_circuit_id;
+src/bbl_tx.c:            access_line.up = session->rate_up;
+src/bbl_tx.c:            access_line.down = session->rate_down;
+src/bbl_tx.c:            access_line.dsl_type = session->dsl_type;
+src/bbl_tx.c:            access_line.aci = format_mac_address(session->client_mac);
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    if(session->access_type == ACCESS_TYPE_PPPOE) {
+src/bbl_tx.c:        if(session->ip6cp_state != BBL_PPP_OPENED) {
+src/bbl_tx.c:        eth.dst = session->server_mac;
+src/bbl_tx.c:        pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    ipv6.src = (void*)session->link_local_ipv6_address;
+src/bbl_tx.c:    dhcpv6.xid = session->dhcpv6_xid;
+src/bbl_tx.c:    dhcpv6.client_duid = session->dhcpv6_duid;
+src/bbl_tx.c:    dhcpv6.server_duid = session->dhcpv6_server_duid;
+src/bbl_tx.c:    dhcpv6.server_duid_len = session->dhcpv6_server_duid_len;
+src/bbl_tx.c:    dhcpv6.ia_na_iaid = session->dhcpv6_ia_na_iaid;
+src/bbl_tx.c:    dhcpv6.ia_na_option = session->dhcpv6_ia_na_option;
+src/bbl_tx.c:    dhcpv6.ia_na_option_len = session->dhcpv6_ia_na_option_len;
+src/bbl_tx.c:    dhcpv6.ia_pd_iaid = session->dhcpv6_ia_pd_iaid;
+src/bbl_tx.c:    dhcpv6.ia_pd_option = session->dhcpv6_ia_pd_option;
+src/bbl_tx.c:    dhcpv6.ia_pd_option_len = session->dhcpv6_ia_pd_option_len;
+src/bbl_tx.c:    switch (session->dhcpv6_state) {
+src/bbl_tx.c:            session->stats.dhcpv6_tx_solicit++;
+src/bbl_tx.c:            LOG(DHCP, "DHCPv6 (ID: %u) DHCPv6-Solicit send\n", session->session_id);
+src/bbl_tx.c:            session->stats.dhcpv6_tx_request++;
+src/bbl_tx.c:            LOG(DHCP, "DHCPv6 (ID: %u) DHCPv6-Request send\n", session->session_id);
+src/bbl_tx.c:            session->stats.dhcpv6_tx_renew++;
+src/bbl_tx.c:            LOG(DHCP, "DHCPv6 (ID: %u) DHCPv6-Renew send\n", session->session_id);
+src/bbl_tx.c:            session->stats.dhcpv6_tx_release++;
+src/bbl_tx.c:            LOG(DHCP, "DHCPv6 (ID: %u) DHCPv6-Release send\n", session->session_id);
+src/bbl_tx.c:    timer_add(&g_ctx->timer_root, &session->timer_dhcpv6, "DHCPv6",
+src/bbl_tx.c:    session->dhcpv6_retry++;
+src/bbl_tx.c:    session->stats.dhcpv6_tx++;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    if(session->session_state == BBL_PPP_NETWORK && session->ip6cp_state != BBL_PPP_OPENED) {
+src/bbl_tx.c:        if(session->ip6cp_retries) {
+src/bbl_tx.c:            session->access_interface->stats.ip6cp_timeout++;
+src/bbl_tx.c:        if(session->ip6cp_retries > g_ctx->config.ip6cp_conf_request_retry) {
+src/bbl_tx.c:            session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_tx.c:            LOG(PPPOE, "IP6CP TIMEOUT (ID: %u)\n", session->session_id);
+src/bbl_tx.c:            if(session->ipcp_state == BBL_PPP_CLOSED && session->ip6cp_state == BBL_PPP_CLOSED) {
+src/bbl_tx.c:            session->send_requests |= BBL_SEND_IP6CP_REQUEST;
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    if(session->ip6cp_state == BBL_PPP_CLOSED || session->ip6cp_state == BBL_PPP_OPENED) {
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    ip6cp.code = session->ip6cp_request_code;
+src/bbl_tx.c:    ip6cp.identifier = ++session->ip6cp_identifier;
+src/bbl_tx.c:        ip6cp.ipv6_identifier = session->ip6cp_ipv6_identifier;
+src/bbl_tx.c:    timer_add(&g_ctx->timer_root, &session->timer_ip6cp, "IP6CP timeout",
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    ip6cp.code = session->ip6cp_response_code;
+src/bbl_tx.c:    ip6cp.identifier = session->ip6cp_peer_identifier;
+src/bbl_tx.c:    if(session->ip6cp_options_len) {
+src/bbl_tx.c:        ip6cp.options = session->ip6cp_options;
+src/bbl_tx.c:        ip6cp.options_len = session->ip6cp_options_len;
+src/bbl_tx.c:        ip6cp.ipv6_identifier = session->ip6cp_ipv6_identifier;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    if(session->session_state == BBL_PPP_NETWORK && session->ipcp_state != BBL_PPP_OPENED) {
+src/bbl_tx.c:        if(session->ipcp_retries) {
+src/bbl_tx.c:            session->access_interface->stats.ipcp_timeout++;
+src/bbl_tx.c:        if(session->ipcp_retries > g_ctx->config.ipcp_conf_request_retry) {
+src/bbl_tx.c:            session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_tx.c:            LOG(PPPOE, "IPCP TIMEOUT (ID: %u)\n", session->session_id);
+src/bbl_tx.c:            if(session->ipcp_state == BBL_PPP_CLOSED && session->ip6cp_state == BBL_PPP_CLOSED) {
+src/bbl_tx.c:            session->send_requests |= BBL_SEND_IPCP_REQUEST;
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    if(session->ipcp_state == BBL_PPP_CLOSED || session->ipcp_state == BBL_PPP_OPENED) {
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    ipcp.code = session->ipcp_request_code;
+src/bbl_tx.c:    ipcp.identifier = ++session->ipcp_identifier;
+src/bbl_tx.c:        if(session->ip_address || g_ctx->config.ipcp_request_ip) {
+src/bbl_tx.c:            ipcp.address = session->ip_address;
+src/bbl_tx.c:        if(session->ipcp_request_dns1) {
+src/bbl_tx.c:            ipcp.dns1 = session->dns1;
+src/bbl_tx.c:        if(session->ipcp_request_dns2) {
+src/bbl_tx.c:            ipcp.dns2 = session->dns2;
+src/bbl_tx.c:    timer_add(&g_ctx->timer_root, &session->timer_ipcp, "IPCP timeout",
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    ipcp.code = session->ipcp_response_code;
+src/bbl_tx.c:    ipcp.identifier = session->ipcp_peer_identifier;
+src/bbl_tx.c:    if(session->ipcp_options_len) {
+src/bbl_tx.c:        ipcp.options = session->ipcp_options;
+src/bbl_tx.c:        ipcp.options_len = session->ipcp_options_len;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    if(session->session_state == BBL_PPP_LINK && session->lcp_state != BBL_PPP_OPENED) {
+src/bbl_tx.c:        if(session->lcp_retries) {
+src/bbl_tx.c:            session->access_interface->stats.lcp_timeout++;
+src/bbl_tx.c:        if(session->lcp_retries > g_ctx->config.lcp_conf_request_retry) {
+src/bbl_tx.c:            session->send_requests |= BBL_SEND_LCP_REQUEST;
+src/bbl_tx.c:    } else if(session->session_state == BBL_PPP_TERMINATING) {
+src/bbl_tx.c:        if(session->lcp_retries > 3) {
+src/bbl_tx.c:            session->lcp_state = BBL_PPP_CLOSED;
+src/bbl_tx.c:            if(session->ipcp_state > BBL_PPP_DISABLED) {
+src/bbl_tx.c:                session->ipcp_state = BBL_PPP_CLOSED;
+src/bbl_tx.c:            if(session->ip6cp_state > BBL_PPP_DISABLED) {
+src/bbl_tx.c:                session->ip6cp_state = BBL_PPP_CLOSED;
+src/bbl_tx.c:            session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    lcp.code = session->lcp_request_code;
+src/bbl_tx.c:    lcp.identifier = ++session->lcp_identifier;
+src/bbl_tx.c:        lcp.magic = session->magic_number;
+src/bbl_tx.c:        lcp.mru = session->mru;
+src/bbl_tx.c:        lcp.magic = session->magic_number;
+src/bbl_tx.c:        timer_add(&g_ctx->timer_root, &session->timer_lcp, "LCP timeout", 
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    lcp.code = session->lcp_response_code;
+src/bbl_tx.c:    lcp.identifier = session->lcp_peer_identifier;
+src/bbl_tx.c:        lcp.magic = session->magic_number;
+src/bbl_tx.c:        if(session->lcp_options_len) {
+src/bbl_tx.c:            lcp.options = session->lcp_options;
+src/bbl_tx.c:            lcp.options_len = session->lcp_options_len;
+src/bbl_tx.c:            lcp.mru = session->peer_mru;
+src/bbl_tx.c:            lcp.auth = session->auth_protocol;
+src/bbl_tx.c:            lcp.magic = session->peer_magic_number;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    if(session->session_state == BBL_PPPOE_INIT) {
+src/bbl_tx.c:        session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl_tx.c:    if(session->session_state == BBL_PPPOE_REQUEST) {
+src/bbl_tx.c:        if(session->pppoe_retries > g_ctx->config.pppoe_discovery_retry) {
+src/bbl_tx.c:        session->send_requests = BBL_SEND_DISCOVERY;
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    if(session->pppoe_service_name) {
+src/bbl_tx.c:        pppoe.service_name = session->pppoe_service_name;
+src/bbl_tx.c:        pppoe.service_name_len = session->pppoe_service_name_len;
+src/bbl_tx.c:    if(session->pppoe_host_uniq) {
+src/bbl_tx.c:        pppoe.host_uniq = (uint8_t*)&session->pppoe_host_uniq;
+src/bbl_tx.c:    if(session->agent_circuit_id || session->agent_remote_id) {
+src/bbl_tx.c:        access_line.aci = session->agent_circuit_id;
+src/bbl_tx.c:        access_line.ari = session->agent_remote_id;
+src/bbl_tx.c:        access_line.aaci = session->access_aggregation_circuit_id;
+src/bbl_tx.c:        access_line.up = session->rate_up;
+src/bbl_tx.c:        access_line.down = session->rate_down;
+src/bbl_tx.c:        access_line.dsl_type = session->dsl_type;
+src/bbl_tx.c:        access_line.profile = session->access_line_profile;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.ac_cookie = session->pppoe_ac_cookie;
+src/bbl_tx.c:    pppoe.ac_cookie_len = session->pppoe_ac_cookie_len;
+src/bbl_tx.c:    if(session->pppoe_service_name) {
+src/bbl_tx.c:        pppoe.service_name = session->pppoe_service_name;
+src/bbl_tx.c:        pppoe.service_name_len = session->pppoe_service_name_len;
+src/bbl_tx.c:    if(session->pppoe_host_uniq) {
+src/bbl_tx.c:        pppoe.host_uniq = (uint8_t*)&session->pppoe_host_uniq;
+src/bbl_tx.c:    if(session->agent_circuit_id || session->agent_remote_id) {
+src/bbl_tx.c:        access_line.aci = session->agent_circuit_id;
+src/bbl_tx.c:        access_line.ari = session->agent_remote_id;
+src/bbl_tx.c:        access_line.aaci = session->access_aggregation_circuit_id;
+src/bbl_tx.c:        access_line.up = session->rate_up;
+src/bbl_tx.c:        access_line.down = session->rate_down;
+src/bbl_tx.c:        access_line.dsl_type = session->dsl_type;
+src/bbl_tx.c:        access_line.profile = session->access_line_profile;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    pppoe.session_id = session->pppoe_session_id;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    switch(session->session_state) {
+src/bbl_tx.c:            timer_add(&g_ctx->timer_root, &session->timer_padi, "PADI timeout", 
+src/bbl_tx.c:            timer_add(&g_ctx->timer_root, &session->timer_padr, "PADR timeout", 
+src/bbl_tx.c:    if(!(session->dhcp_state == BBL_DHCP_INIT ||
+src/bbl_tx.c:         session->dhcp_state == BBL_DHCP_BOUND)) {
+src/bbl_tx.c:        session->access_interface->stats.dhcp_timeout++;
+src/bbl_tx.c:        if(session->dhcp_retry < g_ctx->config.dhcp_retry) {
+src/bbl_tx.c:            session->send_requests |= BBL_SEND_DHCP_REQUEST;
+src/bbl_tx.c:            if(session->dhcp_state == BBL_DHCP_RELEASE) {
+src/bbl_tx.c:                session->dhcp_state = BBL_DHCP_INIT;
+src/bbl_tx.c:                if(session->session_state == BBL_TERMINATING) {
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    if(session->dhcp_state == BBL_DHCP_INIT ||
+src/bbl_tx.c:       session->dhcp_state == BBL_DHCP_BOUND) {
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    ipv4.src = session->ip_address;
+src/bbl_tx.c:    header.xid = session->dhcp_xid;
+src/bbl_tx.c:    if(g_ctx->config.dhcp_broadcast && session->dhcp_state < BBL_DHCP_BOUND) {
+src/bbl_tx.c:    memcpy(header.chaddr, session->client_mac, ETH_ADDR_LEN);
+src/bbl_tx.c:    if(session->dhcp_request_timestamp.tv_sec) {
+src/bbl_tx.c:        header.secs = htobe16(now.tv_sec - session->dhcp_request_timestamp.tv_sec);
+src/bbl_tx.c:        session->dhcp_request_timestamp.tv_sec = now.tv_sec;
+src/bbl_tx.c:       (session->agent_circuit_id || session->agent_remote_id) && 
+src/bbl_tx.c:       session->dhcp_state != BBL_DHCP_RELEASE) {
+src/bbl_tx.c:        access_line.aci = session->agent_circuit_id;
+src/bbl_tx.c:        access_line.ari = session->agent_remote_id;
+src/bbl_tx.c:        access_line.aaci = session->access_aggregation_circuit_id;
+src/bbl_tx.c:        access_line.up = session->rate_up;
+src/bbl_tx.c:        access_line.down = session->rate_down;
+src/bbl_tx.c:        access_line.dsl_type = session->dsl_type;
+src/bbl_tx.c:    switch(session->dhcp_state) {
+src/bbl_tx.c:            session->stats.dhcp_tx_discover++;
+src/bbl_tx.c:            LOG(DHCP, "DHCP (ID: %u) DHCP-Discover send\n", session->session_id);
+src/bbl_tx.c:            session->stats.dhcp_tx_request++;
+src/bbl_tx.c:            LOG(DHCP, "DHCP (ID: %u) DHCP-Request send\n", session->session_id);
+src/bbl_tx.c:            dhcp.address = session->dhcp_address;
+src/bbl_tx.c:            dhcp.server_identifier = session->dhcp_server_identifier;
+src/bbl_tx.c:            session->stats.dhcp_tx_request++;
+src/bbl_tx.c:            LOG(DHCP, "DHCP (ID: %u) DHCP-Request send\n", session->session_id);
+src/bbl_tx.c:            eth.dst = session->dhcp_server_mac;
+src/bbl_tx.c:            ipv4.dst = session->dhcp_server;
+src/bbl_tx.c:            header.ciaddr = session->ip_address;
+src/bbl_tx.c:            session->stats.dhcp_tx_release++;
+src/bbl_tx.c:            LOG(DHCP, "DHCP (ID: %u) DHCP-Release send\n", session->session_id);
+src/bbl_tx.c:            eth.dst = session->dhcp_server_mac;
+src/bbl_tx.c:            ipv4.dst = session->dhcp_server;
+src/bbl_tx.c:            header.ciaddr = session->ip_address;
+src/bbl_tx.c:            dhcp.server_identifier = session->dhcp_server_identifier;
+src/bbl_tx.c:    session->dhcp_retry++;
+src/bbl_tx.c:        if(session->dhcp_retry < g_ctx->config.dhcp_release_retry) {
+src/bbl_tx.c:            timer_add(&g_ctx->timer_root, &session->timer_dhcp_retry, "DHCP timeout", 
+src/bbl_tx.c:            session->dhcp_state = BBL_DHCP_INIT;
+src/bbl_tx.c:            if(session->session_state == BBL_TERMINATING) {
+src/bbl_tx.c:        timer_add(&g_ctx->timer_root, &session->timer_dhcp_retry, "DHCP timeout", 
+src/bbl_tx.c:    session->stats.dhcp_tx++;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    session->send_requests |= BBL_SEND_ARP_REQUEST;
+src/bbl_tx.c:    bbl_access_interface_s *access_interface = session->access_interface;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    arp.sender = session->client_mac;
+src/bbl_tx.c:    arp.sender_ip = session->ip_address;
+src/bbl_tx.c:    arp.target_ip = session->peer_ip_address;
+src/bbl_tx.c:    if(session->arp_resolved) {
+src/bbl_tx.c:            timer_add(&g_ctx->timer_root, &session->timer_arp, "ARP timeout", 
+src/bbl_tx.c:        timer_add(&g_ctx->timer_root, &session->timer_arp, "ARP timeout", 
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    arp.sender = session->client_mac;
+src/bbl_tx.c:    arp.sender_ip = session->ip_address;
+src/bbl_tx.c:    arp.target = session->server_mac;
+src/bbl_tx.c:    arp.target_ip = session->peer_ip_address;
+src/bbl_tx.c:    session->access_interface->stats.arp_tx++;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    eth.dst = session->server_mac;
+src/bbl_tx.c:    eth.src = session->client_mac;
+src/bbl_tx.c:    eth.qinq = session->access_config->qinq;
+src/bbl_tx.c:    eth.vlan_outer = session->vlan_key.outer_vlan_id;
+src/bbl_tx.c:    eth.vlan_inner = session->vlan_key.inner_vlan_id;
+src/bbl_tx.c:    eth.vlan_three = session->access_third_vlan;
+src/bbl_tx.c:    cfm.seq = session->cfm_seq++;
+src/bbl_tx.c:    cfm.rdi = session->cfm_rdi;
+src/bbl_tx.c:    cfm.md_level = session->cfm_level;
+src/bbl_tx.c:    cfm.ma_id = session->cfm_ma_id;
+src/bbl_tx.c:    if(session->cfm_ma_name) {
+src/bbl_tx.c:        cfm.ma_name_len = strlen(session->cfm_ma_name);
+src/bbl_tx.c:        cfm.ma_name = (uint8_t*)session->cfm_ma_name;
+src/bbl_tx.c:    session->access_interface->stats.cfm_cc_tx++;
+src/bbl_tx.c:    return encode_ethernet(session->write_buf, &session->write_idx, &eth);
+src/bbl_tx.c:    session->write_buf = buf;
+src/bbl_tx.c:    session->write_idx = 0;
+src/bbl_tx.c:    if(session->send_requests & BBL_SEND_DISCOVERY) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_DISCOVERY;
+src/bbl_tx.c:        session->pppoe_retries++;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_LCP_REQUEST) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_LCP_REQUEST;
+src/bbl_tx.c:        session->lcp_retries++;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_LCP_RESPONSE) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_LCP_RESPONSE;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_PAP_REQUEST) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_PAP_REQUEST;
+src/bbl_tx.c:        session->auth_retries++;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_CHAP_RESPONSE) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_CHAP_RESPONSE;
+src/bbl_tx.c:        session->auth_retries++;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_IPCP_REQUEST) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_IPCP_REQUEST;
+src/bbl_tx.c:        session->ipcp_retries++;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_IPCP_RESPONSE) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_IPCP_RESPONSE;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_IP6CP_REQUEST) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_IP6CP_REQUEST;
+src/bbl_tx.c:        session->ip6cp_retries++;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_IP6CP_RESPONSE) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_IP6CP_RESPONSE;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_ICMPV6_RS) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_ICMPV6_RS;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_DHCPV6_REQUEST) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_DHCPV6_REQUEST;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_IGMP) {
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_ARP_REQUEST) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_ARP_REQUEST;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_ARP_REPLY) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_ARP_REPLY;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_DHCP_REQUEST) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_DHCP_REQUEST;
+src/bbl_tx.c:    } else if(session->send_requests & BBL_SEND_CFM_CC) {
+src/bbl_tx.c:        session->send_requests &= ~BBL_SEND_CFM_CC;
+src/bbl_tx.c:        session->send_requests = 0;
+src/bbl_tx.c:    *len = session->write_idx;
+src/bbl_tx.c:            if(session->send_requests != 0) {
+src/bbl_tx.c:                    session->stats.packets_tx++;
+src/bbl_tx.c:                    session->stats.bytes_tx += *len;
+src/bbl_tx.c:                if(session->send_requests) {

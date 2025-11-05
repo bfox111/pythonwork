@@ -1,0 +1,2 @@
+https://confluence.ciena.com/display/blueplanet/Blue+Planet
+https://github.cyanoptics.com/pages/Orchestrate/bpocore-docs/references/type_layer/st_directives.html#getOptionalParam

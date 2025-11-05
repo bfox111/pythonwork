@@ -1,0 +1,7 @@
+{
+    "fds" : ["fds fd KEY"],
+
+    "fps" : ["fps fp KEY"],
+
+    "frame-to-cos-maps" : ["frame-to-cos-maps frame-to-cos-map KEY map-entry KEY"]
+}

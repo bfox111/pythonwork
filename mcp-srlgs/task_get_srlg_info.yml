@@ -1,0 +1,26 @@
+# This task determines where an SRLG is assigned.
+#
+# For equipment (non-fiber), a single SRLG is assigned to each instance of a riskType.
+# Fiber may have multiple SRLGs.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+  - name: '*** Determine to what piece of equipment SRLG is assigned ***'
+    uri:
+      url: '{{ server }}/ifd/api/srlg/{{ srlg }}/assignmentDetails?srlgType=manual,auto'
+      method: GET
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+    register: result
+  - debug:
+      var: result
+      verbosity: 1
+
+  - name: Parse SRLG equipment information
+    block:
+    - name: Set SRLG information fact
+      set_fact:
+        cacheable: false
+        srlg_info: "{{ result.json | json_query('data.assignmentDetails') | srlg_parser(srlg) }}"

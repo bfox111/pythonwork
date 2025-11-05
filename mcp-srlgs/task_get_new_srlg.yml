@@ -1,0 +1,38 @@
+# This task retrieves a new SRLG from the external conduit pool.  These SRLGs are 
+# assigned to fiber.  These are "manual" SRLGs.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+  - name: 'retrieve a conduit SRLG from external pool'
+    uri:
+      url: '{{ server }}/ifd/api/v2/srlg/externalSRLGs'
+      method: POST
+      body:
+        {
+          "data": {
+            "op": "assign_external_srlg",
+            "type": "externalSRLGs",
+            "attributes": {
+              "label": "{{ label }}",
+              "srlgFields": {
+                  "riskType": "ExternalConduit",
+                  "Region": "{{ region }}"
+              }
+            }
+          }
+        }
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code: 201
+      return_content: yes
+    register: result
+
+  - name: get new SRLG value
+    set_fact:
+      cacheable: false
+      srlg: "{{ result.json | json_query('data.id') }}"
+  - debug:
+      var: srlg

@@ -1,0 +1,28 @@
+---
+
+# This playbook gets the differences between MCPs view of the planned and discovered
+# SRLGs in the network.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: '*** Get SRLG Differences of Planned versus Discovered ***'
+    uri:
+      url: '{{ server }}/ifd/api/v2/srlg/srlgMismatch'
+      method: GET
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+    register: result
+
+  - debug:
+      msg: 'Differences between planned and discovered [MCP vs network]'
+
+  - debug:
+      var: result

@@ -1,0 +1,279 @@
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="38">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <fps xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-fp">
+        <fp>
+          <name>fpl2vpn680</name>
+          <fd-name>l2vpn680</fd-name>
+          <logical-port>10</logical-port>
+          <classifier-list>VLAN680</classifier-list>
+          <classifier-list-precedence>680</classifier-list-precedence>
+          <stats-collection>on</stats-collection>
+        </fp>
+      </fps>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="39">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <pseudowires xmlns="urn:ietf:params:xml:ns:yang:ietf-pseudowires">
+        <pseudowire>
+          <name>l2vpn680</name>
+          <mtu>1500</mtu>
+          <mode xmlns="http://ciena.com/ns/yang/ciena-ietf-pseudowires">mesh</mode>
+          <pw-end-node-ip xmlns="http://ciena.com/ns/yang/ciena-ietf-pseudowires">192.168.2.7</pw-end-node-ip>
+        </pseudowire>
+      </pseudowires>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="40">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <pseudowires xmlns="urn:ietf:params:xml:ns:yang:ietf-pseudowires">
+        <pseudowire>
+          <name>l2vpn680_PW1</name>
+          <configured-pw>
+            <peer-ip>192.168.2.7</peer-ip>
+            <pw-id>680</pw-id>
+          </configured-pw>
+        </pseudowire>
+      </pseudowires>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="41">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <pseudowires xmlns="urn:ietf:params:xml:ns:yang:ietf-pseudowires">
+        <pseudowire>
+          <name>l2vpn680_PW1</name>
+          <stats-collection xmlns="http://ciena.com/ns/yang/ciena-ietf-pseudowires">on</stats-collection>
+        </pseudowire>
+      </pseudowires>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="42">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <l2vpn-services xmlns="http://ciena.com/ns/yang/ciena-l2vpn">
+        <l2vpn>
+          <name>l2vpn680</name>
+          <service-type>vlan</service-type>
+          <forwarding-domain>l2vpn680</forwarding-domain>
+          <pseudowire>l2vpn680</pseudowire>
+        </l2vpn>
+      </l2vpn-services>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="43">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <fps xmlns="urn:ciena:params:xml:ns:yang:ciena-pn:ciena-mef-fp">
+        <fp>
+          <name>fpl2vpn680</name>
+        </fp>
+      </fps>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="45">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>none</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <l2vpn-services xmlns="http://ciena.com/ns/yang/ciena-l2vpn">
+        <l2vpn xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" nc:operation="remove">
+          <name>l2vpn680</name>
+        </l2vpn>
+      </l2vpn-services>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="46">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>none</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <pseudowires xmlns="urn:ietf:params:xml:ns:yang:ietf-pseudowires">
+        <pseudowire xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" nc:operation="remove">
+          <name>l2vpn680</name>
+        </pseudowire>
+      </pseudowires>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="47">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>none</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <pseudowires xmlns="urn:ietf:params:xml:ns:yang:ietf-pseudowires">
+        <pseudowire xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" nc:operation="remove">
+          <name>l2vpn680_PW1</name>
+        </pseudowire>
+      </pseudowires>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="48">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <pseudowires xmlns="urn:ietf:params:xml:ns:yang:ietf-pseudowires">
+        <pseudowire>
+          <name>l2vpn680_PW1</name>
+          <mtu>1500</mtu>
+          <mode xmlns="http://ciena.com/ns/yang/ciena-ietf-pseudowires">mesh</mode>
+          <pw-end-node-ip xmlns="http://ciena.com/ns/yang/ciena-ietf-pseudowires">192.168.2.7</pw-end-node-ip>
+        </pseudowire>
+      </pseudowires>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="49">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <pseudowires xmlns="urn:ietf:params:xml:ns:yang:ietf-pseudowires">
+        <pseudowire>
+          <name>l2vpn680_PW1</name>
+          <configured-pw>
+            <peer-ip>192.168.2.7</peer-ip>
+            <pw-id>680</pw-id>
+          </configured-pw>
+        </pseudowire>
+      </pseudowires>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="50">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <pseudowires xmlns="urn:ietf:params:xml:ns:yang:ietf-pseudowires">
+        <pseudowire>
+          <name>l2vpn680_PW1</name>
+          <stats-collection xmlns="http://ciena.com/ns/yang/ciena-ietf-pseudowires">on</stats-collection>
+        </pseudowire>
+      </pseudowires>
+    </config>
+  </edit-config>
+</rpc>
+
+*****************************
+ERROR: application required value instance not found, or resource in use (16): /l2vpn:l2vpn-services/l2vpn:l2vpn[l2vpn:name='l2vpn680']/l2vpn:pseudowire
+*****************************
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="51">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <l2vpn-services xmlns="http://ciena.com/ns/yang/ciena-l2vpn">
+        <l2vpn>
+          <name>l2vpn680</name>
+          <service-type>vlan</service-type>
+          <forwarding-domain>l2vpn680</forwarding-domain>
+          <pseudowire>l2vpn680</pseudowire>
+        </l2vpn>
+      </l2vpn-services>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="52">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <l2vpn-services xmlns="http://ciena.com/ns/yang/ciena-l2vpn">
+        <l2vpn>
+          <name>l2vpn680</name>
+          <service-type>vlan</service-type>
+          <forwarding-domain>l2vpn680</forwarding-domain>
+          <pseudowire>l2vpn680_PW1</pseudowire>
+        </l2vpn>
+      </l2vpn-services>
+    </config>
+  </edit-config>
+</rpc>
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="59">
+  <edit-config>
+    <target>
+      <running/>
+    </target>
+    <default-operation>merge</default-operation>
+    <test-option>set</test-option>
+    <config>
+      <ldp xmlns="http://ciena.com/ns/yang/ciena/ciena-ldp">
+        <instance>
+          <tag>default</tag>
+          <target-ldp>
+            <peers>
+              <address>192.168.2.7</address>
+            </peers>
+          </target-ldp>
+        </instance>
+      </ldp>
+    </config>
+  </edit-config>
+</rpc>

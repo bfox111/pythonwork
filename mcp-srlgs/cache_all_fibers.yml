@@ -1,0 +1,33 @@
+---
+
+# This playbook gets all fibers and writes their id and link label to data/fiber_label_to_id.json.
+#
+#  This can be run periodically to keep a cached view of all fibers.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: '*** Get Fiber LinkLabels and IDs ***'
+    uri:
+      url: '{{ server }}/nsi/api/v2/search/fres?include=expectations%2Ctpes%2CnetworkConstructs%2Cplanned&limit=200&offset=0&searchFields=data.attributes.mgmtName%2Cdata.attributes.userLabel%2Cdata.attributes.nativeName%2Cdata.attributes.serviceClass%2Cdata.attributes.displayData.operationState%2Cdata.attributes.layerRate%2Cdata.attributes.layerRateQualifier%2Cdata.attributes.note%2Cdata.attributes.tpeLocations%2Cdata.attributes.neNames%2Cdata.attributes.displayData.adminState%2Cdata.attributes.displayData.intentLifeCyclePhaseString%2Cdata.attributes.displayData.intentDeploymentStateString%2Cdata.attributes.resilienceLevel%2Cdata.attributes.domainTypes%2Cdata.attributes.customerName%2Cdata.attributes.displayData.displayPhotonicSpectrumData.frequency%2Cdata.attributes.displayData.displayPhotonicSpectrumData.channel%2Cdata.attributes.displayData.displayPhotonicSpectrumData.wavelength%2Cdata.attributes.lqsData.fiber.measuredLoss%2Cdata.attributes.lqsData.fiber.modeledLoss%2Cdata.attributes.lqsData.fiber.modeledMargin%2Cdata.attributes.lqsData.fiber.method%2Cdata.attributes.lqsData.fiber.reconciled%2Cdata.attributes.description%2Cdata.attributes.tags&searchText=&serviceClass=Fiber&sortBy=name'
+      method: GET
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+    register: result
+  - name: Get FibersIDs
+    block:
+    - name: Set fiberId fact
+      set_fact:
+        cacheable: true
+        fiber_ids: "{{ result.json | json_query('data[*]') | get_all_fibers }}"
+
+
+

@@ -1,0 +1,45 @@
+---
+# This is a super playbook.  It calls other playbooks to initially set up all SRLGs
+# on the network. 
+#
+# Prior to running this, SRLGs should be assigned to fiber in the network.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+    - debug:
+        msg:
+        - 'First, assign SRLGs to fibers in the network'
+        - 'Call get_conduit_srlg.yml to get an unused conduit SRLG'
+        - 'Then call apply_srlg_to_fiber.yml with the TIDs and RLAs of each end of the Fiber and the SRLG'
+        - 'Apply the same SRLG to all fiber pairs that share the same risk'
+        - 'To see the fibers in the network, run cache_all_fibers.yml  '
+        - 'The fibers are listed in data/fiber_label_to_id.json'
+        - ' '
+        - 'Then run this playbook to setup the rest of the network'
+        - 'This playbook can be run multiple times for the dynamic network'
+        - 'When this completes, let nodes synchronize, then run show_planned_vs_discovered_srlgs.yml'
+
+- name: 'Auto-assign node SRLGs'
+  import_playbook: auto_assign_nodes.yml
+
+- name: 'Auto-assign equipment SRLGs'
+  import_playbook: auto_assign_equipment.yml
+
+- name: 'Determine shareable SRLGs'
+  import_playbook: auto_derive_shareable_srlgs.yml
+
+- name: 'Determine SRLGs for each IP interface in the network'
+  import_playbook: auto_derive_ip_intf_srlgs.yml
+
+- name: 'Audit and write Facility Bypass profiles to network'
+  import_playbook: audit_and_write_fb_profiles.yml
+
+- name: 'Check my mismatches here - planned should have values, discovered should be empty'
+  import_playbook: show_planned_vs_discovered_srlgs.yml -v
+
+- name: 'Write to network'
+  import_playbook: write_to_network.yml

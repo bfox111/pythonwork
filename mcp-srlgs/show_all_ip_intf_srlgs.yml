@@ -1,0 +1,12 @@
+---
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+      tpe_info: "{{ lookup('file', 'data/tpe_info_by_name.json') | from_json }}"
+  tasks:
+    - import_tasks: task_get_token.yml
+
+    - debug:
+        var: tpe_info
+

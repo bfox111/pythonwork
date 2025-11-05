@@ -1,0 +1,2968 @@
+URL:  <server>/nsi/api/networkConstructs
+
+Response
+
+{
+    "links": {
+        "next": "https://10.135.6.91/nsi/api/networkConstructs?offset=003200100026002434323636353431362d653438622d343366392d626361362d346432666263613264343530f07ffffffdf07ffffffd563d1909d5987e61aa93c5a432e7996f0004:OSRP_NODE&limit=30"
+    },
+    "data": [
+        {
+            "id": "0005992b-b598-3d0a-afef-1f895472fb43",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Boston",
+                    "displayIpAddress": "10.135.6.70",
+                    "displayMACAddress": "2C:39:C1:1F:D8:05",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:54:23.556Z",
+                    "lastSynchronized": "2020-06-08T21:54:23.556Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:53:00.295Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:52:59.649Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:51:32.859Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.578Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:28.902Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.srlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.srlg",
+                            "attributeSource": "relationships.srlg.id"
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.70",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-T12 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.06",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "2C:39:C1:1F:D8:05",
+                "name": "65T-Boston",
+                "longName": "65T-Boston",
+                "geoLocation": {
+                    "longitude": " -71.7015",
+                    "latitude": "42.4468"
+                },
+                "serialNumber": "NNTMRT0CT0D3",
+                "deviceVersion": "6500-T12 PACKET-OPTICAL",
+                "softwareType": "CNEP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "memberFunction": "ROADM",
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "41",
+                        "switchFabricType": "CTM",
+                        "loopbackAddresses": [
+                            "7.7.7.7"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 1048575
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "2c:39:c1:1f:d8:03"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "7.7.7.7",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "7.7.7.7",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_41",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1306H.EZ",
+                    "tidc": "enabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-41",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:53:00.276Z",
+                "srlg": [
+                    "17825793"
+                ],
+                "shareSrlg": [
+                    "17825793"
+                ],
+                "siteId": "7",
+                "siteName": "Boston"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "8ec2c5e3-b7aa-4fe5-be45-d7f9c7a18885"
+                    }
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "17825793"
+                        }
+                    ]
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825793"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "05f33875-6c37-35e0-be58-3df923cd6a65",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "CO2",
+                    "displayIpAddress": "10.135.6.28",
+                    "displayMACAddress": "54:C3:3E:41:38:05",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": "",
+                    "latitudeLongitudeString": "42.61389934751775,-71.26329073213064"
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-05-28T19:56:14.592Z",
+                    "lastSynchronized": "2020-05-28T19:56:14.592Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-05-28T19:54:44.487Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-05-28T19:54:41.695Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-05-22T03:49:06.518Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-05-22T03:48:35.254Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-05-22T03:48:32.196Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.28",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-T12 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.30",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "54:C3:3E:41:38:05",
+                "name": "CO2",
+                "longName": "CO2",
+                "serialNumber": "NNTMRT0PN4XF",
+                "deviceVersion": "6500-T12 PACKET-OPTICAL",
+                "softwareType": "POTS",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "41",
+                        "switchFabricType": "CTM",
+                        "loopbackAddresses": [
+                            "104.104.104.104"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 1048575
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "54:c3:3e:41:38:03"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All",
+                            "MEF_EPL_Option2",
+                            "MEF_EPL_EVPL"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "104.104.104.104",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "104.104.104.104",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": false
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_41",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1330H.OA",
+                    "tidc": "disabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-41",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-05-28T19:54:44.469Z",
+                "shareSrlg": [
+                    "17825795"
+                ],
+                "siteId": "1",
+                "siteName": "Waltham"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "05f33875-6c37-35e0-be58-3df923cd6a65"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "46d6c020-2501-4e61-b00c-6d9580d3fb36"
+                    }
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825795"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "1f506914-2727-3481-b8a5-4524b5beeb58",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "5170",
+                    "displayIpAddress": "10.135.6.50",
+                    "displayMACAddress": "D0:19:6A:FD:99:80",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "latitudeLongitudeString": "41.99148348444846,-71.68419633989477"
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-05-22T01:56:08.928Z",
+                    "lastSynchronized": "2020-05-22T01:56:08.928Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-05-22T01:55:50.145Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-05-22T01:54:47.369Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-05-19T15:34:11.833Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-05-19T15:33:53.706Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-05-19T15:33:52.520Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "ipAddress": "10.135.6.50",
+                "typeGroup": "PN10x",
+                "resourceType": "5170",
+                "deviceType": "5170",
+                "softwareVersion": "saos-10-04-00-0154-GA",
+                "accessIdentifier": "",
+                "macAddress": "D0:19:6A:FD:99:80",
+                "name": "5170",
+                "serialNumber": "M96D5230",
+                "softwareType": "SAOS",
+                "subnetName": "",
+                "capabilitySpecRef": "5170.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "bgpPackage": {
+                            "as": 100
+                        }
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "saos-10-04-00-0154-GA"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-05-22T01:55:13.470Z"
+            },
+            "relationships": {
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "e06086c0-a738-4ca0-b7d2-e650cec3825c"
+                    }
+                }
+            }
+        },
+        {
+            "id": "22d9ebcf-6e35-3900-acf4-6ba9a3d94fa5",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "PTS-2",
+                    "displayIpAddress": "10.135.6.21",
+                    "displayMACAddress": "C4:83:6F:5C:86:03",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:52:03.514Z",
+                    "lastSynchronized": "2020-06-08T21:52:03.514Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:51:23.942Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:51:22.116Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:51:22.072Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.450Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:28.510Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.21",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-7 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.30",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "C4:83:6F:5C:86:03",
+                "name": "PTS-2",
+                "longName": "PTS-2",
+                "geoLocation": {
+                    "longitude": "-70.9902",
+                    "latitude": "42.6145"
+                },
+                "serialNumber": "NNTMRT0HWP9P",
+                "deviceVersion": "6500-7 PACKET-OPTICAL",
+                "softwareType": "OCP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "7",
+                        "switchFabricType": "PTS",
+                        "loopbackAddresses": [
+                            "12.12.12.12"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 913406
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "c4:83:6f:5c:86:0a"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All"
+                        ],
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": false,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_7",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1330Z.OA",
+                    "tidc": "disabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-7",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:51:23.922Z",
+                "shareSrlg": [
+                    "17825796"
+                ],
+                "siteId": "0",
+                "siteName": "Waltham"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "22d9ebcf-6e35-3900-acf4-6ba9a3d94fa5"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "1d6c4895-0111-4bee-a17a-34db50bb2c64"
+                    }
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825796"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "357f00a7-b11e-38a9-bdb5-4c337cc138f0",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "PTS-1",
+                    "displayIpAddress": "10.135.6.20",
+                    "displayMACAddress": "C4:83:6F:6D:26:05",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:52:12.935Z",
+                    "lastSynchronized": "2020-06-08T21:52:12.935Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:51:28.996Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:51:28.067Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.521Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:28.591Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T19:57:20.953Z",
+                            "state": "synchronized"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.20",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-7 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.30",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "C4:83:6F:6D:26:05",
+                "name": "PTS-1",
+                "longName": "PTS-1",
+                "geoLocation": {
+                    "longitude": "-72.2030",
+                    "latitude": "42.5027"
+                },
+                "serialNumber": "NNTMRT0J29ER",
+                "deviceVersion": "6500-7 PACKET-OPTICAL",
+                "softwareType": "OCP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "7",
+                        "switchFabricType": "PTS",
+                        "loopbackAddresses": [
+                            "11.11.11.11"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 913406
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "c4:83:6f:6d:26:0c"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All"
+                        ],
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": false,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_7",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1330Z.OA",
+                    "tidc": "disabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-7",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:51:28.974Z",
+                "shareSrlg": [
+                    "17825793"
+                ],
+                "siteId": "0",
+                "siteName": "Boston"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "357f00a7-b11e-38a9-bdb5-4c337cc138f0"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "4935656a-1bc2-4859-9e50-3fb49935ab7e"
+                    }
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825793"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "43373618-3dde-3cb2-911a-ee9976c02f92",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "3926-2",
+                    "displayIpAddress": "10.135.6.37",
+                    "displayMACAddress": "54:C3:3E:87:E2:C0",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "latitudeLongitudeString": "42.0790809675807,-72.20515771394211"
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-07T02:49:17.184Z",
+                    "lastSynchronized": "2020-06-07T02:49:17.184Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-07T02:49:10.072Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-07T02:47:09.488Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-05-22T23:34:51.664Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-05-22T23:34:43.816Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-05-22T23:32:43.215Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "ipAddress": "10.135.6.37",
+                "typeGroup": "PN6x",
+                "resourceType": "3926",
+                "deviceType": "3926 Service Delivery Switch",
+                "softwareVersion": "saos-06-18-00-0183",
+                "accessIdentifier": "",
+                "macAddress": "54:C3:3E:87:E2:C0",
+                "name": "3926-2",
+                "serialNumber": "M9589775",
+                "deviceVersion": "3926 Service Delivery Switch",
+                "softwareType": "SAOS",
+                "softwareImage": "saos-06-18-00-0183",
+                "subnetName": "",
+                "capabilitySpecRef": "3926.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "loopbackAddresses": [
+                            "18.18.18.18"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 256018,
+                            "maxValue": 495903
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "mgmtVlans": [
+                            "127",
+                            "0"
+                        ],
+                        "benchmarkMacs": [
+                            "54:c3:3e:87:e2:c5"
+                        ],
+                        "cosProfileNames": [
+                            "DefaultFcosRcos"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "18.18.18.18",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "18.18.18.18",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": false
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_6x_Common_FG:1:1",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ],
+                        "trafficProfileMode": "globalL2L3"
+                    }
+                ],
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-07T02:49:10.043Z"
+            },
+            "relationships": {
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "83a99fb4-9b56-4048-a376-fa20162e57c1"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4db9877d-333d-3348-bcb1-1560cddc0101",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "3926-4",
+                    "displayIpAddress": "10.135.6.39",
+                    "displayMACAddress": "74:87:BB:6D:80:C0",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "latitudeLongitudeString": "42.06884980566071,-70.78087105851924"
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-05-22T03:50:18.364Z",
+                    "lastSynchronized": "2020-05-22T03:50:18.364Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-05-22T03:50:18.113Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-05-22T03:50:18.104Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-05-22T03:49:59.623Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-05-22T03:49:59.607Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-05-22T03:49:53.996Z",
+                            "state": "synchronizing"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "ipAddress": "10.135.6.39",
+                "typeGroup": "PN6x",
+                "resourceType": "3926",
+                "deviceType": "3926 Service Delivery Switch",
+                "softwareVersion": "saos-06-18-00-1848",
+                "accessIdentifier": "",
+                "macAddress": "74:87:BB:6D:80:C0",
+                "name": "3926-4",
+                "serialNumber": "M9377174",
+                "deviceVersion": "3926 Service Delivery Switch",
+                "softwareType": "SAOS",
+                "softwareImage": "saos-06-18-00-1848",
+                "subnetName": "",
+                "capabilitySpecRef": "3926.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 4095
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 8192,
+                            "maxValue": 495903
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 4096,
+                            "maxValue": 8191
+                        },
+                        "mgmtVlans": [
+                            "127",
+                            "0"
+                        ],
+                        "benchmarkMacs": [
+                            "74:87:bb:6d:80:c5"
+                        ],
+                        "cosProfileNames": [
+                            "DefaultFcosRcos"
+                        ],
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": false,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": false
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_6x_Common_FG:1:1",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ],
+                        "trafficProfileMode": "port"
+                    }
+                ],
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-05-22T03:49:49.486Z"
+            },
+            "relationships": {
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "fe55badd-03ad-4f31-9866-f3f2b6f5796e"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Waltham",
+                    "displayIpAddress": "10.135.6.62",
+                    "displayMACAddress": "2C:39:C1:1F:C8:05",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:54:40.119Z",
+                    "lastSynchronized": "2020-06-08T21:54:40.119Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:53:09.332Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:53:08.647Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:51:33.133Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.683Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.003Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.srlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.srlg",
+                            "attributeSource": "relationships.srlg.id"
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.62",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-T12 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.06",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "2C:39:C1:1F:C8:05",
+                "name": "65T-Waltham",
+                "longName": "65T-Waltham",
+                "geoLocation": {
+                    "longitude": "-71.2743",
+                    "latitude": "42.4462"
+                },
+                "serialNumber": "NNTMRT0CT0D0",
+                "deviceVersion": "6500-T12 PACKET-OPTICAL",
+                "softwareType": "CNEP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "memberFunction": "ROADM",
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "41",
+                        "switchFabricType": "CTM",
+                        "loopbackAddresses": [
+                            "9.9.9.9"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 1048575
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "2c:39:c1:1f:c8:03"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "9.9.9.9",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "9.9.9.9",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_41",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1306H.EZ",
+                    "tidc": "enabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-41",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:53:09.306Z",
+                "srlg": [
+                    "17825796"
+                ],
+                "shareSrlg": [
+                    "17825796"
+                ],
+                "siteId": "9",
+                "siteName": "Waltham"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "78dad93e-6b93-4fe0-842b-0d910495737c"
+                    }
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "17825796"
+                        }
+                    ]
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825796"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "82847413-06e0-3aef-9ea2-70cb6623b858",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "PTS-6",
+                    "displayIpAddress": "10.135.6.25",
+                    "displayMACAddress": "C4:83:6F:5C:55:E6",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:52:09.148Z",
+                    "lastSynchronized": "2020-06-08T21:52:09.148Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:51:27.700Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:51:26.004Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.290Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:28.306Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T19:57:13.807Z",
+                            "state": "synchronized"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.25",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-7 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.06",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "C4:83:6F:5C:55:E6",
+                "name": "PTS-6",
+                "longName": "PTS-6",
+                "geoLocation": {
+                    "longitude": "-71.5151",
+                    "latitude": "42.0992"
+                },
+                "serialNumber": "NNTMRT0HR214",
+                "deviceVersion": "6500-7 PACKET-OPTICAL",
+                "softwareType": "OCP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "7",
+                        "switchFabricType": "PTS",
+                        "loopbackAddresses": [
+                            "1.1.1.1"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 913406
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "c4:83:6f:5c:55:ed"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "1.1.1.1",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "1.1.1.1",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_7",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1306Z.EZ",
+                    "tidc": "disabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-7",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:51:27.682Z",
+                "siteId": "0",
+                "siteName": "PTS-6"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "82847413-06e0-3aef-9ea2-70cb6623b858"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "925e25cc-15eb-4560-b72d-90c22539df69"
+                    }
+                }
+            }
+        },
+        {
+            "id": "8a280fbc-33e7-335e-9bca-46a72787a235",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "PTS-5",
+                    "displayIpAddress": "10.135.6.24",
+                    "displayMACAddress": "C4:83:6F:5F:60:C1",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:51:56.667Z",
+                    "lastSynchronized": "2020-06-08T21:51:56.667Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:50:52.352Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:50:50.384Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:50:50.343Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.498Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:28.474Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.24",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-7 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.30",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "C4:83:6F:5F:60:C1",
+                "name": "PTS-5",
+                "longName": "PTS-5",
+                "geoLocation": {
+                    "longitude": "-72.2197",
+                    "latitude": "42.1999"
+                },
+                "serialNumber": "NNTMRT0HWPE7",
+                "deviceVersion": "6500-7 PACKET-OPTICAL",
+                "softwareType": "OCP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "7",
+                        "switchFabricType": "PTS",
+                        "loopbackAddresses": [
+                            "2.2.2.2"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 913406
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "c4:83:6f:5f:60:c8"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All"
+                        ],
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": false,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_7",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1330Z.OA",
+                    "tidc": "disabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-7",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:50:52.328Z",
+                "shareSrlg": [
+                    "17825794"
+                ],
+                "siteId": "0",
+                "siteName": "Cambridge"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "8a280fbc-33e7-335e-9bca-46a72787a235"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "3370094d-4e4e-4ebf-9142-3e818fa8c8e5"
+                    }
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825794"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "9c2c22f1-a11a-3080-9467-dcab027045af",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "CO1",
+                    "displayIpAddress": "10.135.6.32",
+                    "displayMACAddress": "54:C3:3E:16:48:05",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": "",
+                    "latitudeLongitudeString": "42.61305403584831,-71.68598225567536"
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:51:46.573Z",
+                    "lastSynchronized": "2020-06-08T21:51:46.573Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:50:09.980Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:50:06.222Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T19:57:01.522Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-06-08T19:56:14.238Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T19:56:08.338Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.32",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-T12 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.06",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "54:C3:3E:16:48:05",
+                "name": "CO1",
+                "longName": "CO1",
+                "serialNumber": "NNTMRT0PE7MF",
+                "deviceVersion": "6500-T12 PACKET-OPTICAL",
+                "softwareType": "POTS",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "41",
+                        "switchFabricType": "CTM",
+                        "loopbackAddresses": [
+                            "103.103.103.103"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 1048575
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "54:c3:3e:16:48:03"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All",
+                            "testing"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "103.103.103.103",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "103.103.103.103",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_41",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1306H.EZ",
+                    "tidc": "disabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-41",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:50:09.962Z",
+                "shareSrlg": [
+                    "17825793"
+                ],
+                "siteId": "0",
+                "siteName": "Boston"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "9c2c22f1-a11a-3080-9467-dcab027045af"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "d2435d6e-e620-4154-b0a3-bcd854f308aa"
+                    }
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825793"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "bcb1378f-ee5a-32f6-9b24-a66d98da368c",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "PTS-3",
+                    "displayIpAddress": "10.135.6.22",
+                    "displayMACAddress": "C4:83:6F:5C:7C:01",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:51:56.705Z",
+                    "lastSynchronized": "2020-06-08T21:51:56.705Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:50:51.557Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:50:49.817Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.341Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:28.431Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T19:57:24.174Z",
+                            "state": "synchronized"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.22",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-7 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.30",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "C4:83:6F:5C:7C:01",
+                "name": "PTS-3",
+                "longName": "PTS-3",
+                "geoLocation": {
+                    "longitude": "-70.9839",
+                    "latitude": "42.1479"
+                },
+                "serialNumber": "NNTMRT0HWP9H",
+                "deviceVersion": "6500-7 PACKET-OPTICAL",
+                "softwareType": "OCP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "7",
+                        "switchFabricType": "PTS",
+                        "loopbackAddresses": [
+                            "13.13.13.13"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 913406
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "c4:83:6f:5c:7c:08"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All"
+                        ],
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": false,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_7",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1330Z.OA,REL1306Z.EZ",
+                    "tidc": "disabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-7",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:50:51.525Z",
+                "siteId": "0",
+                "siteName": "PTS-3"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "bcb1378f-ee5a-32f6-9b24-a66d98da368c"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "dd13a824-336f-4fe4-b933-357ff4737f31"
+                    }
+                }
+            }
+        },
+        {
+            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Cambridge",
+                    "displayIpAddress": "10.135.6.71",
+                    "displayMACAddress": "2C:39:C1:1F:B8:05",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:53:51.713Z",
+                    "lastSynchronized": "2020-06-08T21:53:51.713Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:52:49.389Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:52:48.737Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:50:56.784Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.907Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.233Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.srlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.srlg",
+                            "attributeSource": "relationships.srlg.id"
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.71",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-T12 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.06",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "2C:39:C1:1F:B8:05",
+                "name": "65T-Cambridge",
+                "longName": "65T-Cambridge",
+                "geoLocation": {
+                    "longitude": "-71.7008",
+                    "latitude": "42.2508"
+                },
+                "serialNumber": "NNTMRT0CT0D2",
+                "deviceVersion": "6500-T12 PACKET-OPTICAL",
+                "softwareType": "CNEP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "memberFunction": "ROADM",
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "41",
+                        "switchFabricType": "CTM",
+                        "loopbackAddresses": [
+                            "8.8.8.8"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 1048575
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "2c:39:c1:1f:b8:03"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "UNI-ENNI-FCOS-RCOS-MAP",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All",
+                            "ce2.0",
+                            "option1"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "8.8.8.8",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "8.8.8.8",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_41",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1306H.EZ",
+                    "tidc": "enabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-41",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:52:49.371Z",
+                "srlg": [
+                    "17825794"
+                ],
+                "shareSrlg": [
+                    "17825794"
+                ],
+                "siteId": "8",
+                "siteName": "Cambridge"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "723bff6d-b879-4c7f-8059-29409e8f4415"
+                    }
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "17825794"
+                        }
+                    ]
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825794"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "eb5e92b2-c4db-376a-a404-b88e0f21b73f",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "3926-1",
+                    "displayIpAddress": "10.135.6.36",
+                    "displayMACAddress": "14:4E:2A:35:58:00",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "latitudeLongitudeString": "42.05605853402256,-71.83874848565196"
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-06T20:39:14.549Z",
+                    "lastSynchronized": "2020-06-06T20:39:14.549Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-06T20:39:09.372Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-06T20:37:08.761Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-05-22T01:54:57.497Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-05-22T01:54:48.455Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-05-22T01:54:47.184Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "ipAddress": "10.135.6.36",
+                "typeGroup": "PN6x",
+                "resourceType": "3926",
+                "deviceType": "3926 Service Delivery Switch",
+                "softwareVersion": "saos-06-18-00-0183",
+                "accessIdentifier": "",
+                "macAddress": "14:4E:2A:35:58:00",
+                "name": "3926-1",
+                "serialNumber": "M9685029",
+                "deviceVersion": "3926 Service Delivery Switch",
+                "softwareType": "SAOS",
+                "softwareImage": "saos-06-18-00-0183",
+                "subnetName": "",
+                "capabilitySpecRef": "3926.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "loopbackAddresses": [
+                            "17.17.17.17"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 256018,
+                            "maxValue": 495903
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "mgmtVlans": [
+                            "127",
+                            "0"
+                        ],
+                        "benchmarkMacs": [
+                            "14:4e:2a:35:58:05"
+                        ],
+                        "cosProfileNames": [
+                            "DefaultFcosRcos"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "17.17.17.17",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "17.17.17.17",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": false
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_6x_Common_FG:1:1",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ],
+                        "trafficProfileMode": "globalL2L3"
+                    }
+                ],
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-06T20:39:09.346Z"
+            },
+            "relationships": {
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "476ac6bc-4c7e-4fde-ba09-9cb6a32a8d45"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Weston",
+                    "displayIpAddress": "10.135.6.63",
+                    "displayMACAddress": "2C:39:C1:1E:B0:05",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:55:06.152Z",
+                    "lastSynchronized": "2020-06-08T21:55:06.152Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:53:24.821Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:53:24.117Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:50:48.579Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.908Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.253Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.srlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.srlg",
+                            "attributeSource": "relationships.srlg.id"
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.63",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-T12 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.06",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "2C:39:C1:1E:B0:05",
+                "name": "65T-Weston",
+                "longName": "65T-Weston",
+                "geoLocation": {
+                    "longitude": "-71.2764",
+                    "latitude": "42.2399"
+                },
+                "serialNumber": "NNTMRT0CT0D1",
+                "deviceVersion": "6500-T12 PACKET-OPTICAL",
+                "softwareType": "CNEP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "memberFunction": "ROADM",
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "41",
+                        "switchFabricType": "CTM",
+                        "loopbackAddresses": [
+                            "10.10.10.10"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 1048575
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "2c:39:c1:1e:b0:03"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "UNI-ENNI-FCOS-RCOS-MAP",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All",
+                            "option1"
+                        ],
+                        "bgpPackage": {
+                            "as": 100,
+                            "routerId": "10.10.10.10",
+                            "rrConfig": {
+                                "configured": true,
+                                "clusters": [
+                                    {
+                                        "clusterId": "10.10.10.10",
+                                        "clientToClient": {
+                                            "intraCluster": "enabled"
+                                        }
+                                    }
+                                ]
+                            },
+                            "frr": {
+                                "ipv4Unicast": "disabled",
+                                "ipv4LabeledUnicast": "disabled"
+                            }
+                        },
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": true,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_41",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1306H.EZ",
+                    "tidc": "enabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-41",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:53:24.803Z",
+                "srlg": [
+                    "17825795"
+                ],
+                "shareSrlg": [
+                    "17825795"
+                ],
+                "siteId": "10",
+                "siteName": "Weston"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "7034bd5c-0ef4-431f-803b-36679b6b641a"
+                    }
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "17825795"
+                        }
+                    ]
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825795"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "fcd01f84-1914-36c0-84ea-7fcb1d5804d9",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "PTS-4",
+                    "displayIpAddress": "10.135.6.23",
+                    "displayMACAddress": "C4:83:6F:5F:70:01",
+                    "displaySyncState": "synchronized"
+                },
+                "userData": {
+                    "SHELF-1-SUBNETNAME": ""
+                },
+                "syncState": {
+                    "state": "synchronized",
+                    "lastStateUpdated": "2020-06-08T21:52:13.510Z",
+                    "lastSynchronized": "2020-06-08T21:52:13.510Z",
+                    "stateHistory": [
+                        {
+                            "time": "2020-06-08T21:51:34.277Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:51:32.394Z",
+                            "state": "aborted"
+                        },
+                        {
+                            "time": "2020-06-08T21:50:51.642Z",
+                            "state": "synchronized"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:29.438Z",
+                            "state": "synchronizing"
+                        },
+                        {
+                            "time": "2020-06-08T21:49:28.475Z",
+                            "state": "aborted"
+                        }
+                    ]
+                },
+                "resourceState": "discovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.shareSrlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.shareSrlg",
+                            "attributeSource": "relationships.shareSrlg.id"
+                        }
+                    ]
+                },
+                "tags": [
+                    "NorthEastRegion"
+                ],
+                "ipAddress": "10.135.6.23",
+                "typeGroup": "Ciena6500",
+                "resourceType": "6500",
+                "deviceType": "6500-7 Packet-Optical Shelf Assembly",
+                "softwareVersion": "13.06",
+                "accessIdentifier": "SHELF-1",
+                "macAddress": "C4:83:6F:5F:70:01",
+                "name": "PTS-4",
+                "longName": "PTS-4",
+                "geoLocation": {
+                    "longitude": "-71.1837",
+                    "latitude": "42.0866"
+                },
+                "serialNumber": "NNTMRT0HWPEC",
+                "deviceVersion": "6500-7 PACKET-OPTICAL",
+                "softwareType": "OCP",
+                "softwareImage": "",
+                "subnetName": "",
+                "numberOfShelves": 1,
+                "capabilitySpecRef": "6500.json",
+                "networkConstructType": "networkElement",
+                "l2Data": [
+                    {
+                        "shelf": "1",
+                        "eqptGrp": "7",
+                        "switchFabricType": "PTS",
+                        "loopbackAddresses": [
+                            "14.14.14.14"
+                        ],
+                        "staticTunnelLabelRange": {
+                            "minValue": 16,
+                            "maxValue": 128016
+                        },
+                        "dynamicLabelRange": {
+                            "minValue": 32768,
+                            "maxValue": 913406
+                        },
+                        "staticVcLabelRange": {
+                            "minValue": 128017,
+                            "maxValue": 256017
+                        },
+                        "benchmarkMacs": [
+                            "c4:83:6f:5f:70:08"
+                        ],
+                        "cosProfileNames": [
+                            "Default_ResolvedCosMap",
+                            "Default_ProtocolResolvedCosMap"
+                        ],
+                        "cftProfileNames": [
+                            "Default_Tunnel-All"
+                        ],
+                        "l2NodeRoutingCapabilities": {
+                            "isBGPEnabled": false,
+                            "isMPLSEnabled": true,
+                            "isQiQEnabled": true,
+                            "isRSVPTEEnabled": true
+                        },
+                        "fgiSpecsRefList": [
+                            "Packet_8x_Common_FG:1:1_7",
+                            "Packet_Must_Not_Connect_ETHERNET_FG:1:1"
+                        ],
+                        "externalFgiSpecsRefList": [
+                            "MPLS_Dynamic_FG:1:1"
+                        ]
+                    }
+                ],
+                "additionalAttributes": {
+                    "availaibleReleases": "REL1306Z.EZ",
+                    "tidc": "disabled",
+                    "isFlexCapable": "true",
+                    "eqptGroups": "EQPTGRP-1-7",
+                    "subtending_passive": "false",
+                    "slte": "false"
+                },
+                "associationState": "GOA",
+                "associationStateLastUpdatedTime": "2020-06-08T21:51:33.391Z",
+                "shareSrlg": [
+                    "17825795"
+                ],
+                "siteId": "0",
+                "siteName": "Weston"
+            },
+            "relationships": {
+                "networkConstructPlanned": {
+                    "data": {
+                        "type": "networkConstructPlanned",
+                        "id": "fcd01f84-1914-36c0-84ea-7fcb1d5804d9"
+                    }
+                },
+                "managementSession": {
+                    "data": {
+                        "type": "managementSessions",
+                        "id": "fcb56dcd-8e80-4648-8b32-965523aeec1b"
+                    }
+                },
+                "shareSrlg": {
+                    "data": [
+                        {
+                            "type": "shareSrlg",
+                            "id": "17825795"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "10e8703e-0442-3a4d-8705-ed302707318f",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+                    }
+                }
+            }
+        },
+        {
+            "id": "1c2985c4-bfad-384f-9f15-492501874e10",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "357f00a7-b11e-38a9-bdb5-4c337cc138f0"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4e3a7803-808c-365e-b43d-ddaed9ae5846",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "22d9ebcf-6e35-3900-acf4-6ba9a3d94fa5"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4ff5a5ee-8011-30dd-9a9b-01673dd1190a",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "bcb1378f-ee5a-32f6-9b24-a66d98da368c"
+                    }
+                }
+            }
+        },
+        {
+            "id": "5be42bb1-09ac-3de1-82c3-3c8fb958a216",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "fcd01f84-1914-36c0-84ea-7fcb1d5804d9"
+                    }
+                }
+            }
+        },
+        {
+            "id": "5f3820ce-029a-3c58-92d9-5ba731565ba9",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "8a280fbc-33e7-335e-9bca-46a72787a235"
+                    }
+                }
+            }
+        },
+        {
+            "id": "663a7e30-2a5a-3945-b96c-87fc5d33d4f8",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "9c2c22f1-a11a-3080-9467-dcab027045af"
+                    }
+                }
+            }
+        },
+        {
+            "id": "6cc49477-5b55-3a4a-a3e2-f2cb152047a0",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+                    }
+                }
+            }
+        },
+        {
+            "id": "875a5ee5-bc72-3bc9-9ad9-257229c100a5",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                    }
+                }
+            }
+        },
+        {
+            "id": "d6245413-6b00-3d0a-88d3-225793157bb4",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "05f33875-6c37-35e0-be58-3df923cd6a65"
+                    }
+                }
+            }
+        },
+        {
+            "id": "d7846be0-2e53-3ff1-8abe-f04d44eb5099",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                    }
+                }
+            }
+        },
+        {
+            "id": "eccbf160-254f-3c09-a686-2601a4808b44",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "1"
+                },
+                "identifiers": [
+                    {
+                        "subnetName": ""
+                    }
+                ],
+                "resourceState": "discovered",
+                "name": "1",
+                "networkConstructType": "shelf"
+            },
+            "relationships": {
+                "parentNetworkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "82847413-06e0-3aef-9ea2-70cb6623b858"
+                    }
+                }
+            }
+        },
+        {
+            "id": "0d520b3c-e69f-4344-a19d-23109ec05cd0",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Boston"
+                },
+                "identifiers": [
+                    {
+                        "networkConstructId": "0005992b-b598-3d0a-afef-1f895472fb43",
+                        "nodalId": "OSRP0-1-1"
+                    }
+                ],
+                "resourceState": "discovered",
+                "accessIdentifier": "OSRP0-1-1",
+                "name": "65T-Boston",
+                "modelType": "controlPlane",
+                "networkConstructType": "osrpNode",
+                "additionalAttributes": {
+                    "alarmResourceId": "OSRP0-1-1",
+                    "physicalNeName": "65T-Boston",
+                    "concreteNeName": "65T-Boston",
+                    "nodeId": "0007",
+                    "shelves": "1"
+                }
+            },
+            "relationships": {
+                "concrete": {
+                    "data": [
+                        {
+                            "type": "networkConstructs",
+                            "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "42665416-e48b-43f9-bca6-4d2fbca2d450",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Waltham"
+                },
+                "identifiers": [
+                    {
+                        "networkConstructId": "4e02de6f-472c-32df-a2e4-9582f8e69cc7",
+                        "nodalId": "OSRP0-1-1"
+                    }
+                ],
+                "resourceState": "discovered",
+                "accessIdentifier": "OSRP0-1-1",
+                "name": "65T-Waltham",
+                "modelType": "controlPlane",
+                "networkConstructType": "osrpNode",
+                "additionalAttributes": {
+                    "alarmResourceId": "OSRP0-1-1",
+                    "physicalNeName": "65T-Waltham",
+                    "concreteNeName": "65T-Waltham",
+                    "nodeId": "0009",
+                    "shelves": "1"
+                }
+            },
+            "relationships": {
+                "concrete": {
+                    "data": [
+                        {
+                            "type": "networkConstructs",
+                            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

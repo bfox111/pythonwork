@@ -1,0 +1,37 @@
+# This task awaits job results on asynchronous calls.  There is no callback.
+# Prints MCPs summary of results
+# With -v switch, prints complete output
+#
+# Authors: Jeff Groom <jgroom@ciena.com>, Barbara A. Fox <bfox@ciena.com>
+
+-
+  name: 'await job completion'
+  uri:
+    url: '{{ server }}/ifd/api/v2/srlg/job/{{ job_id }}/details'
+    method: GET
+    validate_certs: no
+    headers:
+      Content-Type: application/json
+      Authorization: "Bearer {{ token }}"
+    body_format: json
+    status_code:
+    - 200
+    - 201
+    - 202
+    - 204
+  register: response
+  retries: 600
+  delay: 5
+  until: response.json.data.attributes.status == 'completed'
+  failed_when: response.json.data.attributes.status == 'failed'
+
+- name: Get summary of results
+  set_fact:
+    cacheable: false
+    results: "{{ response.json.data.attributes.message }}"
+
+- debug:
+    var: results
+- debug:
+    var: response.json.data
+    verbosity: 1

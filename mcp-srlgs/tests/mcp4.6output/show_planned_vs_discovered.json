@@ -1,0 +1,24 @@
+{
+    "data": [
+        {
+            "resourceType": "tpes",
+            "resourceId": "05f33875-6c37-35e0-be58-3df923cd6a65::TPE_1_FTP_IPDATA_ipi-6-7",
+            "discoveredSrlgs": [],
+            "plannedSrlgs": [
+                "17825796",
+                "23068675",
+                "23068692"
+            ]
+        },
+        {
+            "resourceType": "tpes",
+            "resourceId": "05f33875-6c37-35e0-be58-3df923cd6a65::TPE_1_FTP_IPDATA_ipi-7-7",
+            "discoveredSrlgs": [],
+            "plannedSrlgs": [
+                "23068689",
+                "23068673",
+                "17825796"
+            ]
+        }
+    ]
+}

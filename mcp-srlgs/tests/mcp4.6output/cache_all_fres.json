@@ -1,0 +1,2648 @@
+{
+    "meta": {
+        "total": 12
+    },
+    "links": {
+        "current": "https://10.135.6.91/nsi/api/v2/search/fres?include=expectations,tpes,networkConstructs,planned&limit=200&offset=0&searchFields=data.attributes.mgmt%5C%0AName,data.attributes.userLabel,data.attributes.nativeName,data.attributes.serviceClass,data.attributes.displayData.operationStat%5C%0Ae,data.attributes.layerRate,data.attributes.layerRateQualifier,data.attributes.note,data.attributes.tpeLocations,data.attributes%5C%0A.neNames,data.attributes.displayData.adminState,data.attributes.displayData.intentLifeCyclePhaseString,data.attributes.displayDa%5C%0Ata.intentDeploymentStateString,data.attributes.resilienceLevel,data.attributes.domainTypes,data.attributes.customerName,data.att%5C%0Aributes.displayData.displayPhotonicSpectrumData.frequency,data.attributes.displayData.displayPhotonicSpectrumData.channel,data.a%5C%0Attributes.displayData.displayPhotonicSpectrumData.wavelength,data.attributes.lqsData.fiber.measuredLoss,data.attributes.lqsData.%5C%0Afiber.modeledLoss,data.attributes.lqsData.fiber.modeledMargin,data.attributes.lqsData.fiber.method,data.attributes.lqsData.fiber%5C%0A.reconciled,data.attributes.description,data.attributes.tags&searchText=&serviceClass=Fiber&sortBy=name"
+    },
+    "data": [
+        {
+            "id": "-1231482308859740627",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "discovered",
+                "serviceClass": "Fiber",
+                "linkLabel": "65T-Boston:1-1-5,65T-Cambridge:1-1-8",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected"
+            },
+            "relationships": {
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "-1231482308859740627"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "-1231482308859740627:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "-1231482308859740627:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "-9037444379422239446"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "-4134680337595784627",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "plannedAndDiscovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.srlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.srlg",
+                            "attributeSource": "relationships.srlg.id"
+                        }
+                    ]
+                },
+                "serviceClass": "Fiber",
+                "linkLabel": "65T-Boston:1-2-5,65T-Waltham:1-1-8",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected",
+                "srlg": [
+                    "16777217"
+                ]
+            },
+            "relationships": {
+                "frePlanned": {
+                    "data": {
+                        "type": "frePlanned",
+                        "id": "-4134680337595784627"
+                    }
+                },
+                "freExpectations": {
+                    "data": [
+                        {
+                            "type": "freExpectations",
+                            "id": "-4134680337595784627::current"
+                        }
+                    ]
+                },
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "-4134680337595784627"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "-4134680337595784627:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "-4134680337595784627:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "7993300376646051021"
+                        }
+                    ]
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "16777217"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "-4429078174125413972",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "plannedAndDiscovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.srlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.srlg",
+                            "attributeSource": "relationships.srlg.id"
+                        }
+                    ]
+                },
+                "serviceClass": "Fiber",
+                "lqsData": {
+                    "status": "good",
+                    "fiber": {
+                        "measuredLoss": 10.91,
+                        "method": "totalPower",
+                        "reconciled": false
+                    }
+                },
+                "linkLabel": "65T-Boston:1-2-8,65T-Waltham:1-1-5",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected",
+                "srlg": [
+                    "16777217"
+                ]
+            },
+            "relationships": {
+                "frePlanned": {
+                    "data": {
+                        "type": "frePlanned",
+                        "id": "-4429078174125413972"
+                    }
+                },
+                "freExpectations": {
+                    "data": [
+                        {
+                            "type": "freExpectations",
+                            "id": "-4429078174125413972::current"
+                        }
+                    ]
+                },
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "-4429078174125413972"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "-4429078174125413972:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "-4429078174125413972:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "-836650516353834917"
+                        }
+                    ]
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "16777217"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "-6154673980610117634",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "discovered",
+                "serviceClass": "Fiber",
+                "lqsData": {
+                    "status": "good",
+                    "fiber": {
+                        "measuredLoss": 11.08,
+                        "method": "totalPower",
+                        "reconciled": false
+                    }
+                },
+                "linkLabel": "65T-Waltham:1-12-5,65T-Weston:1-12-8",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected"
+            },
+            "relationships": {
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "-6154673980610117634"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "-6154673980610117634:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "-6154673980610117634:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "-6396806953687466665"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "-6368969267848149236",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "discovered",
+                "serviceClass": "Fiber",
+                "linkLabel": "65T-Cambridge:1-12-8,65T-Weston:1-1-5",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected"
+            },
+            "relationships": {
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "-6368969267848149236"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "-6368969267848149236:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "-6368969267848149236:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "-7572849823021376770"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "-644916837775763993",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "discovered",
+                "serviceClass": "Fiber",
+                "linkLabel": "65T-Boston:1-1-8,65T-Cambridge:1-1-5",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected"
+            },
+            "relationships": {
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "-644916837775763993"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "-644916837775763993:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "-644916837775763993:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "-7909277473939667260"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "-7901891803246072779",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "discovered",
+                "serviceClass": "Fiber",
+                "lqsData": {
+                    "status": "good",
+                    "fiber": {
+                        "measuredLoss": 11.08,
+                        "method": "totalPower",
+                        "reconciled": false
+                    }
+                },
+                "linkLabel": "65T-Waltham:1-12-8,65T-Weston:1-12-5",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected"
+            },
+            "relationships": {
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "-7901891803246072779"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "-7901891803246072779:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "-7901891803246072779:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "166319802478232224"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "372537836996743803",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "plannedAndDiscovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.srlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.srlg",
+                            "attributeSource": "relationships.srlg.id"
+                        }
+                    ]
+                },
+                "serviceClass": "Fiber",
+                "lqsData": {
+                    "status": "good",
+                    "fiber": {
+                        "measuredLoss": 10.9,
+                        "method": "totalPower",
+                        "reconciled": false
+                    }
+                },
+                "linkLabel": "65T-Boston:1-12-5,65T-Weston:1-2-8",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected",
+                "srlg": [
+                    "16777217"
+                ]
+            },
+            "relationships": {
+                "frePlanned": {
+                    "data": {
+                        "type": "frePlanned",
+                        "id": "372537836996743803"
+                    }
+                },
+                "freExpectations": {
+                    "data": [
+                        {
+                            "type": "freExpectations",
+                            "id": "372537836996743803::current"
+                        }
+                    ]
+                },
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "372537836996743803"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "372537836996743803:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "372537836996743803:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "5365055222637401992"
+                        }
+                    ]
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "16777217"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "458192901105857635",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "discovered",
+                "serviceClass": "Fiber",
+                "linkLabel": "65T-Cambridge:1-2-5,65T-Waltham:1-2-8",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected"
+            },
+            "relationships": {
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "458192901105857635"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "458192901105857635:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "458192901105857635:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "7396708994313332846"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "4654806977122748861",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "discovered",
+                "serviceClass": "Fiber",
+                "lqsData": {
+                    "status": "good",
+                    "fiber": {
+                        "measuredLoss": 10.97,
+                        "method": "totalPower",
+                        "reconciled": false
+                    }
+                },
+                "linkLabel": "65T-Cambridge:1-12-5,65T-Weston:1-1-8",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected"
+            },
+            "relationships": {
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "4654806977122748861"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "4654806977122748861:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "4654806977122748861:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "6306565111006421819"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "6547541799339513295",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "complete in network",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "assuring",
+                    "intentDeploymentState": "complete fully ready"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Deployed",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Deployed"
+                },
+                "resourceState": "plannedAndDiscovered",
+                "policies": {
+                    "defaultAttributeSourcePolicy": "discoveredOverPlanned",
+                    "overrides": [
+                        {
+                            "attributeName": "relationships.srlg",
+                            "policies": [
+                                "plannedOverDiscovered"
+                            ]
+                        },
+                        {
+                            "attributeName": "attributes.srlg",
+                            "attributeSource": "relationships.srlg.id"
+                        }
+                    ]
+                },
+                "serviceClass": "Fiber",
+                "lqsData": {
+                    "status": "good",
+                    "fiber": {
+                        "measuredLoss": 10.82,
+                        "method": "totalPower",
+                        "reconciled": false
+                    }
+                },
+                "linkLabel": "65T-Boston:1-12-8,65T-Weston:1-2-5",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected",
+                "srlg": [
+                    "16777217"
+                ]
+            },
+            "relationships": {
+                "frePlanned": {
+                    "data": {
+                        "type": "frePlanned",
+                        "id": "6547541799339513295"
+                    }
+                },
+                "freExpectations": {
+                    "data": [
+                        {
+                            "type": "freExpectations",
+                            "id": "6547541799339513295::current"
+                        }
+                    ]
+                },
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "6547541799339513295"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "6547541799339513295:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "6547541799339513295:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "7452799422977494511"
+                        }
+                    ]
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "16777217"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "7763540550343241033",
+            "type": "fres",
+            "attributes": {
+                "operationState": "In Service",
+                "deploymentState": "discovered",
+                "derivedAttributes": {
+                    "intentLifeCyclePhase": "adopting discovered",
+                    "intentDeploymentState": "waiting to adopt"
+                },
+                "displayData": {
+                    "intentLifeCyclePhaseString": "Discovered",
+                    "operationState": "Up",
+                    "adminState": "Enabled",
+                    "displayDeploymentState": "Discovered"
+                },
+                "resourceState": "discovered",
+                "serviceClass": "Fiber",
+                "linkLabel": "65T-Cambridge:1-2-8,65T-Waltham:1-2-5",
+                "userLabel": "",
+                "mgmtName": "",
+                "nativeName": "",
+                "layerRate": "OTS",
+                "networkRole": "FREAP",
+                "directionality": "unidirectional",
+                "topologySources": [
+                    "stitched"
+                ],
+                "adminState": "In Service",
+                "active": true,
+                "additionalAttributes": {
+                    "isActual": "true"
+                },
+                "reliability": "auto",
+                "resilienceLevel": "unprotected"
+            },
+            "relationships": {
+                "freDiscovered": {
+                    "data": {
+                        "type": "freDiscovered",
+                        "id": "7763540550343241033"
+                    }
+                },
+                "endPoints": {
+                    "data": [
+                        {
+                            "type": "endPoints",
+                            "id": "7763540550343241033:1"
+                        },
+                        {
+                            "type": "endPoints",
+                            "id": "7763540550343241033:2"
+                        }
+                    ]
+                },
+                "partitionFres": {
+                    "data": [
+                        {
+                            "type": "fres",
+                            "id": "1201072233055735247"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "included": [
+        {
+            "id": "-1231482308859740627:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_1-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-1231482308859740627:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_1-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-4134680337595784627:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_2-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-4134680337595784627:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_1-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-4134680337595784627::current",
+            "type": "freExpectations",
+            "attributes": {
+                "srlg": [
+                    "16777217"
+                ],
+                "policies": [
+                    {
+                        "type": "lifecycle",
+                        "policy": "autoDeleteOnDeEnroll"
+                    }
+                ],
+                "active": true
+            },
+            "relationships": {
+                "serviceIntent": {
+                    "data": {
+                        "type": "serviceIntents",
+                        "id": "-4134680337595784627::-4134680337595784627::current"
+                    }
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "16777217"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "-4429078174125413972:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_1-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-4429078174125413972:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_2-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-4429078174125413972::current",
+            "type": "freExpectations",
+            "attributes": {
+                "srlg": [
+                    "16777217"
+                ],
+                "policies": [
+                    {
+                        "type": "lifecycle",
+                        "policy": "autoDeleteOnDeEnroll"
+                    }
+                ],
+                "active": true
+            },
+            "relationships": {
+                "serviceIntent": {
+                    "data": {
+                        "type": "serviceIntents",
+                        "id": "-4429078174125413972::-4429078174125413972::current"
+                    }
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "16777217"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "-6154673980610117634:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_12-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-6154673980610117634:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_12-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-6368969267848149236:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_1-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-6368969267848149236:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_12-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-644916837775763993:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_1-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-644916837775763993:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_1-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-7901891803246072779:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_12-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "-7901891803246072779:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_12-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "372537836996743803:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_12-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "372537836996743803:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_2-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "372537836996743803::current",
+            "type": "freExpectations",
+            "attributes": {
+                "srlg": [
+                    "16777217"
+                ],
+                "policies": [
+                    {
+                        "type": "lifecycle",
+                        "policy": "autoDeleteOnDeEnroll"
+                    }
+                ],
+                "active": true
+            },
+            "relationships": {
+                "serviceIntent": {
+                    "data": {
+                        "type": "serviceIntents",
+                        "id": "372537836996743803::372537836996743803::current"
+                    }
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "16777217"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "458192901105857635:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_2-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "458192901105857635:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_2-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "4654806977122748861:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_12-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "4654806977122748861:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_1-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "6547541799339513295:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_2-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "6547541799339513295:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_12-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "6547541799339513295::current",
+            "type": "freExpectations",
+            "attributes": {
+                "srlg": [
+                    "16777217"
+                ],
+                "policies": [
+                    {
+                        "type": "lifecycle",
+                        "policy": "autoDeleteOnDeEnroll"
+                    }
+                ],
+                "active": true
+            },
+            "relationships": {
+                "serviceIntent": {
+                    "data": {
+                        "type": "serviceIntents",
+                        "id": "6547541799339513295::6547541799339513295::current"
+                    }
+                },
+                "srlg": {
+                    "data": [
+                        {
+                            "type": "srlg",
+                            "id": "16777217"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "7763540550343241033:1",
+            "type": "endPoints",
+            "attributes": {
+                "role": "a",
+                "directionality": "receive ingress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_2-5-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "7763540550343241033:2",
+            "type": "endPoints",
+            "attributes": {
+                "role": "z",
+                "directionality": "transmit egress"
+            },
+            "relationships": {
+                "tpes": {
+                    "data": [
+                        {
+                            "type": "tpes",
+                            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_2-8-PTP"
+                        }
+                    ],
+                    "meta": {
+                        "partiallyPopulated": true
+                    }
+                }
+            }
+        },
+        {
+            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_1-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-1-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "1",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-1-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-1"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_1"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_1-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_1-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-1-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "1",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-1"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_1"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_1-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_2-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-2-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "2",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-2-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-3"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_2"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_2-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_1-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-1-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "1",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-1"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_1"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_1-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_1-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-1-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "1",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-1-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-1"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_1"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_1-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_2-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-2-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "2",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-3"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_2"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_2-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_12-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-12-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "12",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-12-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-2"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_12"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_12-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_12-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-12-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "12",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-2"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_12"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_12-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_1-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-1-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "1",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-1-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-1"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_1"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_1-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_12-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-12-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "12",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-2"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_12"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_12-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_1-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-1-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "1",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-1-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-1"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_1"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_1-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_1-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-1-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "1",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-1"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_1"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_1-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_12-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-12-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "12",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-12-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-2"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_12"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_12-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_12-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-12-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "12",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-2"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_12"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_12-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_12-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-12-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "12",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-12-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-2"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_12"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_12-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_2-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-2-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "2",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-3"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_2"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_2-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_2-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-2-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "2",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-2-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-3"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_2"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_2-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_2-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-2-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "2",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-3"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_2"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_2-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_12-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-12-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "12",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-12-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-2"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_12"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_12-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_1-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-1-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "1",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-1"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_1"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_1-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_2-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-2-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "2",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-2-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-3"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_2"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab::TPE_ee1adea4-52a5-3a71-b7e3-df25d3c95dab::EQPT_1_2-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_12-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-12-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "12",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-2"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_12"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "0005992b-b598-3d0a-afef-1f895472fb43::TPE_0005992b-b598-3d0a-afef-1f895472fb43::EQPT_1_12-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_2-5-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-2-5",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "2",
+                        "port": "5"
+                    }
+                ],
+                "displayAlias": "ADJ-1-2-5",
+                "roadmLine": "OUT",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-3"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_2"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7::TPE_4e02de6f-472c-32df-a2e4-9582f8e69cc7::EQPT_1_2-8-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_2-8-PTP",
+            "type": "tpes",
+            "attributes": {
+                "structureType": "PTP",
+                "nativeName": "AMP-1-2-8",
+                "locations": [
+                    {
+                        "managementType": "tl1",
+                        "shelf": "1",
+                        "slot": "2",
+                        "port": "8"
+                    }
+                ],
+                "roadmLine": "IN",
+                "additionalAttributes": {
+                    "OTS_INSTANCE": "1-3"
+                }
+            },
+            "relationships": {
+                "networkConstruct": {
+                    "data": {
+                        "type": "networkConstructs",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+                    }
+                },
+                "equipment": {
+                    "data": {
+                        "type": "equipment",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_2"
+                    }
+                },
+                "partnerTpe": {
+                    "data": {
+                        "type": "tpes",
+                        "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::TPE_cc09ec8f-9165-30d3-a2ec-1bf79683f4dc::EQPT_1_2-5-PTP"
+                    }
+                }
+            }
+        },
+        {
+            "id": "0005992b-b598-3d0a-afef-1f895472fb43",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Boston",
+                    "displayIpAddress": "10.135.6.70",
+                    "displayMACAddress": "2C:39:C1:1F:D8:05"
+                }
+            }
+        },
+        {
+            "id": "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Cambridge",
+                    "displayIpAddress": "10.135.6.71",
+                    "displayMACAddress": "2C:39:C1:1F:B8:05"
+                }
+            }
+        },
+        {
+            "id": "4e02de6f-472c-32df-a2e4-9582f8e69cc7",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Waltham",
+                    "displayIpAddress": "10.135.6.62",
+                    "displayMACAddress": "2C:39:C1:1F:C8:05"
+                }
+            }
+        },
+        {
+            "id": "ee1adea4-52a5-3a71-b7e3-df25d3c95dab",
+            "type": "networkConstructs",
+            "attributes": {
+                "displayData": {
+                    "displayName": "65T-Weston",
+                    "displayIpAddress": "10.135.6.63",
+                    "displayMACAddress": "2C:39:C1:1E:B0:05"
+                }
+            }
+        }
+    ]
+}

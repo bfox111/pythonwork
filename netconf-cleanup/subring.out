@@ -1,0 +1,85 @@
+
+*****************************
+ERROR: protocol access denied (11): (null)
+*****************************
+<nc:rpc xmlns:nc="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:7820a889-2006-470d-89fb-8b8f23ab3b5b">
+  <nc:edit-config>
+    <nc:target>
+      <nc:running/>
+    </nc:target>
+    <nc:default-operation>merge</nc:default-operation>
+    <nc:config xmlns:ncx="http://netconfcentral.org/ns/yuma-ncx">
+      <dhcp-client xmlns="http://www.ciena.com/ns/yang/ciena-dhcp">
+        <client xmlns="http://www.ciena.com/ns/yang/ciena-dhcp-multi">
+          <interface-name>mgmtbr0</interface-name>
+          <admin-enable>false</admin-enable>
+        </client>
+      </dhcp-client>
+      <interfaces xmlns="http://openconfig.net/yang/interfaces">
+        <interface>
+          <name>mgmtbr0</name>
+          <ipv4 xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ip">
+            <addresses>
+              <address>
+                <ip>10.92.44.34</ip>
+                <config>
+                  <ip>10.92.44.34</ip>
+                  <prefix-length>24</prefix-length>
+                </config>
+              </address>
+            </addresses>
+          </ipv4>
+        </interface>
+        <interface>
+          <name>5</name>
+          <config>
+            <port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1Gb</port-speed>
+          </config>
+        </interface>
+        <interface>
+          <name>6</name>
+          <config>
+            <port-speed xmlns="http://ciena.com/ns/yang/ciena-openconfig-if-ethernet-port">1Gb</port-speed>
+          </config>
+        </interface>
+      </interfaces>
+      <rib xmlns="http://ciena.com/ns/yang/ciena/ciena-rib">
+        <vrf>
+          <name>default</name>
+          <ipv4>
+            <destination-prefix>10.0.0.0/8</destination-prefix>
+            <next-hop>
+              <address>10.92.44.1</address>
+            </next-hop>
+          </ipv4>
+        </vrf>
+      </rib>
+      <system xmlns="http://openconfig.net/yang/system">
+        <config>
+          <hostname>5170-1</hostname>
+          <contact xmlns="http://www.ciena.com/ns/yang/ciena-system">list.nate@ciena.com</contact>
+          <motd-banner>#################################################Successfully logged into 5170-1To reset the device to base config: `system reset factory-defaults`note: after the device receives a DHCP address during reset it will be configured with static IP and hostnameTo watch the boot process via console: `telnet 10.92.44.6 606`DO NOT CHANGE THE PASSWORD OF THE DIAG USERDO NOT CHANGE THE INSTALLED SOFTWARE WITHOUT PRIOR APPROVAL FROM THE NATE TEAM (list.nate@ciena.com)#################################################</motd-banner>
+        </config>
+        <ntp xmlns="http://www.ciena.com/ns/yang/ciena-ntp">
+          <admin-state>enabled</admin-state>
+          <mode>polling</mode>
+          <polling-interval-min>16</polling-interval-min>
+          <polling-interval-max>16</polling-interval-max>
+          <associations>
+            <remote-ntp-server>
+              <server-entry>
+                <address>10.92.44.130</address>
+                <admin-state>enabled</admin-state>
+              </server-entry>
+            </remote-ntp-server>
+          </associations>
+        </ntp>
+      </system>
+      <license-management-config xmlns="urn:ciena:params:xml:ns:yang:ciena:ciena-licensing">
+        <license-server-config>
+          <hostname>10.75.1.37</hostname>
+        </license-server-config>
+      </license-management-config>
+    </nc:config>
+  </nc:edit-config>
+</nc:rpc>

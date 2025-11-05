@@ -1,0 +1,16 @@
+---
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    node: "65T-Boston"
+    ip_intf: "ipi-5-2"
+    tpe_info: "{{ lookup('file', 'data/tpe_info_by_name.json') | from_json }}"
+  tasks:
+    - import_tasks: task_get_token.yml
+    - name: create interface name
+      set_fact:
+        cacheable: false
+        interface: "{{ node }}::{{ ip_intf }}"
+    - debug:
+        var: tpe_info['{{ interface }}']

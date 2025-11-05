@@ -1,0 +1,4 @@
+
+system config hostname "BARB-PE-1" 
+classifiers classifier PE1=UNTAGGED filter-entry vtag-stack untagged-exclude-priority-tagged true
+classifiers classifier PE1-ALLFRAMES filter-entry vtag-stack untagged-exclude-priority-tagged false

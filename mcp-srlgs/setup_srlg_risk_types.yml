@@ -1,0 +1,91 @@
+---
+
+# This playbook defines the SRLG Risk Types and their value.
+#
+# It is idempotent so you know when the format has been changed.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+      srlg_risk_types:
+      - name: "Photonic Node"
+        value : "1"
+      - name: "ExternalConduit"
+        value : "0"
+      - name: "ROADM Degree"
+        value : "2"
+      - name: "Add/Drop Bank"
+        value : "3"
+      - name: "Line Module"
+        value : "6"
+
+  tasks:
+  - import_tasks: task_get_token.yml
+
+  - name: 'Get SRLG Risk Type Values'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/srlgFormatMappings?type=riskType'
+      method: GET
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+    register: result
+
+  - name: Get SRLG Risk Types
+    block:
+    - name: Set srlg_risk_type_values fact
+      set_fact:
+        cacheable: true
+        srlg_risks_now: "{{ result.json | json_query('data[*]') | srlg_risks_parser }}"
+
+  - name: 'Do SRLG Risk Types differ from Intent'
+    block:
+    - name: Call slrg_risks_now parser
+      set_fact:
+        cacheable: false
+        risk_change_list: "{{ srlg_risk_types |  srlg_risks_diff(srlg_risks_now) }}"
+    - name: Get body for delete message
+      set_fact:
+        cacheable: false
+        delete_body: "{{ risk_change_list['delete'] }}"
+        create_body: "{{ risk_change_list['create'] }}"
+  - name: print srlg format value
+    debug:
+      msg: "{{ delete_body }}"
+
+  - name: 'Delete SRLG Risk Types'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/srlgFormatMappings'
+      method: DELETE
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      body:
+        {"data": "{{ delete_body }}"}
+      body_format: json
+      status_code: 202, 200
+    register: result
+    when: delete_body != []
+    changed_when: result.status == 202 or result.status == 200
+
+  - name: 'Create SRLG Risk Types'
+    uri:
+      url: '{{ server }}/nsi/api/v3/srlgformat/srlgFormatMappings'
+      method: POST
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      body:
+        data: "{{ create_body }}"
+      body_format: json
+      status_code: 201
+    register: result
+    when: create_body != []
+    changed_when: result.status == 201
+

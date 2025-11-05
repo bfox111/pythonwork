@@ -1,0 +1,1959 @@
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.153 
+INFO:barb:user is diag 
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.152 
+INFO:barb:user is diag 
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is DLTHGAGQT4A-P-CN-0891-H1>  show running config
+
+INFO:barb:cli line is components component '5164' config name "5164" 
+
+INFO:barb:cli line is components component '5164' properties property 'base-mac' config name "base-mac" 
+
+INFO:barb:cli line is components component '5164' properties property 'mac-range' config name "mac-range" 
+
+INFO:barb:cli line is components component '5164' properties property 'status-led' config name "status-led" 
+
+INFO:barb:cli line is components component '5164' properties property 'alarm-led' config name "alarm-led" 
+
+INFO:barb:cli line is components component '5164' properties property 'psa-led' config name "psa-led" 
+
+INFO:barb:cli line is components component '5164' properties property 'psb-led' config name "psb-led" 
+
+INFO:barb:cli line is components component '5164' subcomponents subcomponent 'fan-board' config name "fan-board" 
+
+INFO:barb:cli line is components component '5164' subcomponents subcomponent 'psu-board' config name "psu-board" 
+
+INFO:barb:cli line is components component '5164' subcomponents subcomponent 'cpu1-temperature' config name "cpu1-temperature" 
+
+INFO:barb:cli line is components component '5164' subcomponents subcomponent 'cpu2-temperature' config name "cpu2-temperature" 
+
+INFO:barb:cli line is components component '5164' subcomponents subcomponent 'front-temperature' config name "front-temperature" 
+
+INFO:barb:cli line is components component '5164' subcomponents subcomponent 'switch-temperature' config name "switch-temperature" 
+
+INFO:barb:cli line is components component 'fan-board' config name "fan-board" 
+
+INFO:barb:cli line is components component 'fan-board' subcomponents subcomponent 'fan1' config name "fan1" 
+
+INFO:barb:cli line is components component 'fan-board' subcomponents subcomponent 'fan2' config name "fan2" 
+
+INFO:barb:cli line is components component 'fan-board' subcomponents subcomponent 'fan3' config name "fan3" 
+
+INFO:barb:cli line is components component 'fan-board' subcomponents subcomponent 'fan4' config name "fan4" 
+
+INFO:barb:cli line is components component 'fan-board' subcomponents subcomponent 'fan5' config name "fan5" 
+
+INFO:barb:cli line is components component 'fan-board' subcomponents subcomponent 'fan6' config name "fan6" 
+
+INFO:barb:cli line is components component 'fan-board' subcomponents subcomponent 'fan7' config name "fan7" 
+
+INFO:barb:cli line is components component 'fan-board' subcomponents subcomponent 'fan8' config name "fan8" 
+
+INFO:barb:cli line is components component 'fan1' config name "fan1" 
+
+INFO:barb:cli line is components component 'fan1' properties property 'installed' config name "installed" 
+
+INFO:barb:cli line is components component 'fan1' properties property 'current-speed' config name "current-speed" 
+
+INFO:barb:cli line is components component 'fan1' properties property 'avg-speed' config name "avg-speed" 
+
+INFO:barb:cli line is components component 'fan1' properties property 'max-speed' config name "max-speed" 
+
+INFO:barb:cli line is components component 'fan1' properties property 'min-speed' config name "min-speed" 
+
+INFO:barb:cli line is components component 'fan2' config name "fan2" 
+
+INFO:barb:cli line is components component 'fan2' properties property 'installed' config name "installed" 
+
+INFO:barb:cli line is components component 'fan2' properties property 'current-speed' config name "current-speed" 
+
+INFO:barb:cli line is components component 'fan2' properties property 'avg-speed' config name "avg-speed" 
+
+INFO:barb:cli line is components component 'fan2' properties property 'max-speed' config name "max-speed" 
+
+INFO:barb:cli line is components component 'fan2' properties property 'min-speed' config name "min-speed" 
+
+INFO:barb:cli line is components component 'fan3' config name "fan3" 
+
+INFO:barb:cli line is components component 'fan3' properties property 'installed' config name "installed" 
+
+INFO:barb:cli line is components component 'fan3' properties property 'current-speed' config name "current-speed" 
+
+INFO:barb:cli line is components component 'fan3' properties property 'avg-speed' config name "avg-speed" 
+
+INFO:barb:cli line is components component 'fan3' properties property 'max-speed' config name "max-speed" 
+
+INFO:barb:cli line is components component 'fan3' properties property 'min-speed' config name "min-speed" 
+
+INFO:barb:cli line is components component 'fan4' config name "fan4" 
+
+INFO:barb:cli line is components component 'fan4' properties property 'installed' config name "installed" 
+
+INFO:barb:cli line is components component 'fan4' properties property 'current-speed' config name "current-speed" 
+
+INFO:barb:cli line is components component 'fan4' properties property 'avg-speed' config name "avg-speed" 
+
+INFO:barb:cli line is components component 'fan4' properties property 'max-speed' config name "max-speed" 
+
+INFO:barb:cli line is components component 'fan4' properties property 'min-speed' config name "min-speed" 
+
+INFO:barb:cli line is components component 'fan5' config name "fan5" 
+
+INFO:barb:cli line is components component 'fan5' properties property 'installed' config name "installed" 
+
+INFO:barb:cli line is components component 'fan5' properties property 'current-speed' config name "current-speed" 
+
+INFO:barb:cli line is components component 'fan5' properties property 'avg-speed' config name "avg-speed" 
+
+INFO:barb:cli line is components component 'fan5' properties property 'max-speed' config name "max-speed" 
+
+INFO:barb:cli line is components component 'fan5' properties property 'min-speed' config name "min-speed" 
+
+INFO:barb:cli line is components component 'fan6' config name "fan6" 
+
+INFO:barb:cli line is components component 'fan6' properties property 'installed' config name "installed" 
+
+INFO:barb:cli line is components component 'fan6' properties property 'current-speed' config name "current-speed" 
+
+INFO:barb:cli line is components component 'fan6' properties property 'avg-speed' config name "avg-speed" 
+
+INFO:barb:cli line is components component 'fan6' properties property 'max-speed' config name "max-speed" 
+
+INFO:barb:cli line is components component 'fan6' properties property 'min-speed' config name "min-speed" 
+
+INFO:barb:cli line is components component 'fan7' config name "fan7" 
+
+INFO:barb:cli line is components component 'fan7' properties property 'installed' config name "installed" 
+
+INFO:barb:cli line is components component 'fan7' properties property 'current-speed' config name "current-speed" 
+
+INFO:barb:cli line is components component 'fan7' properties property 'avg-speed' config name "avg-speed" 
+
+INFO:barb:cli line is components component 'fan7' properties property 'max-speed' config name "max-speed" 
+
+INFO:barb:cli line is components component 'fan7' properties property 'min-speed' config name "min-speed" 
+
+INFO:barb:cli line is components component 'fan8' config name "fan8" 
+
+INFO:barb:cli line is components component 'fan8' properties property 'installed' config name "installed" 
+
+INFO:barb:cli line is components component 'fan8' properties property 'current-speed' config name "current-speed" 
+
+INFO:barb:cli line is components component 'fan8' properties property 'avg-speed' config name "avg-speed" 
+
+INFO:barb:cli line is components component 'fan8' properties property 'max-speed' config name "max-speed" 
+
+INFO:barb:cli line is components component 'fan8' properties property 'min-speed' config name "min-speed" 
+
+INFO:barb:cli line is components component 'psu-board' config name "psu-board" 
+
+INFO:barb:cli line is components component 'psu-board' properties property 'status' config name "status" 
+
+INFO:barb:cli line is components component 'psu-board' subcomponents subcomponent 'psa' config name "psa" 
+
+INFO:barb:cli line is components component 'psu-board' subcomponents subcomponent 'psb' config name "psb" 
+
+INFO:barb:cli line is components component 'psa' config name "psa" 
+
+INFO:barb:cli line is components component 'psa' properties property 'psu-state' config name "psu-state" 
+
+INFO:barb:cli line is components component 'psa' properties property 'psu-type' config name "psu-type" 
+
+INFO:barb:cli line is components component 'psb' config name "psb" 
+
+INFO:barb:cli line is components component 'psb' properties property 'psu-state' config name "psu-state" 
+
+INFO:barb:cli line is components component 'psb' properties property 'psu-type' config name "psu-type" 
+
+INFO:barb:cli line is components component 'cpu1-temperature' config name "cpu1-temperature" 
+
+INFO:barb:cli line is components component 'cpu2-temperature' config name "cpu2-temperature" 
+
+INFO:barb:cli line is components component 'front-temperature' config name "front-temperature" 
+
+INFO:barb:cli line is components component 'switch-temperature' config name "switch-temperature" 
+
+INFO:barb:cli line is access-profiles
+
+INFO:barb:cli line is access-profile 'BlockCisco2'
+
+INFO:barb:cli line is type IP-interface
+
+INFO:barb:cli line is default-filter-action allow
+
+INFO:barb:cli line is access-flow 'Loopback'
+
+INFO:barb:cli line is classifier-list-precedence 200
+
+INFO:barb:cli line is filter-action deny
+
+INFO:barb:cli line is classifier 'Classifier1'
+
+INFO:barb:cli line is filter-entry 'classifier:source-ip' source-address "172.24.178.68/32" 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is access-flow 'Interface'
+
+INFO:barb:cli line is classifier-list-precedence 201
+
+INFO:barb:cli line is filter-action deny
+
+INFO:barb:cli line is classifier 'Classifier2'
+
+INFO:barb:cli line is filter-entry 'classifier:source-ip' source-address "10.114.139.0/32" 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is access-profile 'BlockCisco1'
+
+INFO:barb:cli line is type IP-interface
+
+INFO:barb:cli line is default-filter-action allow
+
+INFO:barb:cli line is access-flow 'Loopback'
+
+INFO:barb:cli line is classifier-list-precedence 200
+
+INFO:barb:cli line is filter-action deny
+
+INFO:barb:cli line is classifier 'Classifier1'
+
+INFO:barb:cli line is filter-entry 'classifier:source-ip' source-address "172.24.178.70/32" 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is access-flow 'Interface'
+
+INFO:barb:cli line is classifier-list-precedence 201
+
+INFO:barb:cli line is filter-action deny
+
+INFO:barb:cli line is classifier 'Classifier2'
+
+INFO:barb:cli line is filter-entry 'classifier:source-ip' source-address "10.114.139.1/32" 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is bw-calculation-mode eqos-bw-calculation-mode ciena-bw-calculation-mode:payload iqos-bw-calculation-mode ciena-bw-calculation-mode:payload 
+
+INFO:barb:cli line is cfm-global-config admin-state enable 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '0' 'green' pcp 0 dei disabled ip-dscp 0 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '1' 'green' pcp 0 dei disabled ip-dscp 1 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '2' 'green' pcp 0 dei disabled ip-dscp 2 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '3' 'green' pcp 0 dei disabled ip-dscp 3 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '4' 'green' pcp 0 dei disabled ip-dscp 4 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '5' 'green' pcp 0 dei disabled ip-dscp 5 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '6' 'green' pcp 0 dei disabled ip-dscp 6 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '7' 'green' pcp 0 dei disabled ip-dscp 7 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '8' 'green' pcp 1 dei disabled ip-dscp 8 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '9' 'green' pcp 1 dei disabled ip-dscp 9 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '10' 'green' pcp 1 dei disabled ip-dscp 10 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '11' 'green' pcp 1 dei disabled ip-dscp 11 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '12' 'green' pcp 1 dei disabled ip-dscp 12 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '13' 'green' pcp 1 dei disabled ip-dscp 13 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '14' 'green' pcp 1 dei disabled ip-dscp 14 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '15' 'green' pcp 1 dei disabled ip-dscp 15 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '16' 'green' pcp 2 dei disabled ip-dscp 16 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '17' 'green' pcp 2 dei disabled ip-dscp 17 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '18' 'green' pcp 2 dei disabled ip-dscp 18 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '19' 'green' pcp 2 dei disabled ip-dscp 19 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '20' 'green' pcp 2 dei disabled ip-dscp 20 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '21' 'green' pcp 2 dei disabled ip-dscp 21 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '22' 'green' pcp 2 dei disabled ip-dscp 22 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '23' 'green' pcp 2 dei disabled ip-dscp 23 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '24' 'green' pcp 3 dei disabled ip-dscp 24 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '25' 'green' pcp 3 dei disabled ip-dscp 25 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '26' 'green' pcp 3 dei disabled ip-dscp 26 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '27' 'green' pcp 3 dei disabled ip-dscp 27 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '28' 'green' pcp 3 dei disabled ip-dscp 28 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '29' 'green' pcp 3 dei disabled ip-dscp 29 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '30' 'green' pcp 3 dei disabled ip-dscp 30 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '31' 'green' pcp 3 dei disabled ip-dscp 31 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '32' 'green' pcp 4 dei disabled ip-dscp 32 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '33' 'green' pcp 4 dei disabled ip-dscp 33 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '34' 'green' pcp 4 dei disabled ip-dscp 34 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '35' 'green' pcp 4 dei disabled ip-dscp 35 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '36' 'green' pcp 4 dei disabled ip-dscp 36 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '37' 'green' pcp 4 dei disabled ip-dscp 37 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '38' 'green' pcp 4 dei disabled ip-dscp 38 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '39' 'green' pcp 4 dei disabled ip-dscp 39 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '40' 'green' pcp 5 dei disabled ip-dscp 40 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '41' 'green' pcp 5 dei disabled ip-dscp 41 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '42' 'green' pcp 5 dei disabled ip-dscp 42 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '43' 'green' pcp 5 dei disabled ip-dscp 43 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '44' 'green' pcp 5 dei disabled ip-dscp 44 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '45' 'green' pcp 5 dei disabled ip-dscp 45 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '46' 'green' pcp 5 dei disabled ip-dscp 46 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '47' 'green' pcp 5 dei disabled ip-dscp 47 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '48' 'green' pcp 6 dei disabled ip-dscp 48 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '49' 'green' pcp 6 dei disabled ip-dscp 49 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '50' 'green' pcp 6 dei disabled ip-dscp 50 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '51' 'green' pcp 6 dei disabled ip-dscp 51 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '52' 'green' pcp 6 dei disabled ip-dscp 52 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '53' 'green' pcp 6 dei disabled ip-dscp 53 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '54' 'green' pcp 6 dei disabled ip-dscp 54 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '55' 'green' pcp 6 dei disabled ip-dscp 55 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '56' 'green' pcp 7 dei disabled ip-dscp 56 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '57' 'green' pcp 7 dei disabled ip-dscp 57 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '58' 'green' pcp 7 dei disabled ip-dscp 58 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '59' 'green' pcp 7 dei disabled ip-dscp 59 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '60' 'green' pcp 7 dei disabled ip-dscp 60 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '61' 'green' pcp 7 dei disabled ip-dscp 61 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '62' 'green' pcp 7 dei disabled ip-dscp 62 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '63' 'green' pcp 7 dei disabled ip-dscp 63 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '0' 'yellow' pcp 0 dei enabled ip-dscp 0 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '1' 'yellow' pcp 0 dei enabled ip-dscp 1 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '2' 'yellow' pcp 0 dei enabled ip-dscp 2 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '3' 'yellow' pcp 0 dei enabled ip-dscp 3 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '4' 'yellow' pcp 0 dei enabled ip-dscp 4 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '5' 'yellow' pcp 0 dei enabled ip-dscp 5 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '6' 'yellow' pcp 0 dei enabled ip-dscp 6 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '7' 'yellow' pcp 0 dei enabled ip-dscp 7 mpls-tc 0 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '8' 'yellow' pcp 1 dei enabled ip-dscp 8 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '9' 'yellow' pcp 1 dei enabled ip-dscp 9 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '10' 'yellow' pcp 1 dei enabled ip-dscp 10 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '11' 'yellow' pcp 1 dei enabled ip-dscp 11 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '12' 'yellow' pcp 1 dei enabled ip-dscp 12 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '13' 'yellow' pcp 1 dei enabled ip-dscp 13 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '14' 'yellow' pcp 1 dei enabled ip-dscp 14 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '15' 'yellow' pcp 1 dei enabled ip-dscp 15 mpls-tc 1 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '16' 'yellow' pcp 2 dei enabled ip-dscp 16 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '17' 'yellow' pcp 2 dei enabled ip-dscp 17 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '18' 'yellow' pcp 2 dei enabled ip-dscp 18 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '19' 'yellow' pcp 2 dei enabled ip-dscp 19 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '20' 'yellow' pcp 2 dei enabled ip-dscp 20 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '21' 'yellow' pcp 2 dei enabled ip-dscp 21 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '22' 'yellow' pcp 2 dei enabled ip-dscp 22 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '23' 'yellow' pcp 2 dei enabled ip-dscp 23 mpls-tc 2 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '24' 'yellow' pcp 3 dei enabled ip-dscp 24 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '25' 'yellow' pcp 3 dei enabled ip-dscp 25 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '26' 'yellow' pcp 3 dei enabled ip-dscp 26 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '27' 'yellow' pcp 3 dei enabled ip-dscp 27 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '28' 'yellow' pcp 3 dei enabled ip-dscp 28 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '29' 'yellow' pcp 3 dei enabled ip-dscp 29 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '30' 'yellow' pcp 3 dei enabled ip-dscp 30 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '31' 'yellow' pcp 3 dei enabled ip-dscp 31 mpls-tc 3 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '32' 'yellow' pcp 4 dei enabled ip-dscp 32 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '33' 'yellow' pcp 4 dei enabled ip-dscp 33 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '34' 'yellow' pcp 4 dei enabled ip-dscp 34 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '35' 'yellow' pcp 4 dei enabled ip-dscp 35 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '36' 'yellow' pcp 4 dei enabled ip-dscp 36 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '37' 'yellow' pcp 4 dei enabled ip-dscp 37 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '38' 'yellow' pcp 4 dei enabled ip-dscp 38 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '39' 'yellow' pcp 4 dei enabled ip-dscp 39 mpls-tc 4 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '40' 'yellow' pcp 5 dei enabled ip-dscp 40 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '41' 'yellow' pcp 5 dei enabled ip-dscp 41 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '42' 'yellow' pcp 5 dei enabled ip-dscp 42 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '43' 'yellow' pcp 5 dei enabled ip-dscp 43 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '44' 'yellow' pcp 5 dei enabled ip-dscp 44 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '45' 'yellow' pcp 5 dei enabled ip-dscp 45 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '46' 'yellow' pcp 5 dei enabled ip-dscp 46 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '47' 'yellow' pcp 5 dei enabled ip-dscp 47 mpls-tc 5 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '48' 'yellow' pcp 6 dei enabled ip-dscp 48 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '49' 'yellow' pcp 6 dei enabled ip-dscp 49 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '50' 'yellow' pcp 6 dei enabled ip-dscp 50 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '51' 'yellow' pcp 6 dei enabled ip-dscp 51 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '52' 'yellow' pcp 6 dei enabled ip-dscp 52 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '53' 'yellow' pcp 6 dei enabled ip-dscp 53 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '54' 'yellow' pcp 6 dei enabled ip-dscp 54 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '55' 'yellow' pcp 6 dei enabled ip-dscp 55 mpls-tc 6 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '56' 'yellow' pcp 7 dei enabled ip-dscp 56 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '57' 'yellow' pcp 7 dei enabled ip-dscp 57 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '58' 'yellow' pcp 7 dei enabled ip-dscp 58 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '59' 'yellow' pcp 7 dei enabled ip-dscp 59 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '60' 'yellow' pcp 7 dei enabled ip-dscp 60 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '61' 'yellow' pcp 7 dei enabled ip-dscp 61 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '62' 'yellow' pcp 7 dei enabled ip-dscp 62 mpls-tc 7 
+
+INFO:barb:cli line is cos-to-frame-maps cos-to-frame-map 'default-c2f' map-entry '63' 'yellow' pcp 7 dei enabled ip-dscp 63 mpls-tc 7 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp0-dei0-cos0-green' pcp 0 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp1-dei0-cos8-green' pcp 1 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp2-dei0-cos16-green' pcp 2 dei disabled cos 16 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp3-dei0-cos24-green' pcp 3 dei disabled cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp4-dei0-cos32-green' pcp 4 dei disabled cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp5-dei0-cos40-green' pcp 5 dei disabled cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp6-dei0-cos48-green' pcp 6 dei disabled cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp7-dei0-cos56-green' pcp 7 dei disabled cos 56 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp0-dei1-cos0-yellow' pcp 0 dei enabled cos 0 color yellow 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp1-dei1-cos8-yellow' pcp 1 dei enabled cos 8 color yellow 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp2-dei1-cos16-yellow' pcp 2 dei enabled cos 16 color yellow 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp3-dei1-cos24-yellow' pcp 3 dei enabled cos 24 color yellow 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp4-dei1-cos32-yellow' pcp 4 dei enabled cos 32 color yellow 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp5-dei1-cos40-yellow' pcp 5 dei enabled cos 40 color yellow 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp6-dei1-cos48-yellow' pcp 6 dei enabled cos 48 color yellow 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'pcp7-dei1-cos56-yellow' pcp 7 dei enabled cos 56 color yellow 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'mpls-tc0-cos0-green' mpls-tc 0 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'mpls-tc1-cos8-green' mpls-tc 1 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'mpls-tc2-cos16-green' mpls-tc 2 cos 16 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'mpls-tc3-cos24-green' mpls-tc 3 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'mpls-tc4-cos32-green' mpls-tc 4 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'mpls-tc5-cos40-green' mpls-tc 5 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'mpls-tc6-cos48-green' mpls-tc 6 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'mpls-tc7-cos56-green' mpls-tc 7 cos 56 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp0-cos0-green' ip-dscp 0 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp1-cos1-green' ip-dscp 1 cos 1 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp2-cos2-green' ip-dscp 2 cos 2 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp3-cos3-green' ip-dscp 3 cos 3 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp4-cos4-green' ip-dscp 4 cos 4 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp5-cos5-green' ip-dscp 5 cos 5 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp6-cos6-green' ip-dscp 6 cos 6 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp7-cos7-green' ip-dscp 7 cos 7 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp8-cos8-green' ip-dscp 8 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp9-cos9-green' ip-dscp 9 cos 9 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp10-cos10-green' ip-dscp 10 cos 10 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp11-cos11-green' ip-dscp 11 cos 11 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp12-cos12-green' ip-dscp 12 cos 12 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp13-cos13-green' ip-dscp 13 cos 13 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp14-cos14-green' ip-dscp 14 cos 14 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp15-cos15-green' ip-dscp 15 cos 15 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp16-cos16-green' ip-dscp 16 cos 16 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp17-cos17-green' ip-dscp 17 cos 17 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp18-cos18-green' ip-dscp 18 cos 18 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp19-cos19-green' ip-dscp 19 cos 19 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp20-cos20-green' ip-dscp 20 cos 20 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp21-cos21-green' ip-dscp 21 cos 21 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp22-cos22-green' ip-dscp 22 cos 22 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp23-cos23-green' ip-dscp 23 cos 23 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp24-cos24-green' ip-dscp 24 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp25-cos25-green' ip-dscp 25 cos 25 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp26-cos26-green' ip-dscp 26 cos 26 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp27-cos27-green' ip-dscp 27 cos 27 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp28-cos28-green' ip-dscp 28 cos 28 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp29-cos29-green' ip-dscp 29 cos 29 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp30-cos30-green' ip-dscp 30 cos 30 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp31-cos31-green' ip-dscp 31 cos 31 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp32-cos32-green' ip-dscp 32 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp33-cos33-green' ip-dscp 33 cos 33 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp34-cos34-green' ip-dscp 34 cos 34 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp35-cos35-green' ip-dscp 35 cos 35 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp36-cos36-green' ip-dscp 36 cos 36 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp37-cos37-green' ip-dscp 37 cos 37 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp38-cos38-green' ip-dscp 38 cos 38 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp39-cos39-green' ip-dscp 39 cos 39 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp40-cos40-green' ip-dscp 40 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp41-cos41-green' ip-dscp 41 cos 41 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp42-cos42-green' ip-dscp 42 cos 42 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp43-cos43-green' ip-dscp 43 cos 43 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp44-cos44-green' ip-dscp 44 cos 44 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp45-cos45-green' ip-dscp 45 cos 45 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp46-cos46-green' ip-dscp 46 cos 46 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp47-cos47-green' ip-dscp 47 cos 47 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp48-cos48-green' ip-dscp 48 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp49-cos49-green' ip-dscp 49 cos 49 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp50-cos50-green' ip-dscp 50 cos 50 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp51-cos51-green' ip-dscp 51 cos 51 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp52-cos52-green' ip-dscp 52 cos 52 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp53-cos53-green' ip-dscp 53 cos 53 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp54-cos54-green' ip-dscp 54 cos 54 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp55-cos55-green' ip-dscp 55 cos 55 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp56-cos56-green' ip-dscp 56 cos 56 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp57-cos57-green' ip-dscp 57 cos 57 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp58-cos58-green' ip-dscp 58 cos 58 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp59-cos59-green' ip-dscp 59 cos 59 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp60-cos60-green' ip-dscp 60 cos 60 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp61-cos61-green' ip-dscp 61 cos 61 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp62-cos62-green' ip-dscp 62 cos 62 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'default-f2c' map-entry 'ip-dscp63-cos63-green' ip-dscp 63 cos 63 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' non-conforming-cos 48 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp0-dei0' pcp 0 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp1-dei0' pcp 1 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp2-dei0' pcp 2 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp3-dei0' pcp 3 dei enabled cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp4-dei0' pcp 4 dei enabled cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp5-dei0' pcp 5 dei enabled cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp6-dei0' pcp 6 dei enabled cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp7-dei0' pcp 7 dei enabled cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp0-dei1' pcp 0 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp1-dei1' pcp 1 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp2-dei1' pcp 2 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp3-dei1' pcp 3 dei disabled cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp4-dei1' pcp 4 dei disabled cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp5-dei1' pcp 5 dei disabled cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp6-dei1' pcp 6 dei disabled cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'pcp7-dei1' pcp 7 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp0' ip-dscp 0 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp1' ip-dscp 1 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp2' ip-dscp 2 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp3' ip-dscp 3 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp4' ip-dscp 4 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp5' ip-dscp 5 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp6' ip-dscp 6 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp7' ip-dscp 7 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp8' ip-dscp 8 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp9' ip-dscp 9 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp10' ip-dscp 10 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp11' ip-dscp 11 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp12' ip-dscp 12 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp13' ip-dscp 13 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp14' ip-dscp 14 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp15' ip-dscp 15 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp16' ip-dscp 16 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp17' ip-dscp 17 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp18' ip-dscp 18 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp19' ip-dscp 19 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp20' ip-dscp 20 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp21' ip-dscp 21 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp22' ip-dscp 22 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp23' ip-dscp 23 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp24' ip-dscp 24 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp25' ip-dscp 25 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp26' ip-dscp 26 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp27' ip-dscp 27 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp28' ip-dscp 28 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp29' ip-dscp 29 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp30' ip-dscp 30 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp31' ip-dscp 31 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp32' ip-dscp 32 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp33' ip-dscp 33 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp34' ip-dscp 34 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp35' ip-dscp 35 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp36' ip-dscp 36 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp37' ip-dscp 37 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp38' ip-dscp 38 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp39' ip-dscp 39 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp40' ip-dscp 40 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp41' ip-dscp 41 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp42' ip-dscp 42 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp43' ip-dscp 43 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp44' ip-dscp 44 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp45' ip-dscp 45 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp46' ip-dscp 46 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp47' ip-dscp 47 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp48' ip-dscp 48 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp49' ip-dscp 49 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp50' ip-dscp 50 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp51' ip-dscp 51 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp52' ip-dscp 52 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp53' ip-dscp 53 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp54' ip-dscp 54 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp55' ip-dscp 55 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp56' ip-dscp 56 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp57' ip-dscp 57 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp58' ip-dscp 58 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp59' ip-dscp 59 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp60' ip-dscp 60 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp61' ip-dscp 61 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp62' ip-dscp 62 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'l2br_f2c' map-entry 'ip-dscp63' ip-dscp 63 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' description "vzw-fcos-to-rcos" 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'CTRL-BFD-OUT-TC6' mpls-tc 6 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'CTRL-BFD-OUT-TC7' mpls-tc 7 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'CTRL-BFD-OUT-CS6' ip-dscp 48 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'CTRL-BFD-OUT-CS7' ip-dscp 56 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'VIDEO-OUT-TC3' mpls-tc 3 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'VIDEO-OUT-CS3' ip-dscp 24 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'SIG-OUT-TC4' mpls-tc 4 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'SIG-OUT-CS4' ip-dscp 32 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'SIG-OUT-AF12' ip-dscp 12 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'SIG-OUT-AF13' ip-dscp 14 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'BEARER-OUT-TC5' mpls-tc 5 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'BEARER-OUT-CS5' ip-dscp 40 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'BEARER-OUT-EF' ip-dscp 46 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'SCAV-OUT-TC1' mpls-tc 1 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'SCAV-OUT-CS1' ip-dscp 8 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'PRIORITY-OUT-TC2' mpls-tc 2 cos 16 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'PRIORITY-OUT-CS2' ip-dscp 16 cos 16 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp0-dei0' pcp 0 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp0-dei1' pcp 0 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp1-dei0' pcp 1 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp1-dei1' pcp 1 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp2-dei0' pcp 2 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp2-dei1' pcp 2 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp3-dei0' pcp 3 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp3-dei1' pcp 3 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp4-dei0' pcp 4 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp4-dei1' pcp 4 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp5-dei0' pcp 5 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp5-dei1' pcp 5 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp6-dei0' pcp 6 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp6-dei1' pcp 6 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp7-dei0' pcp 7 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'pcp7-dei1' pcp 7 dei enabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'mpls-tc0' mpls-tc 0 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp0' ip-dscp 0 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp1' ip-dscp 1 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp2' ip-dscp 2 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp3' ip-dscp 3 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp4' ip-dscp 4 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp5' ip-dscp 5 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp6' ip-dscp 6 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp7' ip-dscp 7 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp9' ip-dscp 9 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp10' ip-dscp 10 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp11' ip-dscp 11 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp13' ip-dscp 13 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp15' ip-dscp 15 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp17' ip-dscp 17 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp18' ip-dscp 18 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp19' ip-dscp 19 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp20' ip-dscp 20 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp21' ip-dscp 21 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp22' ip-dscp 22 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp23' ip-dscp 23 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp25' ip-dscp 25 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp26' ip-dscp 26 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp27' ip-dscp 27 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp28' ip-dscp 28 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp29' ip-dscp 29 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp30' ip-dscp 30 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp31' ip-dscp 31 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp33' ip-dscp 33 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp34' ip-dscp 34 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp35' ip-dscp 35 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp36' ip-dscp 36 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp37' ip-dscp 37 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp38' ip-dscp 38 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp39' ip-dscp 39 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp41' ip-dscp 41 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp42' ip-dscp 42 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp43' ip-dscp 43 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp44' ip-dscp 44 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp45' ip-dscp 45 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp47' ip-dscp 47 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp49' ip-dscp 49 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp50' ip-dscp 50 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp51' ip-dscp 51 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp52' ip-dscp 52 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp53' ip-dscp 53 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp54' ip-dscp 54 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp55' ip-dscp 55 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp57' ip-dscp 57 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp58' ip-dscp 58 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp59' ip-dscp 59 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp60' ip-dscp 60 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp61' ip-dscp 61 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp62' ip-dscp 62 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'F2C-CLASS-MAP' map-entry 'ip-dscp63' ip-dscp 63 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' description "vzw-fcos-to-rcos" 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'CTRL-BFD-OUT-TC6' mpls-tc 6 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'CTRL-BFD-OUT-TC7' mpls-tc 7 cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'CTRL-BFD-OUT-PCP6' pcp 6 dei disabled cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'CTRL-BFD-OUT-PCP7' pcp 7 dei disabled cos 48 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'VIDEO-OUT-TC3' mpls-tc 3 cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'VIDEO-OUT-PCP3' pcp 3 dei disabled cos 24 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'SIG-OUT-TC4' mpls-tc 4 cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'SIG-OUT-PCP4' pcp 4 dei disabled cos 32 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'BEARER-OUT-TC5' mpls-tc 5 cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'BEARER-OUT-PCP5' pcp 5 dei disabled cos 40 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'SCAV-OUT-TC1' mpls-tc 1 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'SCAV-OUT-PCP1' pcp 1 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'PRIORITY-OUT-TC2' mpls-tc 2 cos 16 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'PRIORITY-OUT-PCP2' pcp 2 dei disabled cos 16 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'BE-OUT-TC0' mpls-tc 0 cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'L2F2C-CLASS-MAP' map-entry 'BE-OUT-PCP0' pcp 0 dei disabled cos 8 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' description "map all cpu originate mgmt to zero" 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'CTRL-BFD-OUT-TC6' mpls-tc 6 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'CTRL-BFD-OUT-TC7' mpls-tc 7 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'CTRL-BFD-OUT-CS6' ip-dscp 48 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'CTRL-BFD-OUT-CS7' ip-dscp 56 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'VIDEO-OUT-TC3' mpls-tc 3 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'VIDEO-OUT-CS3' ip-dscp 24 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'SIG-OUT-TC4' mpls-tc 4 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'SIG-OUT-CS4' ip-dscp 32 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'SIG-OUT-AF12' ip-dscp 12 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'SIG-OUT-AF13' ip-dscp 14 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'BEARER-OUT-TC5' mpls-tc 5 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'BEARER-OUT-CS5' ip-dscp 40 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'BEARER-OUT-EF' ip-dscp 46 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'SCAV-OUT-TC1' mpls-tc 1 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'SCAV-OUT-CS1' ip-dscp 8 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'PRIORITY-OUT-TC2' mpls-tc 2 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'PRIORITY-OUT-CS2' ip-dscp 16 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp0-dei0' pcp 0 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp0-dei1' pcp 0 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp1-dei0' pcp 1 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp1-dei1' pcp 1 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp2-dei0' pcp 2 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp2-dei1' pcp 2 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp3-dei0' pcp 3 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp3-dei1' pcp 3 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp4-dei0' pcp 4 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp4-dei1' pcp 4 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp5-dei0' pcp 5 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp5-dei1' pcp 5 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp6-dei0' pcp 6 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp6-dei1' pcp 6 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp7-dei0' pcp 7 dei disabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'pcp7-dei1' pcp 7 dei enabled cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'mpls-tc0' mpls-tc 0 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp0' ip-dscp 0 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp1' ip-dscp 1 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp2' ip-dscp 2 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp3' ip-dscp 3 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp4' ip-dscp 4 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp5' ip-dscp 5 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp6' ip-dscp 6 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp7' ip-dscp 7 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp9' ip-dscp 9 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp10' ip-dscp 10 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp11' ip-dscp 11 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp13' ip-dscp 13 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp15' ip-dscp 15 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp17' ip-dscp 17 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp18' ip-dscp 18 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp19' ip-dscp 19 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp20' ip-dscp 20 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp21' ip-dscp 21 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp22' ip-dscp 22 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp23' ip-dscp 23 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp25' ip-dscp 25 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp26' ip-dscp 26 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp27' ip-dscp 27 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp28' ip-dscp 28 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp29' ip-dscp 29 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp30' ip-dscp 30 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp31' ip-dscp 31 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp33' ip-dscp 33 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp34' ip-dscp 34 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp35' ip-dscp 35 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp36' ip-dscp 36 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp37' ip-dscp 37 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp38' ip-dscp 38 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp39' ip-dscp 39 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp41' ip-dscp 41 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp42' ip-dscp 42 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp43' ip-dscp 43 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp44' ip-dscp 44 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp45' ip-dscp 45 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp47' ip-dscp 47 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp49' ip-dscp 49 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp50' ip-dscp 50 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp51' ip-dscp 51 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp52' ip-dscp 52 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp53' ip-dscp 53 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp54' ip-dscp 54 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp55' ip-dscp 55 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp57' ip-dscp 57 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp58' ip-dscp 58 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp59' ip-dscp 59 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp60' ip-dscp 60 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp61' ip-dscp 61 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp62' ip-dscp 62 cos 0 color green 
+
+INFO:barb:cli line is frame-to-cos-maps frame-to-cos-map 'MGMT-CLASS-MAP' map-entry 'ip-dscp63' ip-dscp 63 cos 0 color green 
+
+INFO:barb:cli line is mac-management mac-aging disabled mac-aging-timeout 300 
+
+INFO:barb:cli line is pfg-profiles pfg-profile 'default-pfg-profile' pfg-type leaf-and-root 
+
+INFO:barb:cli line is xcvrs xcvr '1' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '1' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '2' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '2' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '3' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '3' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '4' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '4' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '5' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '5' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '6' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '6' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '7' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '7' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '8' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '8' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '9' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '9' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '10' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '10' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '11' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '11' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '12' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '12' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '13' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '13' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '14' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '14' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '15' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '15' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '16' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '16' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '17' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '17' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '18' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '18' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '19' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '19' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '20' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '20' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '21' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '21' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '22' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '22' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '23' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '23' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '24' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '24' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '25' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '25' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '26' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '26' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '27' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '27' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '28' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '28' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '29' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '29' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '30' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '30' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '31' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '31' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '32' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '32' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '33' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '33' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '34' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '34' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '35' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '35' state admin-state enabled 
+
+INFO:barb:cli line is xcvrs xcvr '36' properties mode auto 
+
+INFO:barb:cli line is xcvrs xcvr '36' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '1' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '1' properties parent-id "1" 
+
+INFO:barb:cli line is ptps ptp '1' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '2' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '2' properties parent-id "2" 
+
+INFO:barb:cli line is ptps ptp '2' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '3' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '3' properties parent-id "3" 
+
+INFO:barb:cli line is ptps ptp '3' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '4' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '4' properties parent-id "4" 
+
+INFO:barb:cli line is ptps ptp '4' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '5' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '5' properties parent-id "5" 
+
+INFO:barb:cli line is ptps ptp '5' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '6' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '6' properties parent-id "6" 
+
+INFO:barb:cli line is ptps ptp '6' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '7' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '7' properties parent-id "7" 
+
+INFO:barb:cli line is ptps ptp '7' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '8' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '8' properties parent-id "8" 
+
+INFO:barb:cli line is ptps ptp '8' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '9' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '9' properties parent-id "9" 
+
+INFO:barb:cli line is ptps ptp '9' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '10' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '10' properties parent-id "10" 
+
+INFO:barb:cli line is ptps ptp '10' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '11' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '11' properties parent-id "11" 
+
+INFO:barb:cli line is ptps ptp '11' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '12' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '12' properties parent-id "12" 
+
+INFO:barb:cli line is ptps ptp '12' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '13' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '13' properties parent-id "13" 
+
+INFO:barb:cli line is ptps ptp '13' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '14' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '14' properties parent-id "14" 
+
+INFO:barb:cli line is ptps ptp '14' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '15' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '15' properties parent-id "15" 
+
+INFO:barb:cli line is ptps ptp '15' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '16' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '16' properties parent-id "16" 
+
+INFO:barb:cli line is ptps ptp '16' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '17' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '17' properties parent-id "17" 
+
+INFO:barb:cli line is ptps ptp '17' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '18' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '18' properties parent-id "18" 
+
+INFO:barb:cli line is ptps ptp '18' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '19' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '19' properties parent-id "19" 
+
+INFO:barb:cli line is ptps ptp '19' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '20' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '20' properties parent-id "20" 
+
+INFO:barb:cli line is ptps ptp '20' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '21' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '21' properties parent-id "21" 
+
+INFO:barb:cli line is ptps ptp '21' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '22' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '22' properties parent-id "22" 
+
+INFO:barb:cli line is ptps ptp '22' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '23' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '23' properties parent-id "23" 
+
+INFO:barb:cli line is ptps ptp '23' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '24' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '24' properties parent-id "24" 
+
+INFO:barb:cli line is ptps ptp '24' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '25' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '25' properties parent-id "25" 
+
+INFO:barb:cli line is ptps ptp '25' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '26' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '26' properties parent-id "26" 
+
+INFO:barb:cli line is ptps ptp '26' properties transmitter frequency 
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is exit
+
+INFO:barb:cli line is ptps ptp '27' state admin-state enabled 
+
+INFO:barb:cli line is ptps ptp '27' properties parent-id "27" 
+
+INFO:barb:cli line is ptps ptp '27' properties transmitter frequency 
+
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.152 
+INFO:barb:user is diag 
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is system config hostname "BARB-PE-1" 
+
+INFO:barb:cli line is exit
+INFO:barb: after saving config
+INFO:barb: upload command is 
+INFO:barb:config upload filename barbcfg url scp://10.92.45.2/home/ubuntu remote-filename pe1.txt.xml username ubuntu password ciena123
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.39 
+INFO:barb:user is diag 
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is system config hostname "BARB-PE-2" 
+
+INFO:barb:cli line is exit
+INFO:barb: after saving config
+INFO:barb: upload command is 
+INFO:barb:config upload filename barbcfg url scp://10.92.45.2/home/ubuntu remote-filename pe2.txt.xml username ubuntu password ciena123
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.152 
+INFO:barb:user is diag 
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is system config hostname "BARB-PE-1" 
+
+INFO:barb:cli line is exit
+INFO:barb: after saving config
+INFO:barb: upload command is 
+INFO:barb:config upload filename barbcfg url scp://10.92.45.2/home/ubuntu remote-filename pe1.txt.xml username ubuntu password ciena123
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.39 
+INFO:barb:user is diag 
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is system config hostname "BARB-PE-2" 
+
+INFO:barb:cli line is exit
+INFO:barb: after saving config
+INFO:barb: upload command is 
+INFO:barb:config upload filename barbcfg url scp://10.92.45.2/home/ubuntu remote-filename pe2.txt.xml username ubuntu password ciena123
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.40 
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is system config hostname "BARB-PE-1" 
+
+INFO:barb:cli line is classifiers classifier PE1=UNTAGGED filter-entry vtag-stack untagged-exclude-priority-tagged true
+
+INFO:barb:cli line is classifiers classifier PE1-ALLFRAMES filter-entry vtag-stack untagged-exclude-priority-tagged false
+
+INFO:barb:cli line is exit
+INFO:barb: after saving config
+INFO:barb: upload command is 
+INFO:barb:config upload filename barbcfg url scp://10.92.45.2/home/ubuntu remote-filename pe1.txt.xml username ubuntu password ciena123
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.39 
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is system config hostname "BARB-PE-2" 
+
+INFO:barb:cli line is classifiers classifier PE2=UNTAGGED filter-entry vtag-stack untagged-exclude-priority-tagged true
+
+INFO:barb:cli line is classifiers classifier PE2-ALLFRAMES filter-entry vtag-stack untagged-exclude-priority-tagged false
+
+INFO:barb:cli line is exit
+INFO:barb: after saving config
+INFO:barb: upload command is 
+INFO:barb:config upload filename barbcfg url scp://10.92.45.2/home/ubuntu remote-filename pe2.txt.xml username ubuntu password ciena123
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.40 
+INFO:barb:cfgfilename is  pe1.txt
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is system config hostname "BARB-PE-1" 
+
+INFO:barb:cli line is classifiers classifier PE1=UNTAGGED filter-entry vtag-stack untagged-exclude-priority-tagged true
+
+INFO:barb:cli line is classifiers classifier PE1-ALLFRAMES filter-entry vtag-stack untagged-exclude-priority-tagged false
+
+INFO:barb:cli line is exit
+INFO:barb: after saving config
+INFO:barb: upload command is 
+INFO:barb:config upload filename barbcfg url scp://10.92.45.2/home/ubuntu remote-filename pe1.txt.xml username ubuntu password ciena123
+INFO:barb:Started convert_cli_to_netconf
+INFO:barb:IP address is 10.92.44.39 
+INFO:barb:cfgfilename is  pe2.txt
+INFO:paramiko.transport:Connected (version 2.0, client OpenSSH_8.9)
+INFO:paramiko.transport:Auth banner: b'\nSAOS 10 - Service Aware Operating System\n'
+INFO:paramiko.transport:Authentication (password) successful!
+INFO:barb:cli line is set session more off
+INFO:barb:cli line is config
+INFO:barb:cli line is 
+
+INFO:barb:cli line is system config hostname "BARB-PE-2" 
+
+INFO:barb:cli line is classifiers classifier PE2=UNTAGGED filter-entry vtag-stack untagged-exclude-priority-tagged true
+
+INFO:barb:cli line is classifiers classifier PE2-ALLFRAMES filter-entry vtag-stack untagged-exclude-priority-tagged false
+
+INFO:barb:cli line is exit
+INFO:barb: after saving config
+INFO:barb: upload command is 
+INFO:barb:config upload filename barbcfg url scp://10.92.45.2/home/ubuntu remote-filename pe2.txt.xml username ubuntu password ciena123

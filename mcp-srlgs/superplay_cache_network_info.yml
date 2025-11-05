@@ -1,0 +1,25 @@
+---
+# This is a super playbook.  It calls other playbooks to cache information about the network
+# to be used by other code.  It should be run periodically in a dynamic network.
+#  
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+    - debug:
+        msg: 'Initial setup of SRLG state'
+
+- name: 'Cache node info using cache_node_ids.yml'
+  import_playbook: cache_node_ids.yml
+
+- name: 'Cache fiber info using cache_all_fibers.yml'
+  import_playbook: cache_all_fibers.yml
+
+- name: 'Cache IP interface and SRLG data info using cache_tpes.yml'
+  import_playbook: cache_tpes.yml
+
+- name: 'Cache FRE info using cache_fres.yml'
+  import_playbook: cache_fres.yml

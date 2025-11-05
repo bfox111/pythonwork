@@ -1,0 +1,17 @@
+---
+server: "https://10.135.6.91"
+srlg_format:
+  - name: "subNetwork"
+    startPos: 4
+    length: 5
+  - name: "riskType"
+    startPos: 9
+    length: 4
+  - name: "riskValue"
+    startPos: 13
+    length: 20
+
+mcp_username: admin
+mcp_password: adminpw
+mcp_token: none
+mcp_tenant: master

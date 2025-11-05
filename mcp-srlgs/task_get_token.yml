@@ -1,0 +1,29 @@
+# This task gets the token required for all interactions with MCP.
+#
+# Author: Jeff Groom <jgroom@ciena.com>
+
+  - name: get_token
+    uri:
+      url: '{{ server }}/tron/api/v1/tokens'
+      body_format: json
+      method: POST
+      body:
+        username: "{{ mcp_username }}"
+        password: "{{ mcp_password }}"
+        authType: password
+        tenant: "{{ mcp_tenant }}"
+        tenant_context: master
+      return_content: yes
+      validate_certs: no
+      status_code:
+      - 405
+      - 201
+    register: result
+  - name: set login fact
+    set_fact:
+      cacheable: true
+      token: "{{ result.json.token }}"
+      when: result.json is defined
+  - debug:
+      var: token
+      verbosity: 5

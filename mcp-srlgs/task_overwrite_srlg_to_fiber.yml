@@ -1,0 +1,37 @@
+  - debug:
+      var: srlg_list
+      verbosity: 1
+
+  - debug:
+      var: fiber
+      verbosity: 1
+
+  - name: 'overwrite SRLGs to fiber'
+    uri:
+      url: '{{ server }}/ifd/api/v2/srlg'
+      method: PUT
+      body:
+        {
+            "data": {
+                "attributes": {
+                    "resourceId": "{{ fiber }}",
+                    "resourceType": "fres",
+                    "srlgSet": [
+                        {
+                            "manual": {
+                                "srlgValues": "{{ srlg_list }}"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code:
+      - 202
+      - 200
+    register: result

@@ -1,0 +1,34 @@
+---
+
+# This playbook sets the SRLG region on a node.  
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  vars:
+    node_list:
+      - "0005992b-b598-3d0a-afef-1f895472fb43"
+      - "05f33875-6c37-35e0-be58-3df923cd6a65"
+      - "22d9ebcf-6e35-3900-acf4-6ba9a3d94fa5"
+      - "357f00a7-b11e-38a9-bdb5-4c337cc138f0"
+      - "4e02de6f-472c-32df-a2e4-9582f8e69cc7"  
+      - "82847413-06e0-3aef-9ea2-70cb6623b858"
+      - "8a280fbc-33e7-335e-9bca-46a72787a235"
+      - "9c2c22f1-a11a-3080-9467-dcab027045af"
+      - "bcb1378f-ee5a-32f6-9b24-a66d98da368c"
+      - "cc09ec8f-9165-30d3-a2ec-1bf79683f4dc"
+      - "ee1adea4-52a5-3a71-b7e3-df25d3c95dab"
+      - "fcd01f84-1914-36c0-84ea-7fcb1d5804d9"      
+    region: NorthEastRegion     #default region
+  tasks:
+
+  - include_tasks: task_get_token.yml
+
+  # for each node, apply the region
+  - include_tasks: task_apply_region_to_node.yml
+    vars:
+      fiber: "{{ item }}"
+    with_items: "{{ node_list }}"
+

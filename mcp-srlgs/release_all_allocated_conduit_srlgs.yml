@@ -1,0 +1,40 @@
+---
+
+# This playbook clears all externally allocated conduit srlgs and returns them to the pool.
+#
+# Author: Barbara A. Fox <bfox@ciena.com>
+
+- hosts: MCPS
+  connection: local
+  gather_facts: no
+  tasks:
+  - include_tasks: task_get_token.yml
+
+  - name: 'retrieve all allocated conduit SRLGs from external pool'
+    uri:
+      url: '{{ server }}/ifd/api/v2/srlg/externalSRLGs?isStructured=true&limit=200'
+      method: GET
+      body_format: json
+      validate_certs: no
+      headers:
+        Content-Type: application/json
+        Authorization: "Bearer {{ token }}"
+      status_code:
+        - 201
+        - 200
+      return_content: yes
+    register: result
+
+  - name: get new SRLG value
+    set_fact:
+      cacheable: false
+      all_srlg_list: "{{ result.json | json_query('data[*]') | get_srlg_list }}"
+
+  - debug:
+      msg: "Allocated SRLGs: {{ all_srlg_list }}"
+
+  # for each allocated SRLG, return it
+  - include_tasks: task_release_conduit_srlg.yml
+    vars:
+      srlg: "{{ item }}"
+    with_items: "{{ all_srlg_list }}"
